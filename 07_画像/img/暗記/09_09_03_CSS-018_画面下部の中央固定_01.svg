@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 190" width="340" height="190" role="img" aria-labelledby="title">
+  <title id="title">画面下部の中央固定</title>
+  <g font-family="system-ui, 'Noto Sans JP', sans-serif" color="#34465a">
+    <rect x="15" y="8" width="310" height="158" rx="8" fill="#8da5ba" fill-opacity=".07" stroke="#8da5ba"/>
+    <path d="M170 35 V165" stroke="#8da5ba" stroke-dasharray="4 4"/>
+    <text x="170" y="29" fill="currentColor" font-size="12" text-anchor="middle">ビューポート</text>
+
+    <rect x="85" y="126" width="170" height="40" rx="5" fill="#5a9d86" fill-opacity=".18" stroke="#5a9d86"/>
+    <text x="170" y="151" fill="currentColor" font-size="12" text-anchor="middle">固定要素</text>
+
+    <path d="M85 176 H255" stroke="#5a9d86"/>
+    <text x="170" y="188" font-size="10" text-anchor="middle" fill="currentColor">中央寄せ</text>
+  </g>
+</svg>
