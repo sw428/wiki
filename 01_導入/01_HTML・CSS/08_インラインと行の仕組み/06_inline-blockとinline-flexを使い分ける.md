@@ -21,7 +21,7 @@
 }
 ```
 
-[![inline-blockの外側と内側](../../../07_%E7%94%BB%E5%83%8F/img/html-css/01_08_06_inline-block%E3%81%AE%E5%A4%96%E5%81%B4%E3%81%A8%E5%86%85%E5%81%B4.svg)](../../../07_%E7%94%BB%E5%83%8F/img/html-css/01_08_06_inline-block%E3%81%AE%E5%A4%96%E5%81%B4%E3%81%A8%E5%86%85%E5%81%B4.svg)
+[![inline-blockの外側と内側](../../../07_%E7%94%BB%E5%83%8F/02_img/html-css/01_08_06_inline-block%E3%81%AE%E5%A4%96%E5%81%B4%E3%81%A8%E5%86%85%E5%81%B4.svg)](../../../07_%E7%94%BB%E5%83%8F/02_img/html-css/01_08_06_inline-block%E3%81%AE%E5%A4%96%E5%81%B4%E3%81%A8%E5%86%85%E5%81%B4.svg)
 
 リンク全体は、前後の文字と同じ行に置かれます。
 
@@ -53,13 +53,13 @@ HTMLはそのままで、`display`だけを変えます。
 }
 ```
 
-[![inline-flexの外側と内側](../../../07_%E7%94%BB%E5%83%8F/img/html-css/01_08_06_inline-flex%E3%81%AE%E5%A4%96%E5%81%B4%E3%81%A8%E5%86%85%E5%81%B4.svg)](../../../07_%E7%94%BB%E5%83%8F/img/html-css/01_08_06_inline-flex%E3%81%AE%E5%A4%96%E5%81%B4%E3%81%A8%E5%86%85%E5%81%B4.svg)
+[![inline-flexの外側と内側](../../../07_%E7%94%BB%E5%83%8F/02_img/html-css/01_08_06_inline-flex%E3%81%AE%E5%A4%96%E5%81%B4%E3%81%A8%E5%86%85%E5%81%B4.svg)](../../../07_%E7%94%BB%E5%83%8F/02_img/html-css/01_08_06_inline-flex%E3%81%AE%E5%A4%96%E5%81%B4%E3%81%A8%E5%86%85%E5%81%B4.svg)
 
 `align-items: center`で画像と文字の箱の縦方向の中心を揃え、`gap`でその間を10px空けています。
 
 ## 何を変えたのか、図で見直す
 
-[![通常の行、Flexへの変更、中心と間隔の指定](../../../07_%E7%94%BB%E5%83%8F/img/html-css/01_08_06_%E8%A1%8C%E3%81%A8Flex%E3%81%AE%E4%B8%AD%E8%BA%AB%E3%81%AE%E6%AF%94%E8%BC%83.svg)](../../../07_%E7%94%BB%E5%83%8F/img/html-css/01_08_06_%E8%A1%8C%E3%81%A8Flex%E3%81%AE%E4%B8%AD%E8%BA%AB%E3%81%AE%E6%AF%94%E8%BC%83.svg)
+[![通常の行、Flexへの変更、中心と間隔の指定](../../../07_%E7%94%BB%E5%83%8F/02_img/html-css/01_08_06_%E8%A1%8C%E3%81%A8Flex%E3%81%AE%E4%B8%AD%E8%BA%AB%E3%81%AE%E6%AF%94%E8%BC%83.svg)](../../../07_%E7%94%BB%E5%83%8F/02_img/html-css/01_08_06_%E8%A1%8C%E3%81%A8Flex%E3%81%AE%E4%B8%AD%E8%BA%AB%E3%81%AE%E6%AF%94%E8%BC%83.svg)
 
 AからBでは、通常の行からFlexの並べ方に変わりました。BからCでは、中心と間隔を指定しました。
 

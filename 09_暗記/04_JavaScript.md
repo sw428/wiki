@@ -1,5 +1,8 @@
 # JavaScript単語帳
 
+用途：Web制作
+技術分野：JavaScript
+
 ## JS-001
 
 ### 問題
