@@ -23,7 +23,7 @@
 }
 ```
 
-[![floatが親の高さからはみ出す場合とflow-rootの比較](../../07_%E7%94%BB%E5%83%8F/img/html-css/03_01_10_float%E3%81%A8%E8%A6%AA%E3%81%AE%E8%87%AA%E5%8B%95%E9%AB%98%E3%81%95.svg)](../../07_%E7%94%BB%E5%83%8F/img/html-css/03_01_10_float%E3%81%A8%E8%A6%AA%E3%81%AE%E8%87%AA%E5%8B%95%E9%AB%98%E3%81%95.svg)
+[![floatが親の高さからはみ出す場合とflow-rootの比較](../../07_%E7%94%BB%E5%83%8F/02_img/html-css/03_01_10_float%E3%81%A8%E8%A6%AA%E3%81%AE%E8%87%AA%E5%8B%95%E9%AB%98%E3%81%95.svg)](../../07_%E7%94%BB%E5%83%8F/02_img/html-css/03_01_10_float%E3%81%A8%E8%A6%AA%E3%81%AE%E8%87%AA%E5%8B%95%E9%AB%98%E3%81%95.svg)
 
 左の図では、画像よりも先に親の箱が終わり、外側の文章まで画像の横に回り込んでいます。
 
@@ -57,7 +57,7 @@
 }
 ```
 
-[![子の上marginが親の外側に現れる場合とflow-rootの比較](../../07_%E7%94%BB%E5%83%8F/img/html-css/03_01_10_%E8%A6%AA%E5%AD%90%E3%81%AEmargin%E7%9B%B8%E6%AE%BA%E3%81%A8flow-root.svg)](../../07_%E7%94%BB%E5%83%8F/img/html-css/03_01_10_%E8%A6%AA%E5%AD%90%E3%81%AEmargin%E7%9B%B8%E6%AE%BA%E3%81%A8flow-root.svg)
+[![子の上marginが親の外側に現れる場合とflow-rootの比較](../../07_%E7%94%BB%E5%83%8F/02_img/html-css/03_01_10_%E8%A6%AA%E5%AD%90%E3%81%AEmargin%E7%9B%B8%E6%AE%BA%E3%81%A8flow-root.svg)](../../07_%E7%94%BB%E5%83%8F/02_img/html-css/03_01_10_%E8%A6%AA%E5%AD%90%E3%81%AEmargin%E7%9B%B8%E6%AE%BA%E3%81%A8flow-root.svg)
 
 左の図では、子に指定した余白が親の外側に現れています。親の上にborderやpaddingがないなど、条件がそろうと、親と子のmarginが相殺されるためです。
 
@@ -69,7 +69,7 @@
 
 floatの例でもmarginの例でも、中身の並べ方そのものは変えていません。
 
-[![flowとflow-rootのBFCの境界の違い](../../07_%E7%94%BB%E5%83%8F/img/html-css/03_01_10_flow%E3%81%A8flow-root%E3%81%AE%E5%A2%83%E7%95%8C.svg)](../../07_%E7%94%BB%E5%83%8F/img/html-css/03_01_10_flow%E3%81%A8flow-root%E3%81%AE%E5%A2%83%E7%95%8C.svg)
+[![flowとflow-rootのBFCの境界の違い](../../07_%E7%94%BB%E5%83%8F/02_img/html-css/03_01_10_flow%E3%81%A8flow-root%E3%81%AE%E5%A2%83%E7%95%8C.svg)](../../07_%E7%94%BB%E5%83%8F/02_img/html-css/03_01_10_flow%E3%81%A8flow-root%E3%81%AE%E5%A2%83%E7%95%8C.svg)
 
 普通の`block`では、親と中のブロックが外側から続くBFCの中で配置されます。
 
@@ -86,7 +86,7 @@ display: flow-root; /* block flow-root */
 
 ## FlexやGridとの違い
 
-[![flow-root・flex・gridの違い](../../07_%E7%94%BB%E5%83%8F/img/html-css/03_01_10_flow-root%E3%81%A8Flex%E3%81%A8Grid%E3%81%AE%E6%AF%94%E8%BC%83.svg)](../../07_%E7%94%BB%E5%83%8F/img/html-css/03_01_10_flow-root%E3%81%A8Flex%E3%81%A8Grid%E3%81%AE%E6%AF%94%E8%BC%83.svg)
+[![flow-root・flex・gridの違い](../../07_%E7%94%BB%E5%83%8F/02_img/html-css/03_01_10_flow-root%E3%81%A8Flex%E3%81%A8Grid%E3%81%AE%E6%AF%94%E8%BC%83.svg)](../../07_%E7%94%BB%E5%83%8F/02_img/html-css/03_01_10_flow-root%E3%81%A8Flex%E3%81%A8Grid%E3%81%AE%E6%AF%94%E8%BC%83.svg)
 
 `flex`や`grid`も内側に独自の配置の場を作りますが、中身の並べ方も変わります。
 
