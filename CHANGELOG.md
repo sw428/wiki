@@ -11,6 +11,12 @@
 
 ## 2026-12
 
+### 2026-12-03 — Wiki・Wiki-Site・Flashcardsの作業境界を明文化
+
+- 原本Wikiの変更は原本側の作業だけとし、Wiki-Siteの手動変更は原則として原本側の指示または委任に基づくことを、各AGENTSに記載した。
+- Flashcards担当の作業対象をFlashcards配下に限定し、外部フォルダへのアクセスを禁止した。原本担当からFlashcardsへ行うシステム作業とコピーは可能とし、教材・問題・履歴・生成コンテンツ・同期状態や個別設定は共有・上書きしない境界を記載した。
+- Flashcards直下に専用AGENTSを置き、site側の旧Wiki-Site向け指示をその境界に合わせた。今回の変更はCodex向けの作業指示で、OSのアクセス権やCodexのサンドボックス設定は変更していない。
+
 ### 2026-12-01 — Web制作の暗記カード119問を追加
 
 - 提供MD6ファイルからHTML25問・CSS38問・JavaScript25問・Git・GitHub13問・DevTools8問・Webの仕組み・公開10問を取り込み、既存57問と合わせて全176問にした。HTMLは準備中のファイルへ掲載し、CSS・JavaScriptは既存原本へ追記、Git・GitHub・DevTools・Webの仕組み・公開は提供された名前で新規追加した。jQuery21問を含む既存のID・問題・答え・図と依存関係を保持した。
