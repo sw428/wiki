@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="343" height="213" viewBox="0 0 343 213" role="img" aria-labelledby="title description">
+<title id="title">10110を10進数に変換する</title>
+<desc id="description">左から順に桁の重みは16、8、4、2、1。1が立っている桁の重みだけを足すと22になる。</desc>
+<defs><marker id="arrow-blue" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L6 3 L0 6 Z" fill="#145199"/></marker><marker id="arrow-muted" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L6 3 L0 6 Z" fill="#465b72"/></marker><marker id="arrow-teal" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L6 3 L0 6 Z" fill="#106858"/></marker></defs>
+<rect x="0.5" y="0.5" width="342" height="212" rx="12" fill="#ffffff" stroke="#dfe7ef"/>
+<g font-family="Noto Sans CJK JP, Yu Gothic, Meiryo, sans-serif">
+<text x="16" y="27" font-size="17" fill="#18283c" text-anchor="start" font-weight="700">10110を10進数に変換する</text>
+<text x="17" y="75" font-size="13" fill="#465b72" text-anchor="start" font-weight="400">ビット</text>
+<text x="17" y="119" font-size="13" fill="#465b72" text-anchor="start" font-weight="400">桁の重み</text>
+<rect x="93" y="51" width="42" height="37" rx="5" fill="#e8f2ff" stroke="none"/>
+<text x="114" y="76" font-size="18" fill="#145199" text-anchor="middle" font-weight="700">1</text>
+<text x="114" y="119" font-size="17" fill="#145199" text-anchor="middle" font-weight="700">16</text>
+<path d="M114 91 v9" fill="none" stroke="#145199" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="140" y="51" width="42" height="37" rx="5" fill="#f0f4f8" stroke="none"/>
+<text x="161" y="76" font-size="18" fill="#465b72" text-anchor="middle" font-weight="700">0</text>
+<text x="161" y="119" font-size="17" fill="#465b72" text-anchor="middle" font-weight="400">8</text>
+<rect x="187" y="51" width="42" height="37" rx="5" fill="#e8f2ff" stroke="none"/>
+<text x="208" y="76" font-size="18" fill="#145199" text-anchor="middle" font-weight="700">1</text>
+<text x="208" y="119" font-size="17" fill="#145199" text-anchor="middle" font-weight="700">4</text>
+<path d="M208 91 v9" fill="none" stroke="#145199" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="234" y="51" width="42" height="37" rx="5" fill="#e8f2ff" stroke="none"/>
+<text x="255" y="76" font-size="18" fill="#145199" text-anchor="middle" font-weight="700">1</text>
+<text x="255" y="119" font-size="17" fill="#145199" text-anchor="middle" font-weight="700">2</text>
+<path d="M255 91 v9" fill="none" stroke="#145199" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="281" y="51" width="42" height="37" rx="5" fill="#f0f4f8" stroke="none"/>
+<text x="302" y="76" font-size="18" fill="#465b72" text-anchor="middle" font-weight="700">0</text>
+<text x="302" y="119" font-size="17" fill="#465b72" text-anchor="middle" font-weight="400">1</text>
+<rect x="16" y="142" width="311" height="55" rx="6" fill="#e8f2ff" stroke="none"/>
+<text x="171.5" y="164" font-size="13" fill="#145199" text-anchor="middle" font-weight="400">1が立っている桁だけを足す</text>
+<text x="171.5" y="185" font-size="17" fill="#145199" text-anchor="middle" font-weight="700">16 + 4 + 2 = 22</text>
+</g>
+</svg>

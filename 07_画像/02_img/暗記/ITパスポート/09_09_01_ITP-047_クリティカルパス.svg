@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="343" height="285" viewBox="0 0 343 285" role="img" aria-labelledby="title description">
+<title id="title">並行する2経路の完了を待つ</title>
+<desc id="description">開始からAとBに分岐する。AからCの経路は8日、BからDの経路は6日。両方の完了を待つため最短8日。</desc>
+<defs><marker id="arrow-blue" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L6 3 L0 6 Z" fill="#145199"/></marker><marker id="arrow-muted" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L6 3 L0 6 Z" fill="#465b72"/></marker><marker id="arrow-teal" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L6 3 L0 6 Z" fill="#106858"/></marker></defs>
+<rect x="0.5" y="0.5" width="342" height="284" rx="12" fill="#ffffff" stroke="#dfe7ef"/>
+<g font-family="Noto Sans CJK JP, Yu Gothic, Meiryo, sans-serif">
+<text x="16" y="27" font-size="17" fill="#18283c" text-anchor="start" font-weight="700">並行する2経路の完了を待つ</text>
+<path d="M59 133 H65 V83 H75 M127 83 H147 M199 83 H251 V133 H270" fill="none" stroke="#145199" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M59 133 H65 V183 H75 M127 183 H147 M199 183 H251 V133 H270" fill="none" stroke="#465b72" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M262 133 H271" fill="none" stroke="#145199" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-blue)"/>
+<rect x="12" y="116" width="47" height="36" rx="5" fill="#f0f4f8" stroke="#465b72"/>
+<text x="35.5" y="139" font-size="13" fill="#465b72" text-anchor="middle" font-weight="700">開始</text>
+<rect x="272" y="116" width="56" height="36" rx="5" fill="#f0f4f8" stroke="#465b72"/>
+<text x="300.0" y="139" font-size="13" fill="#465b72" text-anchor="middle" font-weight="700">完了</text>
+<rect x="76" y="65" width="51" height="36" rx="5" fill="#e8f2ff" stroke="#145199"/>
+<text x="101.5" y="88" font-size="13" fill="#145199" text-anchor="middle" font-weight="700">A  3日</text>
+<rect x="148" y="65" width="51" height="36" rx="5" fill="#e8f2ff" stroke="#145199"/>
+<text x="173.5" y="88" font-size="13" fill="#145199" text-anchor="middle" font-weight="700">C  5日</text>
+<rect x="76" y="165" width="51" height="36" rx="5" fill="#f0f4f8" stroke="#465b72"/>
+<text x="101.5" y="188" font-size="13" fill="#465b72" text-anchor="middle" font-weight="700">B  4日</text>
+<rect x="148" y="165" width="51" height="36" rx="5" fill="#f0f4f8" stroke="#465b72"/>
+<text x="173.5" y="188" font-size="13" fill="#465b72" text-anchor="middle" font-weight="700">D  2日</text>
+<text x="225" y="72" font-size="14" fill="#145199" text-anchor="middle" font-weight="700">8日</text>
+<text x="225" y="171" font-size="14" fill="#465b72" text-anchor="middle" font-weight="700">6日</text>
+<rect x="16" y="211" width="311" height="59" rx="6" fill="#e8f2ff" stroke="none"/>
+<text x="171.5" y="235" font-size="13" fill="#145199" text-anchor="middle" font-weight="400">両方の経路が終わるまで待つ</text>
+<text x="171.5" y="256" font-size="14" fill="#145199" text-anchor="middle" font-weight="700">クリティカルパスは A → C（8日）</text>
+</g>
+</svg>
