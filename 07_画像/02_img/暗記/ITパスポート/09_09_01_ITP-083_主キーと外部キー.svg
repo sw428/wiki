@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="343" height="330" viewBox="0 0 343 330" role="img" aria-labelledby="title description">
+<title id="title">注文表から顧客表を参照する</title>
+<desc id="description">顧客表のC01は主キー。注文501と502の顧客IDはともにC01で、同じ主キーを参照する外部キー。</desc>
+<defs><marker id="arrow-blue" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L6 3 L0 6 Z" fill="#145199"/></marker><marker id="arrow-muted" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L6 3 L0 6 Z" fill="#465b72"/></marker><marker id="arrow-teal" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L6 3 L0 6 Z" fill="#106858"/></marker></defs>
+<rect x="0.5" y="0.5" width="342" height="329" rx="12" fill="#ffffff" stroke="#dfe7ef"/>
+<g font-family="Noto Sans CJK JP, Yu Gothic, Meiryo, sans-serif">
+<text x="16" y="27" font-size="17" fill="#18283c" text-anchor="start" font-weight="700">注文表から顧客表を参照する</text>
+<text x="16" y="57" font-size="14" fill="#18283c" text-anchor="start" font-weight="700">顧客表</text>
+<text x="16" y="170" font-size="14" fill="#18283c" text-anchor="start" font-weight="700">注文表</text>
+<rect x="16" y="66" width="265" height="82" rx="5" fill="#ffffff" stroke="#dfe7ef"/>
+<rect x="17" y="67" width="263" height="26" rx="4" fill="#e8f2ff" stroke="none"/>
+<path d="M109 66 V148 M16 93 H281 M16 120 H281" fill="none" stroke="#dfe7ef" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="27" y="85" font-size="13" fill="#18283c" text-anchor="start" font-weight="400">顧客名</text>
+<text x="121" y="85" font-size="13" fill="#145199" text-anchor="start" font-weight="700">顧客ID（主キー）</text>
+<text x="27" y="112" font-size="14" fill="#18283c" text-anchor="start" font-weight="400">青木</text>
+<text x="121" y="112" font-size="14" fill="#145199" text-anchor="start" font-weight="700">C01</text>
+<text x="27" y="139" font-size="14" fill="#18283c" text-anchor="start" font-weight="400">佐藤</text>
+<text x="121" y="139" font-size="14" fill="#145199" text-anchor="start" font-weight="700">C02</text>
+<rect x="16" y="179" width="265" height="82" rx="5" fill="#ffffff" stroke="#dfe7ef"/>
+<rect x="17" y="180" width="263" height="26" rx="4" fill="#e0f5ef" stroke="none"/>
+<path d="M109 179 V261 M16 206 H281 M16 233 H281" fill="none" stroke="#dfe7ef" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="27" y="198" font-size="13" fill="#18283c" text-anchor="start" font-weight="400">注文ID</text>
+<text x="121" y="198" font-size="13" fill="#106858" text-anchor="start" font-weight="700">顧客ID（外部キー）</text>
+<text x="27" y="225" font-size="14" fill="#18283c" text-anchor="start" font-weight="400">501</text>
+<text x="121" y="225" font-size="14" fill="#106858" text-anchor="start" font-weight="700">C01</text>
+<text x="27" y="252" font-size="14" fill="#18283c" text-anchor="start" font-weight="400">502</text>
+<text x="121" y="252" font-size="14" fill="#106858" text-anchor="start" font-weight="700">C01</text>
+<path d="M283 220 H304 M283 247 H304 V107 H284" fill="none" stroke="#106858" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-teal)"/>
+<rect x="16" y="275" width="311" height="39" rx="6" fill="#e0f5ef" stroke="none"/>
+<text x="171.5" y="300" font-size="14" fill="#106858" text-anchor="middle" font-weight="700">2件の注文が同じ顧客 C01 を参照</text>
+</g>
+</svg>

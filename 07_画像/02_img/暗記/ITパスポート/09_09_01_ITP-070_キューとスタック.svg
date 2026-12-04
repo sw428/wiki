@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="343" height="269" viewBox="0 0 343 269" role="img" aria-labelledby="title description">
+<title id="title">最初に取り出せる要素</title>
+<desc id="description">A、B、Cの順に入れる。キューは先入れ先出しでAが出る。スタックは後入れ先出しでCが出る。</desc>
+<defs><marker id="arrow-blue" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L6 3 L0 6 Z" fill="#145199"/></marker><marker id="arrow-muted" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L6 3 L0 6 Z" fill="#465b72"/></marker><marker id="arrow-teal" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L6 3 L0 6 Z" fill="#106858"/></marker></defs>
+<rect x="0.5" y="0.5" width="342" height="268" rx="12" fill="#ffffff" stroke="#dfe7ef"/>
+<g font-family="Noto Sans CJK JP, Yu Gothic, Meiryo, sans-serif">
+<text x="16" y="27" font-size="17" fill="#18283c" text-anchor="start" font-weight="700">最初に取り出せる要素</text>
+<text x="16" y="54" font-size="14" fill="#465b72" text-anchor="start" font-weight="400">入れた順  A → B → C</text>
+<text x="16" y="89" font-size="14" fill="#145199" text-anchor="start" font-weight="700">キュー（FIFO）</text>
+<rect x="82" y="100" width="177" height="51" rx="7" fill="#f0f4f8" stroke="#dfe7ef"/>
+<rect x="90" y="106" width="48" height="39" rx="5" fill="#e8f2ff" stroke="#145199"/>
+<text x="114" y="132" font-size="16" fill="#145199" text-anchor="middle" font-weight="700">A</text>
+<rect x="145" y="106" width="48" height="39" rx="5" fill="#ffffff" stroke="#dfe7ef"/>
+<text x="169" y="132" font-size="16" fill="#18283c" text-anchor="middle" font-weight="400">B</text>
+<rect x="200" y="106" width="48" height="39" rx="5" fill="#ffffff" stroke="#dfe7ef"/>
+<text x="224" y="132" font-size="16" fill="#18283c" text-anchor="middle" font-weight="400">C</text>
+<path d="M82 125 H46" fill="none" stroke="#145199" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-blue)"/>
+<text x="16" y="131" font-size="17" fill="#145199" text-anchor="start" font-weight="700">A</text>
+<text x="16" y="190" font-size="14" fill="#106858" text-anchor="start" font-weight="700">スタック（LIFO）</text>
+<rect x="82" y="201" width="177" height="51" rx="7" fill="#f0f4f8" stroke="#dfe7ef"/>
+<rect x="90" y="207" width="48" height="39" rx="5" fill="#ffffff" stroke="#dfe7ef"/>
+<text x="114" y="233" font-size="16" fill="#18283c" text-anchor="middle" font-weight="400">A</text>
+<rect x="145" y="207" width="48" height="39" rx="5" fill="#ffffff" stroke="#dfe7ef"/>
+<text x="169" y="233" font-size="16" fill="#18283c" text-anchor="middle" font-weight="400">B</text>
+<rect x="200" y="207" width="48" height="39" rx="5" fill="#e0f5ef" stroke="#106858"/>
+<text x="224" y="233" font-size="16" fill="#106858" text-anchor="middle" font-weight="700">C</text>
+<path d="M259 226 H298" fill="none" stroke="#106858" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-teal)"/>
+<text x="307" y="232" font-size="17" fill="#106858" text-anchor="start" font-weight="700">C</text>
+</g>
+</svg>

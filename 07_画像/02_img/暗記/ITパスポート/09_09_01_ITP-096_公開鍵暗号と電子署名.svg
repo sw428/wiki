@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="343" height="314" viewBox="0 0 343 314" role="img" aria-labelledby="title description">
+<title id="title">誰のどの鍵を使うか</title>
+<desc id="description">公開鍵暗号では受信者の公開鍵で暗号化し、その秘密鍵で復号する。電子署名では送信者の秘密鍵で署名し、その公開鍵で検証する。</desc>
+<defs><marker id="arrow-blue" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L6 3 L0 6 Z" fill="#145199"/></marker><marker id="arrow-muted" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L6 3 L0 6 Z" fill="#465b72"/></marker><marker id="arrow-teal" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L6 3 L0 6 Z" fill="#106858"/></marker></defs>
+<rect x="0.5" y="0.5" width="342" height="313" rx="12" fill="#ffffff" stroke="#dfe7ef"/>
+<g font-family="Noto Sans CJK JP, Yu Gothic, Meiryo, sans-serif">
+<text x="16" y="27" font-size="17" fill="#18283c" text-anchor="start" font-weight="700">誰のどの鍵を使うか</text>
+<text x="16" y="56" font-size="15" fill="#18283c" text-anchor="start" font-weight="700">公開鍵暗号方式</text>
+<rect x="16" y="68" width="136" height="76" rx="7" fill="#e8f2ff" stroke="none"/>
+<rect x="191" y="68" width="136" height="76" rx="7" fill="#e0f5ef" stroke="none"/>
+<text x="84" y="89" font-size="12" fill="#465b72" text-anchor="middle" font-weight="400">送信者</text>
+<text x="259" y="89" font-size="12" fill="#465b72" text-anchor="middle" font-weight="400">受信者</text>
+<text x="84" y="111" font-size="14" fill="#145199" text-anchor="middle" font-weight="700">暗号化</text>
+<text x="259" y="111" font-size="14" fill="#106858" text-anchor="middle" font-weight="700">復号</text>
+<text x="84" y="131" font-size="13" fill="#145199" text-anchor="middle" font-weight="400">受信者の公開鍵</text>
+<text x="259" y="131" font-size="13" fill="#106858" text-anchor="middle" font-weight="400">受信者の秘密鍵</text>
+<path d="M158 107 H183" fill="none" stroke="#465b72" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-muted)"/>
+<text x="171.5" y="165" font-size="13" fill="#465b72" text-anchor="middle" font-weight="400">暗号文を送る</text>
+<text x="16" y="185" font-size="15" fill="#18283c" text-anchor="start" font-weight="700">電子署名</text>
+<rect x="16" y="197" width="136" height="76" rx="7" fill="#e8f2ff" stroke="none"/>
+<rect x="191" y="197" width="136" height="76" rx="7" fill="#e0f5ef" stroke="none"/>
+<text x="84" y="218" font-size="12" fill="#465b72" text-anchor="middle" font-weight="400">送信者</text>
+<text x="259" y="218" font-size="12" fill="#465b72" text-anchor="middle" font-weight="400">受信者</text>
+<text x="84" y="240" font-size="14" fill="#145199" text-anchor="middle" font-weight="700">署名を作る</text>
+<text x="259" y="240" font-size="14" fill="#106858" text-anchor="middle" font-weight="700">署名を検証</text>
+<text x="84" y="260" font-size="13" fill="#145199" text-anchor="middle" font-weight="400">送信者の秘密鍵</text>
+<text x="259" y="260" font-size="13" fill="#106858" text-anchor="middle" font-weight="400">送信者の公開鍵</text>
+<path d="M158 236 H183" fill="none" stroke="#465b72" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-muted)"/>
+<text x="171.5" y="294" font-size="13" fill="#465b72" text-anchor="middle" font-weight="400">文書と署名を送る</text>
+</g>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="343" height="244" viewBox="0 0 343 244" role="img" aria-labelledby="title description">
+<title id="title">SaaS・PaaS・IaaSの運用範囲</title>
+<desc id="description">SaaSでは提供者がアプリまで運用する。PaaSでは利用者がアプリを運用する。IaaSでは利用者がOS・実行環境とアプリを運用する。</desc>
+<defs><marker id="arrow-blue" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L6 3 L0 6 Z" fill="#145199"/></marker><marker id="arrow-muted" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L6 3 L0 6 Z" fill="#465b72"/></marker><marker id="arrow-teal" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L6 3 L0 6 Z" fill="#106858"/></marker></defs>
+<rect x="0.5" y="0.5" width="342" height="243" rx="12" fill="#ffffff" stroke="#dfe7ef"/>
+<g font-family="Noto Sans CJK JP, Yu Gothic, Meiryo, sans-serif">
+<text x="16" y="27" font-size="17" fill="#18283c" text-anchor="start" font-weight="700">SaaS・PaaS・IaaSの運用範囲</text>
+<text x="146" y="61" font-size="15" fill="#18283c" text-anchor="middle" font-weight="700">SaaS</text>
+<text x="218" y="61" font-size="15" fill="#18283c" text-anchor="middle" font-weight="700">PaaS</text>
+<text x="290" y="61" font-size="15" fill="#18283c" text-anchor="middle" font-weight="700">IaaS</text>
+<text x="17" y="98" font-size="13" fill="#18283c" text-anchor="start" font-weight="400">アプリ</text>
+<rect x="111" y="74" width="68" height="36" rx="5" fill="#e8f2ff" stroke="none"/>
+<text x="145" y="97" font-size="13" fill="#145199" text-anchor="middle" font-weight="700">提供者</text>
+<rect x="183" y="74" width="68" height="36" rx="5" fill="#e0f5ef" stroke="none"/>
+<text x="217" y="97" font-size="13" fill="#106858" text-anchor="middle" font-weight="700">利用者</text>
+<rect x="255" y="74" width="68" height="36" rx="5" fill="#e0f5ef" stroke="none"/>
+<text x="289" y="97" font-size="13" fill="#106858" text-anchor="middle" font-weight="700">利用者</text>
+<text x="17" y="143" font-size="13" fill="#18283c" text-anchor="start" font-weight="400">OS・実行環境</text>
+<rect x="111" y="119" width="68" height="36" rx="5" fill="#e8f2ff" stroke="none"/>
+<text x="145" y="142" font-size="13" fill="#145199" text-anchor="middle" font-weight="700">提供者</text>
+<rect x="183" y="119" width="68" height="36" rx="5" fill="#e8f2ff" stroke="none"/>
+<text x="217" y="142" font-size="13" fill="#145199" text-anchor="middle" font-weight="700">提供者</text>
+<rect x="255" y="119" width="68" height="36" rx="5" fill="#e0f5ef" stroke="none"/>
+<text x="289" y="142" font-size="13" fill="#106858" text-anchor="middle" font-weight="700">利用者</text>
+<text x="17" y="188" font-size="13" fill="#18283c" text-anchor="start" font-weight="400">仮想サーバー</text>
+<rect x="111" y="164" width="68" height="36" rx="5" fill="#e8f2ff" stroke="none"/>
+<text x="145" y="187" font-size="13" fill="#145199" text-anchor="middle" font-weight="700">提供者</text>
+<rect x="183" y="164" width="68" height="36" rx="5" fill="#e8f2ff" stroke="none"/>
+<text x="217" y="187" font-size="13" fill="#145199" text-anchor="middle" font-weight="700">提供者</text>
+<rect x="255" y="164" width="68" height="36" rx="5" fill="#e8f2ff" stroke="none"/>
+<text x="289" y="187" font-size="13" fill="#145199" text-anchor="middle" font-weight="700">提供者</text>
+<text x="171.5" y="226" font-size="13" fill="#465b72" text-anchor="middle" font-weight="400">各サービスで運用する担当の例</text>
+</g>
+</svg>

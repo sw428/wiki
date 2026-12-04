@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="343" height="306" viewBox="0 0 343 306" role="img" aria-labelledby="title description">
+<title id="title">パレート図の読み方</title>
+<desc id="description">苦情件数の棒を多い順に並べ、累積比率を折れ線で示す。配送40件と商品30件の合計は100件のうち70％。</desc>
+<defs><marker id="arrow-blue" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L6 3 L0 6 Z" fill="#145199"/></marker><marker id="arrow-muted" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L6 3 L0 6 Z" fill="#465b72"/></marker><marker id="arrow-teal" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L6 3 L0 6 Z" fill="#106858"/></marker></defs>
+<rect x="0.5" y="0.5" width="342" height="305" rx="12" fill="#ffffff" stroke="#dfe7ef"/>
+<g font-family="Noto Sans CJK JP, Yu Gothic, Meiryo, sans-serif">
+<text x="16" y="27" font-size="17" fill="#18283c" text-anchor="start" font-weight="700">パレート図の読み方</text>
+<text x="24" y="55" font-size="13" fill="#465b72" text-anchor="start" font-weight="400">件数</text>
+<text x="320" y="55" font-size="13" fill="#465b72" text-anchor="end" font-weight="400">累積比率</text>
+<path d="M48 214.0 H281" fill="none" stroke="#dfe7ef" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="39" y="218.0" font-size="12" fill="#465b72" text-anchor="end" font-weight="400">0</text>
+<path d="M48 168.0 H281" fill="none" stroke="#dfe7ef" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="39" y="172.0" font-size="12" fill="#465b72" text-anchor="end" font-weight="400">20</text>
+<path d="M48 122.0 H281" fill="none" stroke="#dfe7ef" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="39" y="126.0" font-size="12" fill="#465b72" text-anchor="end" font-weight="400">40</text>
+<path d="M48 76.0 H281" fill="none" stroke="#dfe7ef" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="39" y="80.0" font-size="12" fill="#465b72" text-anchor="end" font-weight="400">60</text>
+<text x="290" y="218.0" font-size="12" fill="#465b72" text-anchor="start" font-weight="400">0%</text>
+<text x="290" y="149.0" font-size="12" fill="#465b72" text-anchor="start" font-weight="400">50%</text>
+<text x="290" y="80.0" font-size="12" fill="#465b72" text-anchor="start" font-weight="400">100%</text>
+<path d="M48 76 V214 H281 V76" fill="none" stroke="#8295a8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="63" y="122.0" width="30" height="92.0" rx="2" fill="#e8f2ff" stroke="#145199"/>
+<text x="78" y="143.0" font-size="13" fill="#145199" text-anchor="middle" font-weight="700">40</text>
+<text x="78" y="236" font-size="13" fill="#18283c" text-anchor="middle" font-weight="400">配送</text>
+<rect x="122" y="145.0" width="30" height="69.0" rx="2" fill="#e8f2ff" stroke="#145199"/>
+<text x="137" y="166.0" font-size="13" fill="#145199" text-anchor="middle" font-weight="700">30</text>
+<text x="137" y="236" font-size="13" fill="#18283c" text-anchor="middle" font-weight="400">商品</text>
+<rect x="181" y="168.0" width="30" height="46.0" rx="2" fill="#e8f2ff" stroke="#145199"/>
+<text x="196" y="189.0" font-size="13" fill="#145199" text-anchor="middle" font-weight="700">20</text>
+<text x="196" y="236" font-size="13" fill="#18283c" text-anchor="middle" font-weight="400">梱包</text>
+<rect x="240" y="191.0" width="30" height="23.0" rx="2" fill="#e8f2ff" stroke="#145199"/>
+<text x="255" y="212.0" font-size="13" fill="#145199" text-anchor="middle" font-weight="700">10</text>
+<text x="255" y="236" font-size="13" fill="#18283c" text-anchor="middle" font-weight="400">連絡</text>
+<path d="M78 158.8 L137 117.4 L196 89.8 L255 76.0" fill="none" stroke="#106858" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="78" cy="158.8" r="4" fill="#106858"/>
+<circle cx="137" cy="117.4" r="4" fill="#106858"/>
+<circle cx="196" cy="89.8" r="4" fill="#106858"/>
+<circle cx="255" cy="76.0" r="4" fill="#106858"/>
+<text x="137" y="109" font-size="13" fill="#106858" text-anchor="middle" font-weight="700">70%</text>
+<rect x="16" y="253" width="311" height="38" rx="6" fill="#e0f5ef" stroke="none"/>
+<text x="171.5" y="277" font-size="14" fill="#106858" text-anchor="middle" font-weight="700">上位2種類で 70件 ÷ 100件 = 70%</text>
+</g>
+</svg>

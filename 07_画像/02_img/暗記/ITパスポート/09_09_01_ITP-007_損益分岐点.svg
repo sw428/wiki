@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="343" height="359" viewBox="0 0 343 359" role="img" aria-labelledby="title description">
+<title id="title">売上と総費用が等しくなる点</title>
+<desc id="description">売上は1個1,200円、総費用は固定費12万円に1個700円を加えた額。240個で両方が28.8万円になる。</desc>
+<defs><marker id="arrow-blue" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L6 3 L0 6 Z" fill="#145199"/></marker><marker id="arrow-muted" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L6 3 L0 6 Z" fill="#465b72"/></marker><marker id="arrow-teal" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L6 3 L0 6 Z" fill="#106858"/></marker></defs>
+<rect x="0.5" y="0.5" width="342" height="358" rx="12" fill="#ffffff" stroke="#dfe7ef"/>
+<g font-family="Noto Sans CJK JP, Yu Gothic, Meiryo, sans-serif">
+<text x="16" y="27" font-size="17" fill="#18283c" text-anchor="start" font-weight="700">売上と総費用が等しくなる点</text>
+<text x="16" y="52" font-size="13" fill="#465b72" text-anchor="start" font-weight="400">金額（万円）</text>
+<path d="M54 118.4 H222.0 V248" fill="none" stroke="#8295a8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<path d="M54 61 V248 H307" fill="none" stroke="#465b72" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M54 248 L306.0 53.599999999999994" fill="none" stroke="#145199" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M54 194.0 L306.0 80.6" fill="none" stroke="#89411b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="222.0" cy="118.4" r="5" fill="#106858"/>
+<text x="46" y="252" font-size="12" fill="#465b72" text-anchor="end" font-weight="400">0</text>
+<text x="46" y="198.0" font-size="13" fill="#89411b" text-anchor="end" font-weight="400">12</text>
+<text x="46" y="122.4" font-size="13" fill="#106858" text-anchor="end" font-weight="700">28.8</text>
+<text x="222.0" y="269" font-size="14" fill="#106858" text-anchor="middle" font-weight="700">240</text>
+<text x="323" y="269" font-size="12" fill="#465b72" text-anchor="end" font-weight="400">販売数（個）</text>
+<text x="288" y="67" font-size="14" fill="#145199" text-anchor="end" font-weight="700">売上</text>
+<text x="320" y="101" font-size="14" fill="#89411b" text-anchor="end" font-weight="700">総費用</text>
+<text x="170" y="109" font-size="13" fill="#106858" text-anchor="end" font-weight="700">損益分岐点</text>
+<rect x="16" y="284" width="311" height="60" rx="6" fill="#e0f5ef" stroke="none"/>
+<text x="171.5" y="308" font-size="13" fill="#106858" text-anchor="middle" font-weight="400">1個当たりの限界利益  1,200 − 700 = 500円</text>
+<text x="171.5" y="330" font-size="14" fill="#106858" text-anchor="middle" font-weight="700">固定費 120,000円 ÷ 500円 = 240個</text>
+</g>
+</svg>
