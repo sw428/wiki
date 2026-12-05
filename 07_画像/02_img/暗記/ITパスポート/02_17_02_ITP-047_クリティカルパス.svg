@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" height="294" width="360" viewBox="0 0 360 294" role="img" aria-labelledby="title desc" xml:lang="ja" font-family="Noto Sans CJK JP, Hiragino Sans, Yu Gothic UI, Yu Gothic, Meiryo, sans-serif">
+  <title id="title">最後までかかるのは何日？</title>
+  <desc id="desc">同じ日に始め、Aの3日とCの5日で8日。Bの4日とDの2日で6日。両方そろうのは8日目なのでAからCがクリティカルパス。</desc>
+  <rect x="0.5" y="0.5" width="359" height="293" rx="16" fill="#F5F9FC" stroke="#D5E1E9"/>
+  <text id="label-1" x="20" y="36" font-size="20" font-weight="700" fill="#172C40" text-anchor="start">最後までかかるのは何日？</text>
+  <text id="label-2" x="20" y="64" font-size="14" font-weight="400" fill="#43596D" text-anchor="start">同じ日にスタート</text>
+  <text id="label-3" x="340" y="64" font-size="14" font-weight="700" fill="#65418A" text-anchor="end">8日で全部そろう</text>
+  <line x1="20.00" y1="79.00" x2="340.00" y2="79.00" stroke="#D5E1E9" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="20.00" y1="80.00" x2="20.00" y2="201.00" stroke="#D5E1E9" stroke-width="1" stroke-linecap="round"/>
+  <line x1="60.00" y1="80.00" x2="60.00" y2="201.00" stroke="#D5E1E9" stroke-width="1" stroke-linecap="round"/>
+  <line x1="100.00" y1="80.00" x2="100.00" y2="201.00" stroke="#D5E1E9" stroke-width="1" stroke-linecap="round"/>
+  <line x1="140.00" y1="80.00" x2="140.00" y2="201.00" stroke="#D5E1E9" stroke-width="1" stroke-linecap="round"/>
+  <line x1="180.00" y1="80.00" x2="180.00" y2="201.00" stroke="#D5E1E9" stroke-width="1" stroke-linecap="round"/>
+  <line x1="220.00" y1="80.00" x2="220.00" y2="201.00" stroke="#D5E1E9" stroke-width="1" stroke-linecap="round"/>
+  <line x1="260.00" y1="80.00" x2="260.00" y2="201.00" stroke="#D5E1E9" stroke-width="1" stroke-linecap="round"/>
+  <line x1="300.00" y1="80.00" x2="300.00" y2="201.00" stroke="#D5E1E9" stroke-width="1" stroke-linecap="round"/>
+  <line x1="340.00" y1="80.00" x2="340.00" y2="201.00" stroke="#D5E1E9" stroke-width="1" stroke-linecap="round"/>
+  <rect x="20" y="94" width="119" height="42" rx="5" fill="#185696" stroke="none"/>
+  <rect x="141" y="94" width="199" height="42" rx="5" fill="#185696" stroke="none"/>
+  <text id="label-16" x="80" y="121" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">A　3日</text>
+  <text id="label-17" x="240" y="121" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">C　5日</text>
+  <rect x="20" y="154" width="159" height="42" rx="5" fill="#006654" stroke="none"/>
+  <rect x="181" y="154" width="79" height="42" rx="5" fill="#006654" stroke="none"/>
+  <text id="label-20" x="100" y="181" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">B　4日</text>
+  <text id="label-21" x="220" y="181" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">D　2日</text>
+  <line x1="263.00" y1="176.00" x2="336.00" y2="176.00" stroke="#43596D" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="3 4"/>
+  <text id="label-23" x="300" y="166" font-size="14" font-weight="700" fill="#43596D" text-anchor="middle">待つ</text>
+  <text id="label-24" x="260" y="223" font-size="14" font-weight="400" fill="#43596D" text-anchor="middle">6日</text>
+  <text id="label-25" x="340" y="223" font-size="16" font-weight="700" fill="#65418A" text-anchor="end">8日</text>
+  <rect x="20" y="240" width="320" height="36" rx="8" fill="#F0E8FA" stroke="none"/>
+  <text id="label-27" x="180" y="263.0" font-size="15" font-weight="700" fill="#65418A" text-anchor="middle">遅れると全部にひびくのは A → C</text>
+</svg>

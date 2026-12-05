@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" height="330" width="360" viewBox="0 0 360 330" role="img" aria-labelledby="title desc" xml:lang="ja" font-family="Noto Sans CJK JP, Hiragino Sans, Yu Gothic UI, Yu Gothic, Meiryo, sans-serif">
+  <title id="title">クラウドで借りるもの</title>
+  <desc id="desc">SaaSはアプリと動かす仕組みとサーバーを借りる。PaaSは動かす仕組みとサーバーを借り、アプリは自分で用意する。IaaSはサーバーを借り、OSなどとアプリは自分で用意する。</desc>
+  <rect x="0.5" y="0.5" width="359" height="329" rx="16" fill="#F5F9FC" stroke="#D5E1E9"/>
+  <text id="label-1" x="20" y="36" font-size="20" font-weight="700" fill="#172C40" text-anchor="start">クラウドで借りるもの</text>
+  <rect x="20" y="52" width="15" height="15" rx="3" fill="#DFEEFC" stroke="#185696"/>
+  <text id="label-3" x="43" y="65" font-size="14" font-weight="400" fill="#185696" text-anchor="start">貸す会社が管理</text>
+  <rect x="180" y="52" width="15" height="15" rx="3" fill="#DDF3EB" stroke="#006654"/>
+  <text id="label-5" x="203" y="65" font-size="14" font-weight="400" fill="#006654" text-anchor="start">使う人が管理</text>
+  <text id="label-6" x="155.5" y="99" font-size="19" font-weight="700" fill="#172C40" text-anchor="middle">SaaS</text>
+  <text id="label-7" x="230.5" y="99" font-size="19" font-weight="700" fill="#172C40" text-anchor="middle">PaaS</text>
+  <text id="label-8" x="305.5" y="99" font-size="19" font-weight="700" fill="#172C40" text-anchor="middle">IaaS</text>
+  <text id="label-9" x="20" y="142" font-size="15" font-weight="700" fill="#172C40" text-anchor="start">アプリ</text>
+  <rect x="121" y="112" width="69" height="46" rx="5" fill="#DFEEFC" stroke="#185696"/>
+  <text id="label-11" x="155.5" y="140" font-size="14" font-weight="700" fill="#185696" text-anchor="middle">貸す会社</text>
+  <rect x="196" y="112" width="69" height="46" rx="5" fill="#DDF3EB" stroke="#006654"/>
+  <text id="label-13" x="230.5" y="140" font-size="14" font-weight="700" fill="#006654" text-anchor="middle">使う人</text>
+  <rect x="271" y="112" width="69" height="46" rx="5" fill="#DDF3EB" stroke="#006654"/>
+  <text id="label-15" x="305.5" y="140" font-size="14" font-weight="700" fill="#006654" text-anchor="middle">使う人</text>
+  <text id="label-16" x="20" y="190" font-size="15" font-weight="700" fill="#172C40" text-anchor="start">動かす仕組み</text>
+  <text id="label-17" x="20" y="208" font-size="15" font-weight="700" fill="#172C40" text-anchor="start">OSなど</text>
+  <rect x="121" y="169" width="69" height="46" rx="5" fill="#DFEEFC" stroke="#185696"/>
+  <text id="label-19" x="155.5" y="197" font-size="14" font-weight="700" fill="#185696" text-anchor="middle">貸す会社</text>
+  <rect x="196" y="169" width="69" height="46" rx="5" fill="#DFEEFC" stroke="#185696"/>
+  <text id="label-21" x="230.5" y="197" font-size="14" font-weight="700" fill="#185696" text-anchor="middle">貸す会社</text>
+  <rect x="271" y="169" width="69" height="46" rx="5" fill="#DDF3EB" stroke="#006654"/>
+  <text id="label-23" x="305.5" y="197" font-size="14" font-weight="700" fill="#006654" text-anchor="middle">使う人</text>
+  <text id="label-24" x="20" y="247" font-size="15" font-weight="700" fill="#172C40" text-anchor="start">サーバー</text>
+  <text id="label-25" x="20" y="265" font-size="15" font-weight="700" fill="#172C40" text-anchor="start">などの土台</text>
+  <rect x="121" y="226" width="69" height="46" rx="5" fill="#DFEEFC" stroke="#185696"/>
+  <text id="label-27" x="155.5" y="254" font-size="14" font-weight="700" fill="#185696" text-anchor="middle">貸す会社</text>
+  <rect x="196" y="226" width="69" height="46" rx="5" fill="#DFEEFC" stroke="#185696"/>
+  <text id="label-29" x="230.5" y="254" font-size="14" font-weight="700" fill="#185696" text-anchor="middle">貸す会社</text>
+  <rect x="271" y="226" width="69" height="46" rx="5" fill="#DFEEFC" stroke="#185696"/>
+  <text id="label-31" x="305.5" y="254" font-size="14" font-weight="700" fill="#185696" text-anchor="middle">貸す会社</text>
+  <rect x="20" y="287" width="320" height="27" rx="8" fill="#EDF3F7" stroke="none"/>
+  <text id="label-33" x="180" y="305.5" font-size="15" font-weight="700" fill="#172C40" text-anchor="middle">アプリまで借りるのがSaaS</text>
+</svg>

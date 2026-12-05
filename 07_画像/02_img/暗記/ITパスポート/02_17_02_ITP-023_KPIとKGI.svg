@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" height="315" width="360" viewBox="0 0 360 315" role="img" aria-labelledby="title desc" xml:lang="ja" font-family="Noto Sans CJK JP, Hiragino Sans, Yu Gothic UI, Yu Gothic, Meiryo, sans-serif">
+  <title id="title">途中で見る数と、最後に見る数</title>
+  <desc id="desc">毎月見るオンボーディング完了率がKPI。例として新しく来た100人のうち80人が使い始めたら80％。半年後に見る解約率がKGIで、3％以下はその目標値。</desc>
+  <rect x="0.5" y="0.5" width="359" height="314" rx="16" fill="#F5F9FC" stroke="#D5E1E9"/>
+  <text id="label-1" x="20" y="36" font-size="20" font-weight="700" fill="#172C40" text-anchor="start">途中で見る数と、最後に見る数</text>
+  <rect x="20" y="56" width="320" height="102" rx="8" fill="#DFEEFC" stroke="none"/>
+  <text id="label-3" x="34" y="80" font-size="15" font-weight="700" fill="#185696" text-anchor="start">毎月見る</text>
+  <text id="label-4" x="325" y="82" font-size="23" font-weight="700" fill="#185696" text-anchor="end">KPI</text>
+  <text id="label-5" x="34" y="111" font-size="18" font-weight="700" fill="#172C40" text-anchor="start">オンボーディング完了率</text>
+  <text id="label-6" x="34" y="137" font-size="15" font-weight="400" fill="#172C40" text-anchor="start">例　100人のうち80人が完了 → 80％</text>
+  <line x1="180.00" y1="168.00" x2="180.00" y2="190.00" stroke="#43596D" stroke-width="1.7" stroke-linecap="round"/>
+  <path d="M 176.00 184.00 L 180.00 190.00 L 184.00 184.00" fill="none" stroke="#43596D" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="20" y="201" width="320" height="94" rx="8" fill="#DDF3EB" stroke="none"/>
+  <text id="label-10" x="34" y="225" font-size="15" font-weight="700" fill="#006654" text-anchor="start">半年後に見る</text>
+  <text id="label-11" x="325" y="226" font-size="23" font-weight="700" fill="#006654" text-anchor="end">KGI</text>
+  <text id="label-12" x="34" y="269" font-size="19" font-weight="700" fill="#172C40" text-anchor="start">解約率</text>
+  <rect x="160" y="245" width="166" height="34" rx="6" fill="#FFFFFF" stroke="none"/>
+  <text id="label-14" x="243" y="267" font-size="16" font-weight="700" fill="#006654" text-anchor="middle">目標値　3％以下</text>
+</svg>

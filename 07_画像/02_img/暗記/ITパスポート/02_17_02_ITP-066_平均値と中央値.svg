@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" height="303" width="360" viewBox="0 0 360 303" role="img" aria-labelledby="title desc" xml:lang="ja" font-family="Noto Sans CJK JP, Hiragino Sans, Yu Gothic UI, Yu Gothic, Meiryo, sans-serif">
+  <title id="title">待ち時間の平均値と中央値</title>
+  <desc id="desc">3、4、5、6、42分の中央値は5分、平均は12分。42分が100分に変わると、中央値は5分のままで、平均は23.6分になる。</desc>
+  <rect x="0.5" y="0.5" width="359" height="302" rx="16" fill="#F5F9FC" stroke="#D5E1E9"/>
+  <text id="label-1" x="20" y="36" font-size="20" font-weight="700" fill="#172C40" text-anchor="start">待ち時間の平均値と中央値</text>
+  <text id="label-2" x="20" y="66" font-size="15" font-weight="700" fill="#43596D" text-anchor="start">待ち時間の短い順（分）</text>
+  <rect x="20" y="77" width="56" height="36" rx="6" fill="#FFFFFF" stroke="#D5E1E9"/>
+  <text id="label-4" x="48" y="101" font-size="18" font-weight="700" fill="#172C40" text-anchor="middle">3</text>
+  <rect x="86" y="77" width="56" height="36" rx="6" fill="#FFFFFF" stroke="#D5E1E9"/>
+  <text id="label-6" x="114" y="101" font-size="18" font-weight="700" fill="#172C40" text-anchor="middle">4</text>
+  <rect x="152" y="77" width="56" height="36" rx="6" fill="#DDF3EB" stroke="#D5E1E9"/>
+  <text id="label-8" x="180" y="101" font-size="18" font-weight="700" fill="#006654" text-anchor="middle">5</text>
+  <rect x="218" y="77" width="56" height="36" rx="6" fill="#FFFFFF" stroke="#D5E1E9"/>
+  <text id="label-10" x="246" y="101" font-size="18" font-weight="700" fill="#172C40" text-anchor="middle">6</text>
+  <rect x="284" y="77" width="56" height="36" rx="6" fill="#FCEEDB" stroke="#D5E1E9"/>
+  <text id="label-12" x="312" y="101" font-size="18" font-weight="700" fill="#814B13" text-anchor="middle">42</text>
+  <text id="label-13" x="20" y="136" font-size="15" font-weight="700" fill="#006654" text-anchor="start">中央値　5分</text>
+  <text id="label-14" x="340" y="136" font-size="15" font-weight="700" fill="#185696" text-anchor="end">平均値　12分</text>
+  <line x1="20.00" y1="154.00" x2="340.00" y2="154.00" stroke="#D5E1E9" stroke-width="1.5" stroke-linecap="round"/>
+  <text id="label-16" x="20" y="179" font-size="15" font-weight="700" fill="#43596D" text-anchor="start">42分が100分になったら</text>
+  <rect x="20" y="190" width="56" height="36" rx="6" fill="#FFFFFF" stroke="#D5E1E9"/>
+  <text id="label-18" x="48" y="214" font-size="18" font-weight="700" fill="#172C40" text-anchor="middle">3</text>
+  <rect x="86" y="190" width="56" height="36" rx="6" fill="#FFFFFF" stroke="#D5E1E9"/>
+  <text id="label-20" x="114" y="214" font-size="18" font-weight="700" fill="#172C40" text-anchor="middle">4</text>
+  <rect x="152" y="190" width="56" height="36" rx="6" fill="#DDF3EB" stroke="#D5E1E9"/>
+  <text id="label-22" x="180" y="214" font-size="18" font-weight="700" fill="#006654" text-anchor="middle">5</text>
+  <rect x="218" y="190" width="56" height="36" rx="6" fill="#FFFFFF" stroke="#D5E1E9"/>
+  <text id="label-24" x="246" y="214" font-size="18" font-weight="700" fill="#172C40" text-anchor="middle">6</text>
+  <rect x="284" y="190" width="56" height="36" rx="6" fill="#FCEEDB" stroke="#D5E1E9"/>
+  <text id="label-26" x="312" y="214" font-size="18" font-weight="700" fill="#814B13" text-anchor="middle">100</text>
+  <text id="label-27" x="20" y="249" font-size="15" font-weight="700" fill="#006654" text-anchor="start">中央値　5分</text>
+  <text id="label-28" x="340" y="249" font-size="15" font-weight="700" fill="#185696" text-anchor="end">平均値　23.6分</text>
+  <rect x="20" y="261" width="320" height="28" rx="8" fill="#DDF3EB" stroke="none"/>
+  <text id="label-30" x="180" y="280.0" font-size="15" font-weight="700" fill="#006654" text-anchor="middle">真ん中の5分は変わらない</text>
+</svg>

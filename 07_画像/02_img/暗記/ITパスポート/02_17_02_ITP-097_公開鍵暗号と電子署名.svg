@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" height="361" width="360" viewBox="0 0 360 361" role="img" aria-labelledby="title desc" xml:lang="ja" font-family="Noto Sans CJK JP, Hiragino Sans, Yu Gothic UI, Yu Gothic, Meiryo, sans-serif">
+  <title id="title">誰の公開鍵・秘密鍵を使う？</title>
+  <desc id="desc">内容をBさんだけに読ませたいときは、AさんがBさんの公開鍵で暗号化し、Bさんが自分の秘密鍵で復号する。Aさんの署名を確かめるときは、Aさんが自分の秘密鍵で署名し、BさんがAさんの公開鍵で確かめる。</desc>
+  <rect x="0.5" y="0.5" width="359" height="360" rx="16" fill="#F5F9FC" stroke="#D5E1E9"/>
+  <text id="label-1" x="20" y="36" font-size="20" font-weight="700" fill="#172C40" text-anchor="start">誰の公開鍵・秘密鍵を使う？</text>
+  <rect x="20" y="59" width="320" height="132" rx="8" fill="#FFFFFF" stroke="#D5E1E9"/>
+  <text id="label-3" x="32" y="84" font-size="16" font-weight="700" fill="#185696" text-anchor="start">公開鍵暗号</text>
+  <text id="label-4" x="32" y="107" font-size="14" font-weight="400" fill="#43596D" text-anchor="start">Bさんだけが読めるようにする</text>
+  <rect x="32" y="120" width="136" height="60" rx="6" fill="#DFEEFC" stroke="none"/>
+  <text id="label-6" x="100" y="138" font-size="13" font-weight="400" fill="#43596D" text-anchor="middle">送るAさん</text>
+  <text id="label-7" x="100" y="157" font-size="14" font-weight="700" fill="#185696" text-anchor="middle">Bさんの公開鍵</text>
+  <text id="label-8" x="100" y="174" font-size="13" font-weight="400" fill="#172C40" text-anchor="middle">で暗号にする</text>
+  <rect x="192" y="120" width="136" height="60" rx="6" fill="#DFEEFC" stroke="none"/>
+  <text id="label-10" x="260" y="138" font-size="13" font-weight="400" fill="#43596D" text-anchor="middle">受け取るBさん</text>
+  <text id="label-11" x="260" y="157" font-size="14" font-weight="700" fill="#185696" text-anchor="middle">Bさんの秘密鍵</text>
+  <text id="label-12" x="260" y="174" font-size="13" font-weight="400" fill="#172C40" text-anchor="middle">で読める形にもどす</text>
+  <line x1="172.00" y1="150.00" x2="188.00" y2="150.00" stroke="#185696" stroke-width="1.7" stroke-linecap="round"/>
+  <path d="M 182.00 146.00 L 188.00 150.00 L 182.00 154.00" fill="none" stroke="#185696" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="20" y="209" width="320" height="132" rx="8" fill="#FFFFFF" stroke="#D5E1E9"/>
+  <text id="label-16" x="32" y="234" font-size="16" font-weight="700" fill="#006654" text-anchor="start">電子署名</text>
+  <text id="label-17" x="32" y="257" font-size="14" font-weight="400" fill="#43596D" text-anchor="start">Aさんの署名と内容を確かめる</text>
+  <rect x="32" y="270" width="136" height="60" rx="6" fill="#DDF3EB" stroke="none"/>
+  <text id="label-19" x="100" y="288" font-size="13" font-weight="400" fill="#43596D" text-anchor="middle">送るAさん</text>
+  <text id="label-20" x="100" y="307" font-size="14" font-weight="700" fill="#006654" text-anchor="middle">Aさんの秘密鍵</text>
+  <text id="label-21" x="100" y="324" font-size="13" font-weight="400" fill="#172C40" text-anchor="middle">で署名する</text>
+  <rect x="192" y="270" width="136" height="60" rx="6" fill="#DDF3EB" stroke="none"/>
+  <text id="label-23" x="260" y="288" font-size="13" font-weight="400" fill="#43596D" text-anchor="middle">受け取るBさん</text>
+  <text id="label-24" x="260" y="307" font-size="14" font-weight="700" fill="#006654" text-anchor="middle">Aさんの公開鍵</text>
+  <text id="label-25" x="260" y="324" font-size="13" font-weight="400" fill="#172C40" text-anchor="middle">で署名を確かめる</text>
+  <line x1="172.00" y1="300.00" x2="188.00" y2="300.00" stroke="#006654" stroke-width="1.7" stroke-linecap="round"/>
+  <path d="M 182.00 296.00 L 188.00 300.00 L 182.00 304.00" fill="none" stroke="#006654" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

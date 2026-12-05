@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" height="304" width="360" viewBox="0 0 360 304" role="img" aria-labelledby="title desc" xml:lang="ja" font-family="Noto Sans CJK JP, Hiragino Sans, Yu Gothic UI, Yu Gothic, Meiryo, sans-serif">
+  <title id="title">届かなかったときは？</title>
+  <desc id="desc">1、2、3を送って2が届かなかった例。TCPは届かなかった2を送り直して順番をそろえる。UDPには送り直しがないため、この例でアプリに届くのは1と3だけ。</desc>
+  <rect x="0.5" y="0.5" width="359" height="303" rx="16" fill="#F5F9FC" stroke="#D5E1E9"/>
+  <text id="label-1" x="20" y="36" font-size="20" font-weight="700" fill="#172C40" text-anchor="start">届かなかったときは？</text>
+  <text id="label-2" x="20" y="62" font-size="15" font-weight="400" fill="#43596D" text-anchor="start">1・2・3 を送って、2が届かなかった例</text>
+  <rect x="20" y="78" width="320" height="89" rx="8" fill="#FFFFFF" stroke="#D5E1E9"/>
+  <text id="label-4" x="32" y="106" font-size="20" font-weight="700" fill="#185696" text-anchor="start">TCP</text>
+  <text id="label-5" x="32" y="131" font-size="14" font-weight="400" fill="#43596D" text-anchor="start">2を送り直す</text>
+  <text id="label-6" x="32" y="151" font-size="14" font-weight="400" fill="#43596D" text-anchor="start">順番をそろえる</text>
+  <text id="label-7" x="203" y="109" font-size="14" font-weight="400" fill="#43596D" text-anchor="start">アプリに渡す</text>
+  <rect x="203" y="122" width="34" height="31" rx="5" fill="#DFEEFC" stroke="#185696"/>
+  <text id="label-9" x="220" y="144" font-size="16" font-weight="700" fill="#185696" text-anchor="middle">1</text>
+  <rect x="244" y="122" width="34" height="31" rx="5" fill="#DFEEFC" stroke="#185696"/>
+  <text id="label-11" x="261" y="144" font-size="16" font-weight="700" fill="#185696" text-anchor="middle">2</text>
+  <rect x="285" y="122" width="34" height="31" rx="5" fill="#DFEEFC" stroke="#185696"/>
+  <text id="label-13" x="302" y="144" font-size="16" font-weight="700" fill="#185696" text-anchor="middle">3</text>
+  <rect x="20" y="180" width="320" height="99" rx="8" fill="#FFFFFF" stroke="#D5E1E9"/>
+  <text id="label-15" x="32" y="209" font-size="20" font-weight="700" fill="#006654" text-anchor="start">UDP</text>
+  <text id="label-16" x="32" y="234" font-size="14" font-weight="400" fill="#43596D" text-anchor="start">UDPの仕組みでは</text>
+  <text id="label-17" x="32" y="255" font-size="14" font-weight="400" fill="#43596D" text-anchor="start">送り直さない</text>
+  <text id="label-18" x="203" y="213" font-size="14" font-weight="400" fill="#43596D" text-anchor="start">この例で届いた分</text>
+  <rect x="203" y="230" width="34" height="31" rx="5" fill="#DDF3EB" stroke="#006654"/>
+  <text id="label-20" x="220" y="252" font-size="16" font-weight="700" fill="#006654" text-anchor="middle">1</text>
+  <rect x="244" y="230" width="34" height="31" rx="5" fill="#EDF3F7" stroke="#AABCC8"/>
+  <text id="label-22" x="261" y="252" font-size="16" font-weight="700" fill="#43596D" text-anchor="middle">—</text>
+  <rect x="285" y="230" width="34" height="31" rx="5" fill="#DDF3EB" stroke="#006654"/>
+  <text id="label-24" x="302" y="252" font-size="16" font-weight="700" fill="#006654" text-anchor="middle">3</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" height="333" width="360" viewBox="0 0 360 333" role="img" aria-labelledby="title desc" xml:lang="ja" font-family="Noto Sans CJK JP, Hiragino Sans, Yu Gothic UI, Yu Gothic, Meiryo, sans-serif">
+  <title id="title">入れた順に出る？</title>
+  <desc id="desc">A、B、Cの順に入れる。キューは列の先頭のAから取り出すのでA、B、Cの順。スタックは積んだ一番上のCを取るのでC、B、Aの順。</desc>
+  <rect x="0.5" y="0.5" width="359" height="332" rx="16" fill="#F5F9FC" stroke="#D5E1E9"/>
+  <text id="label-1" x="20" y="36" font-size="20" font-weight="700" fill="#172C40" text-anchor="start">入れた順に出る？</text>
+  <text id="label-2" x="20" y="62" font-size="15" font-weight="400" fill="#43596D" text-anchor="start">どちらも A、B、C の順に入れる</text>
+  <rect x="20" y="80" width="320" height="94" rx="8" fill="#FFFFFF" stroke="#D5E1E9"/>
+  <text id="label-4" x="34" y="104" font-size="17" font-weight="700" fill="#185696" text-anchor="start">キュー</text>
+  <text id="label-5" x="326" y="104" font-size="15" font-weight="700" fill="#185696" text-anchor="end">先入れ先出し</text>
+  <rect x="94" y="118" width="40" height="37" rx="6" fill="#185696" stroke="none"/>
+  <text id="label-7" x="114" y="143" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">A</text>
+  <rect x="145" y="118" width="40" height="37" rx="6" fill="#DFEEFC" stroke="none"/>
+  <text id="label-9" x="165" y="143" font-size="18" font-weight="700" fill="#185696" text-anchor="middle">B</text>
+  <rect x="196" y="118" width="40" height="37" rx="6" fill="#DFEEFC" stroke="none"/>
+  <text id="label-11" x="216" y="143" font-size="18" font-weight="700" fill="#185696" text-anchor="middle">C</text>
+  <line x1="88.00" y1="136.00" x2="70.00" y2="136.00" stroke="#185696" stroke-width="1.7" stroke-linecap="round"/>
+  <path d="M 76.00 132.00 L 70.00 136.00 L 76.00 140.00" fill="none" stroke="#185696" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  <text id="label-14" x="32" y="141" font-size="14" font-weight="700" fill="#185696" text-anchor="start">出る</text>
+  <line x1="280.00" y1="136.00" x2="243.00" y2="136.00" stroke="#185696" stroke-width="1.7" stroke-linecap="round"/>
+  <path d="M 249.00 132.00 L 243.00 136.00 L 249.00 140.00" fill="none" stroke="#185696" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  <text id="label-17" x="284" y="141" font-size="14" font-weight="700" fill="#185696" text-anchor="start">入る</text>
+  <rect x="20" y="190" width="320" height="123" rx="8" fill="#FFFFFF" stroke="#D5E1E9"/>
+  <text id="label-19" x="34" y="216" font-size="17" font-weight="700" fill="#006654" text-anchor="start">スタック</text>
+  <text id="label-20" x="326" y="216" font-size="15" font-weight="700" fill="#006654" text-anchor="end">後入れ先出し</text>
+  <rect x="130" y="240" width="100" height="17" rx="6" fill="#006654" stroke="none"/>
+  <text id="label-22" x="180" y="253" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">C</text>
+  <rect x="130" y="260" width="100" height="17" rx="6" fill="#DDF3EB" stroke="none"/>
+  <text id="label-24" x="180" y="273" font-size="14" font-weight="700" fill="#006654" text-anchor="middle">B</text>
+  <rect x="130" y="280" width="100" height="17" rx="6" fill="#DDF3EB" stroke="none"/>
+  <text id="label-26" x="180" y="293" font-size="14" font-weight="700" fill="#006654" text-anchor="middle">A</text>
+  <line x1="118.00" y1="269.00" x2="118.00" y2="241.00" stroke="#006654" stroke-width="1.7" stroke-linecap="round"/>
+  <path d="M 114.00 247.00 L 118.00 241.00 L 122.00 247.00" fill="none" stroke="#006654" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  <text id="label-29" x="84" y="249" font-size="14" font-weight="700" fill="#006654" text-anchor="end">出る</text>
+  <line x1="242.00" y1="230.00" x2="242.00" y2="249.00" stroke="#006654" stroke-width="1.7" stroke-linecap="round"/>
+  <path d="M 238.00 243.00 L 242.00 249.00 L 246.00 243.00" fill="none" stroke="#006654" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  <text id="label-32" x="268" y="250" font-size="14" font-weight="700" fill="#006654" text-anchor="start">入る</text>
+</svg>

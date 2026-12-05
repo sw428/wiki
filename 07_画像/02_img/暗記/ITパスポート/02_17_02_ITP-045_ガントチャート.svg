@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" height="258" width="360" viewBox="0 0 360 258" role="img" aria-labelledby="title desc" xml:lang="ja" font-family="Noto Sans CJK JP, Hiragino Sans, Yu Gothic UI, Yu Gothic, Meiryo, sans-serif">
+  <title id="title">棒で作業の日を見せる</title>
+  <desc id="desc">記事を書く期間は1日から3日。絵をかく期間は2日から4日。棒が重なる2日と3日は両方の作業を進める。</desc>
+  <rect x="0.5" y="0.5" width="359" height="257" rx="16" fill="#F5F9FC" stroke="#D5E1E9"/>
+  <text id="label-1" x="20" y="36" font-size="20" font-weight="700" fill="#172C40" text-anchor="start">棒で作業の日を見せる</text>
+  <rect x="113" y="91" width="212" height="108" rx="0" fill="#FFFFFF" stroke="none"/>
+  <rect x="166" y="91" width="106" height="108" rx="0" fill="#EDF3F7" stroke="none"/>
+  <text id="label-4" x="139.5" y="80" font-size="15" font-weight="700" fill="#43596D" text-anchor="middle">1日</text>
+  <text id="label-5" x="192.5" y="80" font-size="15" font-weight="700" fill="#43596D" text-anchor="middle">2日</text>
+  <text id="label-6" x="245.5" y="80" font-size="15" font-weight="700" fill="#43596D" text-anchor="middle">3日</text>
+  <text id="label-7" x="298.5" y="80" font-size="15" font-weight="700" fill="#43596D" text-anchor="middle">4日</text>
+  <line x1="113.00" y1="91.00" x2="113.00" y2="199.00" stroke="#D5E1E9" stroke-width="1.3" stroke-linecap="round"/>
+  <line x1="166.00" y1="91.00" x2="166.00" y2="199.00" stroke="#D5E1E9" stroke-width="1.3" stroke-linecap="round"/>
+  <line x1="219.00" y1="91.00" x2="219.00" y2="199.00" stroke="#D5E1E9" stroke-width="1.3" stroke-linecap="round"/>
+  <line x1="272.00" y1="91.00" x2="272.00" y2="199.00" stroke="#D5E1E9" stroke-width="1.3" stroke-linecap="round"/>
+  <line x1="325.00" y1="91.00" x2="325.00" y2="199.00" stroke="#D5E1E9" stroke-width="1.3" stroke-linecap="round"/>
+  <line x1="113.00" y1="91.00" x2="325.00" y2="91.00" stroke="#D5E1E9" stroke-width="1.3" stroke-linecap="round"/>
+  <line x1="113.00" y1="145.00" x2="325.00" y2="145.00" stroke="#D5E1E9" stroke-width="1.3" stroke-linecap="round"/>
+  <line x1="113.00" y1="199.00" x2="325.00" y2="199.00" stroke="#D5E1E9" stroke-width="1.3" stroke-linecap="round"/>
+  <text id="label-16" x="20" y="124" font-size="15" font-weight="700" fill="#172C40" text-anchor="start">記事を書く</text>
+  <text id="label-17" x="20" y="178" font-size="15" font-weight="700" fill="#172C40" text-anchor="start">絵をかく</text>
+  <rect x="116" y="107" width="153" height="24" rx="5" fill="#185696" stroke="none"/>
+  <rect x="169" y="161" width="153" height="24" rx="5" fill="#006654" stroke="none"/>
+  <rect x="20" y="208" width="320" height="32" rx="8" fill="#DDF3EB" stroke="none"/>
+  <text id="label-21" x="180" y="229.0" font-size="15" font-weight="700" fill="#006654" text-anchor="middle">2日と3日は、二つの作業を進める</text>
+</svg>

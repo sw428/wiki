@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" height="332" width="360" viewBox="0 0 360 332" role="img" aria-labelledby="title desc" xml:lang="ja" font-family="Noto Sans CJK JP, Hiragino Sans, Yu Gothic UI, Yu Gothic, Meiryo, sans-serif">
+  <title id="title">お金を送る二つの作業</title>
+  <desc id="desc">Aさんのお金を100円減らし、Bさんのお金を100円増やす。両方できたら結果を残す。増やす作業が失敗したら、減らした分を取り消す。</desc>
+  <rect x="0.5" y="0.5" width="359" height="331" rx="16" fill="#F5F9FC" stroke="#D5E1E9"/>
+  <text id="label-1" x="20" y="36" font-size="20" font-weight="700" fill="#172C40" text-anchor="start">お金を送る二つの作業</text>
+  <text id="label-2" x="20" y="62" font-size="15" font-weight="400" fill="#43596D" text-anchor="start">二つを一つのセットにする</text>
+  <rect x="20" y="77" width="320" height="111" rx="10" fill="#FFFFFF" stroke="#D5E1E9"/>
+  <text id="label-4" x="39" y="106" font-size="17" font-weight="700" fill="#172C40" text-anchor="start">① Aさんのお金を100円へらす</text>
+  <line x1="47.00" y1="117.00" x2="47.00" y2="142.00" stroke="#185696" stroke-width="1.7" stroke-linecap="round"/>
+  <path d="M 43.00 136.00 L 47.00 142.00 L 51.00 136.00" fill="none" stroke="#185696" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  <text id="label-7" x="39" y="170" font-size="17" font-weight="700" fill="#172C40" text-anchor="start">② Bさんのお金を100円ふやす</text>
+  <path d="M 180.00 189.00 L 180.00 204.00 L 96.00 204.00 L 96.00 226.00" fill="none" stroke="#43596D" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 180.00 204.00 L 264.00 204.00 L 264.00 226.00" fill="none" stroke="#43596D" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 92.00 220.00 L 96.00 226.00 L 100.00 220.00" fill="none" stroke="#43596D" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 260.00 220.00 L 264.00 226.00 L 268.00 220.00" fill="none" stroke="#43596D" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="20" y="232" width="152" height="80" rx="8" fill="#DDF3EB" stroke="none"/>
+  <text id="label-13" x="96" y="257" font-size="15" font-weight="700" fill="#006654" text-anchor="middle">②までできた</text>
+  <text id="label-14" x="96" y="280" font-size="14" font-weight="400" fill="#172C40" text-anchor="middle">①と②の結果を</text>
+  <text id="label-15" x="96" y="298" font-size="14" font-weight="400" fill="#172C40" text-anchor="middle">そのまま残す</text>
+  <rect x="188" y="232" width="152" height="80" rx="8" fill="#FCEEDB" stroke="none"/>
+  <text id="label-17" x="264" y="257" font-size="15" font-weight="700" fill="#814B13" text-anchor="middle">②ができなかった</text>
+  <text id="label-18" x="264" y="280" font-size="14" font-weight="400" fill="#172C40" text-anchor="middle">①でへらした</text>
+  <text id="label-19" x="264" y="298" font-size="14" font-weight="400" fill="#172C40" text-anchor="middle">100円を元にもどす</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" height="380" width="360" viewBox="0 0 360 380" role="img" aria-labelledby="title desc" xml:lang="ja" font-family="Noto Sans CJK JP, Hiragino Sans, Yu Gothic UI, Yu Gothic, Meiryo, sans-serif">
+  <title id="title">いくつ売れば、もうけが0円？</title>
+  <desc id="desc">一個1,200円で売り、変動費が一個700円、固定費が12万円。240個で売上とかかったお金が同じ28万8,000円になり、利益が0円になる。</desc>
+  <rect x="0.5" y="0.5" width="359" height="379" rx="16" fill="#F5F9FC" stroke="#D5E1E9"/>
+  <text id="label-1" x="20" y="36" font-size="20" font-weight="700" fill="#172C40" text-anchor="start">いくつ売れば、もうけが0円？</text>
+  <line x1="22.00" y1="58.00" x2="42.00" y2="58.00" stroke="#185696" stroke-width="2.7" stroke-linecap="round"/>
+  <text id="label-3" x="48" y="63" font-size="14" font-weight="400" fill="#185696" text-anchor="start">売って得たお金</text>
+  <line x1="182.00" y1="58.00" x2="202.00" y2="58.00" stroke="#814B13" stroke-width="2.7" stroke-linecap="round" stroke-dasharray="7 4"/>
+  <text id="label-5" x="208" y="63" font-size="14" font-weight="400" fill="#814B13" text-anchor="start">かかったお金</text>
+  <text id="label-6" x="20" y="92" font-size="14" font-weight="400" fill="#43596D" text-anchor="start">お金（万円）</text>
+  <line x1="53.00" y1="249.00" x2="327.00" y2="249.00" stroke="#D5E1E9" stroke-width="1.5" stroke-linecap="round"/>
+  <text id="label-8" x="45" y="254.0" font-size="13" font-weight="400" fill="#43596D" text-anchor="end">0</text>
+  <line x1="53.00" y1="208.17" x2="327.00" y2="208.17" stroke="#D5E1E9" stroke-width="1.5" stroke-linecap="round"/>
+  <text id="label-10" x="45" y="213.16666666666666" font-size="13" font-weight="400" fill="#43596D" text-anchor="end">12</text>
+  <line x1="53.00" y1="151.00" x2="327.00" y2="151.00" stroke="#D5E1E9" stroke-width="1.5" stroke-linecap="round"/>
+  <text id="label-12" x="45" y="156.0" font-size="13" font-weight="400" fill="#43596D" text-anchor="end">28.8</text>
+  <line x1="53.00" y1="249.00" x2="327.00" y2="249.00" stroke="#43596D" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="53.00" y1="249.00" x2="53.00" y2="102.00" stroke="#43596D" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="235.67" y1="249.00" x2="235.67" y2="151.00" stroke="#65418A" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="3 4"/>
+  <line x1="53.00" y1="249.00" x2="327.00" y2="102.00" stroke="#185696" stroke-width="2.7" stroke-linecap="round"/>
+  <line x1="53.00" y1="208.17" x2="327.00" y2="122.42" stroke="#814B13" stroke-width="2.7" stroke-linecap="round" stroke-dasharray="7 4"/>
+  <circle cx="235.67" cy="151.00" r="6" fill="#65418A" stroke="#FFFFFF" stroke-width="1.6"/>
+  <text id="label-19" x="235.66666666666666" y="270" font-size="16" font-weight="700" fill="#65418A" text-anchor="middle">240</text>
+  <text id="label-20" x="327" y="269" font-size="13" font-weight="400" fill="#43596D" text-anchor="middle">360</text>
+  <text id="label-21" x="327" y="291" font-size="14" font-weight="400" fill="#43596D" text-anchor="end">売れた数（個）</text>
+  <rect x="20" y="312" width="320" height="48" rx="8" fill="#F0E8FA" stroke="none"/>
+  <text id="label-23" x="180" y="333" font-size="16" font-weight="700" fill="#65418A" text-anchor="middle">交わるところで、もうけが0円</text>
+  <text id="label-24" x="180" y="352" font-size="14" font-weight="400" fill="#172C40" text-anchor="middle">12万円 ÷ 一つ分の500円 ＝ 240個</text>
+</svg>

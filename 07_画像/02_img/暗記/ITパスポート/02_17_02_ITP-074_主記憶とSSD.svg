@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" height="347" width="360" viewBox="0 0 360 347" role="img" aria-labelledby="title desc" xml:lang="ja" font-family="Noto Sans CJK JP, Hiragino Sans, Yu Gothic UI, Yu Gothic, Meiryo, sans-serif">
+  <title id="title">作業する場所と、しまう場所</title>
+  <desc id="desc">CPUは命令を実行する。キャッシュメモリはよく使うデータを置く近い場所。主記憶のRAMは今使うものを広げる机。SSDは保存したファイルを残す戸棚。</desc>
+  <rect x="0.5" y="0.5" width="359" height="346" rx="16" fill="#F5F9FC" stroke="#D5E1E9"/>
+  <text id="label-1" x="20" y="36" font-size="20" font-weight="700" fill="#172C40" text-anchor="start">作業する場所と、しまう場所</text>
+  <rect x="20" y="57" width="320" height="62" rx="8" fill="#FFFFFF" stroke="#D5E1E9"/>
+  <rect x="29" y="66" width="98" height="44" rx="6" fill="#DFEEFC" stroke="none"/>
+  <text id="label-4" x="78" y="93" font-size="14" font-weight="700" fill="#185696" text-anchor="middle">作業する人</text>
+  <text id="label-5" x="139" y="84" font-size="16" font-weight="700" fill="#172C40" text-anchor="start">CPU</text>
+  <text id="label-6" x="139" y="105" font-size="13" font-weight="400" fill="#43596D" text-anchor="start">命令を読んで、そのとおりに動く</text>
+  <rect x="20" y="126" width="320" height="62" rx="8" fill="#FFFFFF" stroke="#D5E1E9"/>
+  <rect x="29" y="135" width="98" height="44" rx="6" fill="#DDF3EB" stroke="none"/>
+  <text id="label-9" x="78" y="162" font-size="14" font-weight="700" fill="#006654" text-anchor="middle">机のすぐ手元</text>
+  <text id="label-10" x="139" y="153" font-size="16" font-weight="700" fill="#172C40" text-anchor="start">キャッシュメモリ</text>
+  <text id="label-11" x="139" y="174" font-size="13" font-weight="400" fill="#43596D" text-anchor="start">よく使うものを速く取れる</text>
+  <rect x="20" y="195" width="320" height="62" rx="8" fill="#FFFFFF" stroke="#D5E1E9"/>
+  <rect x="29" y="204" width="98" height="44" rx="6" fill="#DDF3EB" stroke="none"/>
+  <text id="label-14" x="78" y="231" font-size="14" font-weight="700" fill="#006654" text-anchor="middle">机の上</text>
+  <text id="label-15" x="139" y="222" font-size="16" font-weight="700" fill="#172C40" text-anchor="start">主記憶（RAM）</text>
+  <text id="label-16" x="139" y="243" font-size="13" font-weight="400" fill="#43596D" text-anchor="start">作業中のものを広げる</text>
+  <rect x="20" y="264" width="320" height="62" rx="8" fill="#FFFFFF" stroke="#D5E1E9"/>
+  <rect x="29" y="273" width="98" height="44" rx="6" fill="#FCEEDB" stroke="none"/>
+  <text id="label-19" x="78" y="300" font-size="14" font-weight="700" fill="#814B13" text-anchor="middle">戸棚</text>
+  <text id="label-20" x="139" y="291" font-size="16" font-weight="700" fill="#172C40" text-anchor="start">SSD</text>
+  <text id="label-21" x="139" y="312" font-size="13" font-weight="400" fill="#43596D" text-anchor="start">電源を切ってもファイルが残る</text>
+</svg>

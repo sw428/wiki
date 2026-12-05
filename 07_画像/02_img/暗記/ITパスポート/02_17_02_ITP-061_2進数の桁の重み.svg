@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" height="270" width="360" viewBox="0 0 360 270" role="img" aria-labelledby="title desc" xml:lang="ja" font-family="Noto Sans CJK JP, Hiragino Sans, Yu Gothic UI, Yu Gothic, Meiryo, sans-serif">
+  <title id="title">2進数の 10110 を読む</title>
+  <desc id="desc">桁の重みは左から16、8、4、2、1。1がある桁の16、4、2だけを足して22。</desc>
+  <rect x="0.5" y="0.5" width="359" height="269" rx="16" fill="#F5F9FC" stroke="#D5E1E9"/>
+  <text id="label-1" x="20" y="36" font-size="20" font-weight="700" fill="#172C40" text-anchor="start">2進数の 10110 を読む</text>
+  <text id="label-2" x="20" y="64" font-size="14" font-weight="400" fill="#43596D" text-anchor="start">その場所の大きさ</text>
+  <rect x="20" y="76" width="56" height="102" rx="7" fill="#DFEEFC" stroke="#D5E1E9"/>
+  <text id="label-4" x="48" y="106" font-size="19" font-weight="700" fill="#185696" text-anchor="middle">16</text>
+  <line x1="29.00" y1="121.00" x2="67.00" y2="121.00" stroke="#D5E1E9" stroke-width="1.5" stroke-linecap="round"/>
+  <text id="label-6" x="48" y="155" font-size="26" font-weight="700" fill="#185696" text-anchor="middle">1</text>
+  <line x1="48.00" y1="185.00" x2="48.00" y2="200.00" stroke="#185696" stroke-width="1.7" stroke-linecap="round"/>
+  <path d="M 44.00 194.00 L 48.00 200.00 L 52.00 194.00" fill="none" stroke="#185696" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="86" y="76" width="56" height="102" rx="7" fill="#EDF3F7" stroke="#D5E1E9"/>
+  <text id="label-10" x="114" y="106" font-size="19" font-weight="700" fill="#43596D" text-anchor="middle">8</text>
+  <line x1="95.00" y1="121.00" x2="133.00" y2="121.00" stroke="#D5E1E9" stroke-width="1.5" stroke-linecap="round"/>
+  <text id="label-12" x="114" y="155" font-size="26" font-weight="700" fill="#43596D" text-anchor="middle">0</text>
+  <rect x="152" y="76" width="56" height="102" rx="7" fill="#DFEEFC" stroke="#D5E1E9"/>
+  <text id="label-14" x="180" y="106" font-size="19" font-weight="700" fill="#185696" text-anchor="middle">4</text>
+  <line x1="161.00" y1="121.00" x2="199.00" y2="121.00" stroke="#D5E1E9" stroke-width="1.5" stroke-linecap="round"/>
+  <text id="label-16" x="180" y="155" font-size="26" font-weight="700" fill="#185696" text-anchor="middle">1</text>
+  <line x1="180.00" y1="185.00" x2="180.00" y2="200.00" stroke="#185696" stroke-width="1.7" stroke-linecap="round"/>
+  <path d="M 176.00 194.00 L 180.00 200.00 L 184.00 194.00" fill="none" stroke="#185696" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="218" y="76" width="56" height="102" rx="7" fill="#DFEEFC" stroke="#D5E1E9"/>
+  <text id="label-20" x="246" y="106" font-size="19" font-weight="700" fill="#185696" text-anchor="middle">2</text>
+  <line x1="227.00" y1="121.00" x2="265.00" y2="121.00" stroke="#D5E1E9" stroke-width="1.5" stroke-linecap="round"/>
+  <text id="label-22" x="246" y="155" font-size="26" font-weight="700" fill="#185696" text-anchor="middle">1</text>
+  <line x1="246.00" y1="185.00" x2="246.00" y2="200.00" stroke="#185696" stroke-width="1.7" stroke-linecap="round"/>
+  <path d="M 242.00 194.00 L 246.00 200.00 L 250.00 194.00" fill="none" stroke="#185696" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="284" y="76" width="56" height="102" rx="7" fill="#EDF3F7" stroke="#D5E1E9"/>
+  <text id="label-26" x="312" y="106" font-size="19" font-weight="700" fill="#43596D" text-anchor="middle">1</text>
+  <line x1="293.00" y1="121.00" x2="331.00" y2="121.00" stroke="#D5E1E9" stroke-width="1.5" stroke-linecap="round"/>
+  <text id="label-28" x="312" y="155" font-size="26" font-weight="700" fill="#43596D" text-anchor="middle">0</text>
+  <rect x="20" y="213" width="320" height="36" rx="8" fill="#DFEEFC" stroke="none"/>
+  <text id="label-30" x="180" y="236.0" font-size="15" font-weight="700" fill="#185696" text-anchor="middle">1の場所だけ足す　16 ＋ 4 ＋ 2 ＝ 22</text>
+</svg>
