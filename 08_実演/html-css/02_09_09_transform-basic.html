@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>個別プロパティと変形関数</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#202124;background:#fff;font:15px/1.7 system-ui,sans-serif}main{max-width:780px;margin:auto;padding:20px 16px 36px}p{margin:0 0 20px}code{font: .93em/1.5 ui-monospace,Consolas,monospace;background:#f4f4f4;padding:1px 4px;border-radius:3px}table{width:100%;border-collapse:collapse;text-align:left}th,td{padding:12px 4px;border-bottom:1px solid #e8e8e8;vertical-align:top}th:first-child{width:32%}h2{font-size:18px;margin:28px 0 10px}h3{font:600 15px/1.5 ui-monospace,Consolas,monospace;margin:0 0 12px}.pair{border:1px solid #e4e4e4;border-radius:10px;padding:12px;margin:12px 0}.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.caption{font-size:12px;color:#666;margin-bottom:7px}.syntax{display:block;background:#f4f4f4;padding:8px;min-height:58px;overflow-wrap:anywhere}.stage{height:116px;position:relative;display:grid;place-items:center;overflow:hidden;margin:4px 0;background:linear-gradient(to right,transparent calc(50% - .5px),#ddd calc(50% - .5px),#ddd calc(50% + .5px),transparent calc(50% + .5px)),linear-gradient(to bottom,transparent calc(50% - .5px),#ddd calc(50% - .5px),#ddd calc(50% + .5px),transparent calc(50% + .5px))}.ghost,.shape{width:50px;height:20px;grid-area:1/1;border-radius:2px}.ghost{border:1px dashed #aaa;background:#eee9}.shape{background:#4085c5;transition:transform .35s,translate .35s,rotate .35s,scale .35s}.controls{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:8px}button{font:inherit;font-size:13px;border:1px solid #ccc;background:#fff;padding:5px 15px;border-radius:6px;cursor:pointer}button:hover{background:#f5f5f5}button:focus-visible{outline:2px solid #4085c5;outline-offset:2px}.status{font-size:12px;color:#666}@media(max-width:420px){main{padding:16px 10px}.pair{padding:9px}.grid{gap:8px}.syntax{font-size:11px;padding:6px;min-height:60px}th:first-child{width:36%}td code{white-space:nowrap}}@media(prefers-reduced-motion:reduce){.shape{transition:none}}
+</style>
+</head>
+<body><main>
+<p><code>transform</code> は、複数の<strong>変形関数</strong>を値として指定できるプロパティです。独立したプロパティに対応する関数がありますが、ショートハンド・ロングハンドの関係ではありません。</p>
+<table><thead><tr><th>独立したプロパティ</th><th><code>transform</code> 内で使える関数</th></tr></thead><tbody>
+<tr><td><code>translate</code></td><td><code>translate()</code>、<code>translateX()</code>、<code>translateY()</code></td></tr>
+<tr><td><code>rotate</code></td><td><code>rotate()</code></td></tr>
+<tr><td><code>scale</code></td><td><code>scale()</code>、<code>scaleX()</code>、<code>scaleY()</code></td></tr>
+</tbody></table>
+<div id="demos"></div>
+</main>
+<script>
+const groups=[
+ {name:'translate',desc:'移動',items:[['translate()','translate','10px 10px','translate(10px, 10px)'],['translateX()','translate','10px 0','translateX(10px)'],['translateY()','translate','0 10px','translateY(10px)']]},
+ {name:'rotate',desc:'回転',items:[['rotate()','rotate','-45deg','rotate(-45deg)']]},
+ {name:'scale',desc:'拡大・縮小',items:[['scale()','scale','1.5','scale(1.5)'],['scaleX()','scale','1.5 1','scaleX(1.5)'],['scaleY()','scale','1 1.5','scaleY(1.5)']]}
+];
+const root=document.querySelector('#demos');
+for(const group of groups){
+ const sec=document.createElement('section');
+ const heading=document.createElement('h2');heading.textContent=`${group.name}（${group.desc}）`;sec.append(heading);
+ for(const [name,prop,value,fn] of group.items){
+  const pair=document.createElement('div');pair.className='pair';
+  pair.innerHTML=`<h3>${name}</h3><div class="grid"><div><div class="caption">独立したプロパティ</div><code class="syntax">${prop}: ${value};</code><div class="stage" aria-hidden="true"><div class="ghost"></div><div class="shape"></div></div></div><div><div class="caption">transform の変形関数</div><code class="syntax">transform: ${fn};</code><div class="stage" aria-hidden="true"><div class="ghost"></div><div class="shape"></div></div></div></div><div class="controls"><span class="status" aria-live="polite">変形前</span><button type="button" aria-pressed="false">変形する</button></div>`;
+  const [left,right]=pair.querySelectorAll('.shape');const button=pair.querySelector('button');const status=pair.querySelector('.status');let active=false;
+  button.addEventListener('click',()=>{active=!active;left.style.setProperty(prop,active?value:'none');right.style.transform=active?fn:'none';button.textContent=active?'元に戻す':'変形する';button.setAttribute('aria-pressed',String(active));status.textContent=active?'変形後：同じ結果':'変形前';});
+  sec.append(pair);
+ }
+ root.append(sec);
+}
+</script></body></html>
