@@ -6,6 +6,10 @@
 
 [個別プロパティと変形関数を比べる](../../../08_%E5%AE%9F%E6%BC%94/html-css/02_09_09_transform-basic.html)
 
+## rotate()の回転方向
+
+[rotate()の回転方向を操作する](../../../08_%E5%AE%9F%E6%BC%94/html-css/02_09_09_rotate-direction.html)
+
 ## transformの適用順序
 
 **座標系を変形するという観点では、左から右です。**
