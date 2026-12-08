@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>実行文と条件分岐の関係</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f7f9;color:#222;font-family:Meiryo,system-ui,sans-serif;line-height:1.7}main{max-width:800px;margin:auto;padding:24px 16px 48px}h1{font-size:clamp(20px,4vw,28px);line-height:1.4;margin:0 0 12px}h2{font-size:16px;margin:0 0 8px}p{margin:0 0 12px}.intro{color:#555;font-size:14px}.panel{background:white;border:1px solid #d9dde3;border-radius:10px;padding:16px;margin:16px 0}.action{display:flex;justify-content:flex-start;align-items:center}.trigger{background:#fff;border:1px solid #b6bec8;border-radius:6px;padding:10px 18px;min-height:44px}.trigger.active{border-color:#344b69;background:#e2e7ef}#panel{margin-top:12px;padding:16px;background:#f5f6f8;border:1px solid #d9dde3;border-radius:6px}#panel[hidden]{display:none}button{font:inherit;cursor:pointer}button:focus-visible{outline:3px solid #647b9a;outline-offset:3px}button:disabled{cursor:default;opacity:.45}.controls{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.controls button{border:1px solid #bcc4ce;border-radius:6px;background:#fff;padding:9px 14px;font-size:14px}.controls .primary{background:#27384e;color:white;border-color:#27384e}.code{background:#f5f6f8;border:1px solid #dce0e5;border-radius:6px;padding:10px 0;overflow:auto;font:clamp(11px,2.8vw,14px)/1.8 Consolas,monospace;white-space:pre}.line{display:block;padding:0 8px;border-left:3px solid transparent;min-width:max-content}.line.current{border-color:#344b69;background:#e2e7ef;font-weight:bold}.line.skipped{color:#777;text-decoration:line-through}.steps{display:grid;gap:0}.step{border:1px solid #d9dde3;border-radius:8px;padding:12px;min-width:0}.step.current{border:2px solid #344b69;padding:11px;background:#f3f5f8}.step h3{font-size:14px;margin:0 0 6px}.step p{font-size:13px;color:#555;margin:4px 0 0}.arrow{text-align:center;line-height:1.5;color:#65707e;font-size:20px}.branch{display:grid;grid-template-columns:1fr 1fr;gap:8px}.step code{font-size:12px;overflow-wrap:anywhere}code{font-family:Consolas,monospace}.state{display:grid;gap:8px;margin-top:12px}.state div{padding:8px 10px;background:#f5f6f8;border-radius:5px}.state small{display:block;color:#555}.state code{font-size:13px;overflow-wrap:anywhere}.status{min-height:3em;font-size:14px;margin:12px 0 0}.note{border-left:3px solid #758497;padding-left:12px;font-size:14px}.tag{font-size:12px;color:#555}.done{font-weight:bold}.layout{display:grid;gap:16px}@media(min-width:700px){.layout{grid-template-columns:1fr 1fr;align-items:start}.layout .panel{margin:0}}@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body><main>
+<h1>実行文と条件分岐の関係</h1>
+<p class="intro">上の実行文は条件分岐に囲まれていません。先にボタンの状態を変更し、その結果を if が確認します。</p>
+<section class="panel" aria-label="動作デモ">
+<div class="action"><button id="button" class="trigger" aria-controls="panel" aria-expanded="false">パネルの開閉</button></div>
+<div id="panel" hidden>パネルの内容が表示されています。</div>
+<div class="controls"><button class="primary" id="next">1ステップ実行</button><button id="reset">リセット</button></div>
+<p class="intro">ボタン：1回分をまとめて実行 ／ 1ステップ実行：処理を順番に確認</p>
+<div class="state"><div><small>ボタンの現在のクラス</small><code id="buttonState"></code></div><div><small>hasClass() の確認結果</small><code id="conditionState"></code></div><div><small>パネルの表示状態</small><code id="panelState"></code></div></div>
+<p id="status" class="status" role="status" aria-live="polite"></p>
+</section>
+<div class="layout">
+<section class="panel"><h2>コードのどこが実行される？</h2><div class="code" aria-label="jQueryコード"><span class="line" data-line="event">$('#button').on('click', function() {</span><span class="line" data-line="toggle">  $(this).toggleClass('active');</span><span class="line"> </span><span class="line" data-line="condition">  if ($(this).hasClass('active')) {</span><span class="line" data-line="yes">    $('#panel').show();</span><span class="line" data-line="else">  } else {</span><span class="line" data-line="no">    $('#panel').hide();</span><span class="line">  }</span><span class="line">});</span></div><p class="intro">背景と左線：現在の処理<br>打ち消し線：実行しなかった分岐</p></section>
+<section class="panel"><h2>処理の流れ</h2><div class="steps"><div class="step" data-step="toggle"><h3>① 無条件の実行文</h3><code>toggleClass('active')</code><p>ボタンの状態を変更する。</p></div><div class="arrow">↓</div><div class="step" data-step="condition"><h3>② 条件式</h3><code>hasClass('active')</code><p>変更後の状態を確認する。</p></div><div class="arrow">↓</div><div class="branch"><div class="step" data-step="yes"><h3>true（if）</h3><code>show()</code><p>パネルを表示する。</p></div><div class="step" data-step="no"><h3>false（else）</h3><code>hide()</code><p>パネルを非表示にする。</p></div></div></div></section>
+</div>
+<section class="panel"><h2>なぜ括弧で囲まなくても関係するの？</h2><p>toggleClass() が変更したクラスはDOM（ブラウザー上のHTML要素）に残ります。そのため、次の hasClass() で変更後の状態を確認できます。</p><p class="note"><strong>条件分岐は、上の実行文を制御していない。</strong><br>if / else が選ぶのは、それぞれの波括弧の中の処理だけです。上の実行文とは、状態の変化を通じてつながっています。</p></section>
+<p class="intro">このデモはオフラインで動作するよう、表示したjQueryコードと同等の処理を標準JavaScriptで再現しています。ステップ実行中は学習用に処理を一時停止しています。</p>
+</main><script>
+const button = document.getElementById('button');
+const panel = document.getElementById('panel');
+const next = document.getElementById('next');
+let stage = 0, result = null, current = '', skipped = '';
+let message = '待機中：ボタンをクリックするか、1ステップ実行を押してください。';
+function render() {
+  document.getElementById('buttonState').textContent = 'class="' + button.className + '"';
+  document.getElementById('panelState').textContent = panel.hidden ? '非表示（hide）' : '表示（show）';
+  document.getElementById('conditionState').textContent = result === null ? 'まだ確認していない' : String(result);
+  button.setAttribute('aria-expanded', String(!panel.hidden));
+  document.querySelectorAll('[data-line]').forEach(el => {
+    el.classList.toggle('current', el.dataset.line === current);
+    el.classList.toggle('skipped', el.dataset.line === skipped);
+  });
+  document.querySelectorAll('[data-step]').forEach(el => el.classList.toggle('current', el.dataset.step === current));
+  document.getElementById('status').textContent = message;
+  next.textContent = stage === 0 ? '1ステップ実行' : stage === 1 ? '次へ：条件を確認' : '次へ：パネルを変更';
+}
+function step() {
+  if (stage === 0) {
+    result = null; skipped = '';
+    button.classList.toggle('active');
+    current = 'toggle'; stage = 1;
+    message = '① 実行文：ボタンの active を付け外ししました。パネルはまだ変わっていません。';
+  } else if (stage === 1) {
+    result = button.classList.contains('active');
+    current = 'condition'; stage = 2;
+    message = '② 条件式：hasClass() は ' + result + ' を返しました。';
+  } else {
+    panel.hidden = !result;
+    current = result ? 'yes' : 'no'; skipped = result ? 'no' : 'yes'; stage = 0;
+    message = '③ ' + (result ? 'if の中の show() を実行しました。' : 'else の中の hide() を実行しました。') + ' 1回分の処理が完了しました。';
+  }
+  render();
+}
+next.addEventListener('click', step);
+button.addEventListener('click', () => { do { step(); } while (stage !== 0); });
+document.getElementById('reset').addEventListener('click', () => {
+  button.classList.remove('active'); panel.hidden = true;
+  stage = 0; result = null; current = ''; skipped = '';
+  message = 'リセットしました。最初の状態から確認できます。'; render();
+});
+render();
+</script></body></html>
