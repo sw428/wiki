@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 343 354" width="343" height="354" role="img" aria-labelledby="title desc">
+<title id="title">変形後の3本の線の重なり順</title><desc id="desc">手前から3本目、2本目、1本目。3本目と2本目は同じ位置と角度なので2本目が隠れる。</desc>
+<rect x=".5" y=".5" width="342" height="353" rx="8" fill="#fff" stroke="#ddd"/>
+<g font-family="Meiryo, sans-serif" font-size="12" fill="#262626">
+<text x="18" y="26" font-weight="bold">手前</text><text x="18" y="224" font-weight="bold">奥</text>
+<path d="M30 203 V42 M24 51 L30 41 L36 51" fill="none" stroke="#888" stroke-width="1.2"/>
+<g fill="#198f70" stroke="#198f70"><path d="M65 57 L178 35 L278 66 L165 88 Z" fill-opacity=".07" stroke-opacity=".55"/><path d="M139 31 L204 96" stroke-width="5"/></g><text x="283" y="65" fill="#198f70">3本目</text>
+<g fill="#4285cf" stroke="#4285cf"><path d="M65 125 L178 103 L278 134 L165 156 Z" fill-opacity=".07" stroke-opacity=".55"/><path d="M139 99 L204 164" stroke-width="5"/></g><text x="283" y="133" fill="#326fb5">2本目</text>
+<g fill="#d94d55" stroke="#d94d55"><path d="M65 193 L178 171 L278 202 L165 224 Z" fill-opacity=".07" stroke-opacity=".55"/><path d="M139 232 L204 167" stroke-width="5"/></g><text x="283" y="201" fill="#c53e48">1本目</text>
+<path d="M14 245 H329" stroke="#ddd"/>
+<text x="16" y="266" fill="#555">正面から見た状態</text>
+<path d="M141 326 L196 271" stroke="#d94d55" stroke-width="5"/><path d="M141 271 L196 326" stroke="#4285cf" stroke-width="5"/><path d="M141 271 L196 326" stroke="#198f70" stroke-width="5"/>
+<path d="M186 316 H215" stroke="#198f70"/><text x="220" y="320" font-size="11">2本目が隠れる</text>
+<text x="171.5" y="343" text-anchor="middle" font-size="10" fill="#666">個別の z-index・order 指定がない場合</text>
+</g></svg>
