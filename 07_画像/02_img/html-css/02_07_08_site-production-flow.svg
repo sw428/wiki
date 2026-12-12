@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="343" height="660" viewBox="0 0 343 660" role="img" aria-labelledby="title desc">
+  <title id="title">複数ページのWebサイトを制作する順序</title>
+  <desc id="desc">全ページのカンプを確認し、トップページのHTMLとCSSを実装して共通部品を確立する。下層ページは共通部品を再利用してページごとにHTMLとCSSを実装し、最後に全体を確認する。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="5.5" refY="3.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L7 3.5 L0 7" fill="#64748b"/></marker>
+  </defs>
+  <rect x=".5" y=".5" width="342" height="659" rx="12" fill="#fff" stroke="#dbe2ea"/>
+  <g font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',Meiryo,sans-serif" fill="#263548">
+    <text x="16" y="30" font-size="16" font-weight="700">複数ページの制作順序</text>
+    <text x="16" y="49" font-size="11.5" fill="#596779">サイト全体を見て、ページ単位で実装する</text>
+    <!-- Planning -->
+    <rect x="16" y="64" width="311" height="84" rx="8" fill="#f4f6f9" stroke="#d6dee8"/>
+    <text x="28" y="85" font-size="11" font-weight="700" fill="#536478">01  設計・サイト単位</text>
+    <text x="28" y="107" font-size="14.5" font-weight="700">全ページのデザインカンプを確認</text>
+    <text x="28" y="129" font-size="12">共通部品・幅・余白・文字を把握</text>
+    <path d="M171.5 148 V164" stroke="#64748b" stroke-width="1.4" marker-end="url(#arrow)"/>
+    <!-- Top page -->
+    <rect x="16" y="171" width="311" height="183" rx="8" fill="#f1f6fc" stroke="#b7cadf"/>
+    <text x="28" y="192" font-size="11" font-weight="700" fill="#3d628a">02  実装・トップページ</text>
+    <rect x="28" y="203" width="287" height="36" rx="5" fill="#fff" stroke="#c4d3e3"/>
+    <text x="171.5" y="226" text-anchor="middle" font-size="14" font-weight="700">HTML（ページ全体）</text>
+    <path d="M171.5 239 V253" stroke="#64748b" stroke-width="1.4" marker-end="url(#arrow)"/>
+    <rect x="28" y="259" width="287" height="36" rx="5" fill="#fff" stroke="#c4d3e3"/>
+    <text x="171.5" y="282" text-anchor="middle" font-size="14" font-weight="700">CSS（部品ごと）</text>
+    <text x="28" y="315" font-size="12" font-weight="700">共通部品・命名・余白のルールを確立</text>
+    <text x="28" y="335" font-size="11.5" fill="#536478">header / footer / wrapper / ボタンなど</text>
+    <path d="M171.5 354 V378" stroke="#64748b" stroke-width="1.4" marker-end="url(#arrow)"/>
+    <rect x="184" y="359" width="126" height="16" rx="3" fill="#fff"/>
+    <text x="190" y="371" font-size="11" fill="#536478">共通部品を再利用</text>
+    <!-- Sub pages -->
+    <rect x="16" y="385" width="311" height="154" rx="8" fill="#f4f6f9" stroke="#d6dee8"/>
+    <text x="28" y="406" font-size="11" font-weight="700" fill="#536478">03  実装・下層ページ</text>
+    <g font-size="13">
+      <rect x="28" y="417" width="287" height="24" rx="4" fill="#fff" stroke="#d6dee8"/>
+      <text x="39" y="433">企業情報</text><text x="303" y="433" text-anchor="end" fill="#536478" font-size="12">HTML → CSS</text>
+      <rect x="28" y="446" width="287" height="24" rx="4" fill="#fff" stroke="#d6dee8"/>
+      <text x="39" y="462">実績紹介</text><text x="303" y="462" text-anchor="end" fill="#536478" font-size="12">HTML → CSS</text>
+      <rect x="28" y="475" width="287" height="24" rx="4" fill="#fff" stroke="#d6dee8"/>
+      <text x="39" y="491">ニュース</text><text x="303" y="491" text-anchor="end" fill="#536478" font-size="12">HTML → CSS</text>
+      <rect x="28" y="504" width="287" height="24" rx="4" fill="#fff" stroke="#d6dee8"/>
+      <text x="39" y="520">お問い合わせ</text><text x="303" y="520" text-anchor="end" fill="#536478" font-size="12">HTML → CSS</text>
+    </g>
+    <path d="M171.5 539 V555" stroke="#64748b" stroke-width="1.4" marker-end="url(#arrow)"/>
+    <!-- Final checks -->
+    <rect x="16" y="562" width="311" height="61" rx="8" fill="#f4f6f9" stroke="#d6dee8"/>
+    <text x="28" y="583" font-size="11" font-weight="700" fill="#536478">04  確認・サイト単位</text>
+    <text x="28" y="605" font-size="14" font-weight="700">全ページの整合性・動作を確認</text>
+    <text x="171.5" y="644" text-anchor="middle" font-size="11.5" fill="#596779">必要に応じて HTML と CSS を行き来する</text>
+  </g>
+</svg>

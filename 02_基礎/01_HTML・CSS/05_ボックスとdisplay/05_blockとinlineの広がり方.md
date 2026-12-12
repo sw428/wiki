@@ -44,6 +44,8 @@
 
 次は[要素とCSSの箱の関係](./06_要素とCSSの箱の関係.md)で、HTML要素と画面上の箱がどのようにつながるか確認する。
 
+[ブロック化と寸法・通常フローの比較を実演で確認する](../../../08_実演/html-css/02_05_05_blockification.html)
+
 ## 仕様確認先
 
 - [CSS Display Module Level 3 - Box Layout Modes](https://drafts.csswg.org/css-display-3/#intro)

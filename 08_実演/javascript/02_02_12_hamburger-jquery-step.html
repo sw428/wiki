@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ハンバーガーメニュー｜jQuery ステップ実行デモ</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#fafafa;color:#202020;font-family:system-ui,"Meiryo",sans-serif;font-size:15px;line-height:1.6}button{font:inherit;cursor:pointer}button:disabled{cursor:default}button:focus-visible{outline:2px solid #5083bd;outline-offset:3px}.demo{max-width:790px;margin:16px auto;padding:20px;background:#fff;border:1px solid #e4e4e4;border-radius:22px}.preview{height:260px;position:relative;isolation:isolate;overflow:hidden;border:1px solid #e5e5e5;border-radius:10px;background:#eee}.header{position:absolute;top:0;left:0;width:100%;height:60px;background:#fff;border-bottom:1px solid #e60012;z-index:10;display:flex;align-items:center;justify-content:center}.logo{font-weight:700;font-size:19px}.main{position:absolute;inset:60px 0 0;display:grid;place-items:center;color:#888;font-size:17px}.nav{position:absolute;inset:0 0 auto;height:260px;z-index:20;background:rgba(0,0,0,.9);color:white;visibility:hidden;opacity:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;font-size:15px;line-height:1.6;padding-top:16px}.nav.active{opacity:1;visibility:visible}.hamburger{position:absolute;top:9px;left:12px;width:42px;height:42px;z-index:30;background:none;border:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:0}.line{height:2px;width:30px;background:#e60012;transition:transform .18s ease,background .18s ease;flex:none}.hamburger.active .line{background:#fff}.hamburger.active .line:nth-child(1){transform:translateY(12px) rotate(45deg)}.hamburger.active .line:nth-child(2){transform:rotate(-45deg)}.hamburger.active .line:nth-child(3){transform:translateY(-12px) rotate(-45deg)}.hamburger:disabled{opacity:.5}.controls{display:grid;grid-template-columns:1fr 1fr 48px;gap:8px;margin:14px 0}.controls button{min-height:44px;border:1px solid #d5d5d5;border-radius:30px;background:#fff;color:#333;font-weight:600;padding:8px 12px}.controls .start{background:#202020;color:white;border-color:#202020}.controls button:disabled{background:#f1f1f1;color:#999;border-color:transparent}.controls .reset{border:0;background:transparent;display:grid;place-items:center}.controls button:not(:disabled):hover{filter:brightness(.95)}.status{background:#fafafa;padding:14px 15px;border-radius:10px;min-height:83px;margin-bottom:20px}.caption{color:#737373;font-size:14px;margin:0 0 12px}.status .caption{margin-bottom:5px}.status strong{font-size:17px}.result{margin-top:5px;font-weight:600}.result.yes{color:#17734a}.result.no{color:#555}.code{background:#111d29;border-radius:10px;padding:10px;color:#b7cad8;overflow:auto;font-family:Consolas,"Courier New",monospace;font-size:14px;line-height:1.6}.code-line{display:flex;align-items:baseline;min-width:max-content;min-height:30px;padding:4px 8px;border-radius:6px;white-space:pre}.code-line.current{background:#344d50;color:#fff}.num{width:26px;flex:none;color:#8597a8;text-align:right;margin-right:12px;user-select:none}.code-line code{font:inherit;white-space:pre}hr{border:0;border-top:1px solid #e5e5e5;margin:24px 0}.class-title{display:flex;justify-content:space-between;align-items:center;margin:14px 0 10px;gap:8px;font-size:17px;font-weight:650}.badge{font-size:12px;padding:2px 9px;border-radius:20px;background:#f0f0f0;color:#333;white-space:nowrap}.badge.on{background:#e3f3e9;color:#17643f}.class-code{background:#fafafa;padding:12px 10px;border-radius:7px;overflow-wrap:anywhere;font-family:inherit;font-size:15px}.note{font-size:12px;color:#777;margin:18px 0 0}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}@media(max-width:520px){.demo{margin:0;padding:12px;border-radius:0;border:0}.controls{grid-template-columns:1fr 1fr 34px;gap:5px}.controls button{font-size:12px;padding:8px 4px}.logo{font-size:16px}.code{font-size:12px}.code-line{padding:3px 4px}.num{margin-right:8px;width:20px}.class-title{font-size:15px}}@media(prefers-reduced-motion:reduce){.line{transition:none}}
+</style>
+</head>
+<body>
+<main class="demo" aria-label="ハンバーガーメニューのステップ実行デモ">
+  <div class="preview">
+    <div class="main">メインコンテンツ</div>
+    <header class="header">
+      <div class="logo"></div>
+      <nav class="nav" id="nav" aria-label="デモ用ナビゲーション">
+        <span>メニュー1</span><span>メニュー2</span><span>メニュー3</span><span>メニュー4</span><span>メニュー5</span>
+      </nav>
+      <button type="button" class="hamburger mobile" aria-label="ハンバーガーをクリック" aria-controls="nav" aria-expanded="false"><span class="line"></span><span class="line"></span><span class="line"></span></button>
+    </header>
+  </div>
+  <div class="controls">
+    <button type="button" class="start" id="start">ハンバーガーをクリック</button>
+    <button type="button" id="next">次の処理　›</button>
+    <button type="button" class="reset" id="reset" aria-label="初期状態に戻す" title="初期状態に戻す"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10a8 8 0 1 1 1.5 7M4 4v6h6"/></svg></button>
+  </div>
+  <section class="status" aria-live="polite"><p class="caption">現在の処理</p><strong id="status"></strong><div class="result" id="result" hidden></div></section>
+  <p class="caption">実行中のコードが強調されます</p>
+  <div class="code" id="code" aria-label="jQueryのコード" tabindex="0"></div>
+  <hr>
+  <p class="caption">HTMLのクラスの変化</p>
+  <div class="class-title">ハンバーガー <span class="badge" id="hamb-badge"></span></div>
+  <div class="class-code" id="hamb-class"></div>
+  <div class="class-title">ナビゲーション <span class="badge" id="nav-badge"></span></div>
+  <div class="class-code" id="nav-class"></div>
+  <p class="note">※ 学習用に処理を一時停止するシミュレーションです。実際のjQueryでは各処理が続けて実行されます。</p>
+</main>
+<script>
+'use strict';
+const $id = id => document.getElementById(id);
+const hamburger = document.querySelector('.hamburger');
+const nav = $id('nav');
+const lines = [
+  '$(function () {',
+  '  $(".hamburger").on("click", function () {',
+  '    $(this).toggleClass("active");',
+  '    if ($(this).hasClass("active")) {',
+  '      $("#nav").addClass("active");',
+  '    } else {',
+  '      $("#nav").removeClass("active");',
+  '    }',
+  '  });',
+  '});'
+];
+const rows = lines.map((line,i)=>{
+  const row = document.createElement('div'); row.className='code-line';
+  const num = document.createElement('span'); num.className='num'; num.textContent=i+1;
+  const code = document.createElement('code'); code.textContent=line;
+  row.append(num,code); $id('code').append(row); return row;
+});
+let step=0, condition=false;
+function render(){
+  const hambOn=hamburger.classList.contains('active');
+  const navOn=nav.classList.contains('active');
+  const pending=step>0&&step<4;
+  hamburger.disabled=pending; $id('start').disabled=pending; $id('next').disabled=!pending;
+  hamburger.setAttribute('aria-expanded',String(navOn));
+  const messages=['クリックを待っています','クリックされたので関数の中に入ります','toggleClassでハンバーガーのactiveを切り替えました','hasClassでactiveが付いているか確認します',navOn?'addClassでナビを開きました':'removeClassでナビを閉じました'];
+  $id('status').textContent=messages[step];
+  const result=$id('result'); result.hidden=step!==3; result.textContent=condition?'true（付いている）':'false（付いていない）'; result.className='result '+(condition?'yes':'no');
+  const current=[-1,1,2,3,condition?4:6][step];
+  rows.forEach((row,i)=>{row.classList.toggle('current',i===current);if(i===current)row.setAttribute('aria-current','step');else row.removeAttribute('aria-current');});
+  for(const [prefix,on,el] of [['hamb',hambOn,hamburger],['nav',navOn,nav]]){
+    const badge=$id(prefix+'-badge'); badge.textContent=on?'active あり':'active なし'; badge.classList.toggle('on',on);
+    $id(prefix+'-class').textContent='class="'+el.className+'"'+(prefix==='nav'?' id="nav"':'');
+  }
+}
+function start(){if(step!==0&&step!==4)return;step=1;render();}
+function next(){
+  if(step===1){hamburger.classList.toggle('active');step=2;}
+  else if(step===2){condition=hamburger.classList.contains('active');step=3;}
+  else if(step===3){if(condition)nav.classList.add('active');else nav.classList.remove('active');step=4;}
+  render();
+}
+function reset(){step=0;condition=false;hamburger.classList.remove('active');nav.classList.remove('active');render();}
+hamburger.addEventListener('click',start);$id('start').addEventListener('click',start);$id('next').addEventListener('click',next);$id('reset').addEventListener('click',reset);render();
+</script>
+</body>
+</html>

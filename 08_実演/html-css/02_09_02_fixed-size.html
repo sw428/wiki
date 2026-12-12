@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>fixedの幅と高さ｜CSS比較デモ</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f6f8;color:#20252b;font:15px/1.7 system-ui,sans-serif}main{max-width:900px;margin:auto;padding:28px 18px 50px}h1{font-size:clamp(23px,4vw,30px);line-height:1.4;margin:0 0 8px}h2{font-size:19px;margin:0 0 8px}p{margin:8px 0}section{background:white;border:1px solid #dce0e5;border-radius:12px;padding:18px;margin-top:20px}fieldset{border:0;padding:0;margin:12px 0;min-width:0}legend{font-weight:600;margin-bottom:7px}.choices{display:flex;flex-wrap:wrap;gap:7px}.choices label{display:flex;align-items:center;gap:5px;padding:5px 10px;border:1px solid #d5dbe2;border-radius:6px;cursor:pointer}.choices label:has(input:checked){background:#edf3fa;border-color:#6889ae}input[type=radio]{accent-color:#426c99}input[type=range]{width:100%;accent-color:#426c99}button{font:inherit;color:inherit;background:white;border:1px solid #d5dbe2;padding:4px 12px;border-radius:5px;cursor:pointer}button:hover{background:#edf3fa}output{font-weight:700;font-variant-numeric:tabular-nums}.frame-shell{position:relative;overflow:hidden;border:1px solid #b6c1cd;background:#fff;margin:12px 0;border-radius:6px}.frame-shell iframe{border:0;display:block;transform-origin:top left;position:absolute;top:0;left:0}pre{background:#f3f5f7;padding:12px;border-radius:6px;overflow:auto;margin:12px 0;font:13px/1.65 ui-monospace,Consolas,monospace;tab-size:2}.note{color:#536171;font-size:13px}.measure{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:14px}.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px}.swatch{display:inline-block;width:13px;height:13px;vertical-align:-1px;border:1px solid #8aa0b9;margin-right:5px}.parent{background:#e5eaf1}.child{background:#cfe1f5}.content{background:#fff}.summary{border-left:3px solid #6889ae;padding-left:12px}label.slider-label{display:flex;justify-content:space-between;gap:10px}a{color:#426c99}button:focus-visible,input:focus-visible{outline:2px solid #426c99;outline-offset:3px}
+</style>
+</head>
+<body><main>
+<h1>fixedを指定したときの幅と高さ</h1>
+<p>CSSを切り替えて、実際のブラウザで要素の大きさがどう変わるかを確認できます。ロゴは説明用のサンプルです。</p>
+<section>
+<h2>01｜横幅の決まり方</h2>
+<p>通常のブロックは横に広がりますが、固定配置では幅や左右の位置を指定するかどうかで結果が変わります。</p>
+<label class="slider-label" for="vw">画面幅 <output id="vw-val">770px</output></label>
+<input id="vw" type="range" min="320" max="1440" step="1" value="770">
+<div class="choices" id="presets"><button data-width="380">380px</button><button data-width="770">770px</button><button data-width="1000">1000px</button><button data-width="1440">1440px</button></div>
+<fieldset><legend>CSSの指定</legend><div class="choices">
+<label><input type="radio" name="mode" value="normal">通常フロー</label>
+<label><input type="radio" name="mode" value="fixed" checked>fixedのみ</label>
+<label><input type="radio" name="mode" value="width">fixed + width: 100%</label>
+<label><input type="radio" name="mode" value="edges">fixed + 左右0</label>
+<label><input type="radio" name="mode" value="bottom">下端固定</label>
+<label><input type="radio" name="mode" value="full">全画面固定</label>
+</div></fieldset>
+<div class="frame-shell" id="shell1"><iframe title="固定配置の幅の実験" id="frame1"></iframe></div>
+<div class="measure"><span>画面幅：<output id="m-vw"></output></span><span>要素の幅：<output id="m-width"></output></span><span>要素の高さ：<output id="m-height"></output></span></div>
+<pre id="code1"></pre><p class="summary" id="desc1"></p>
+<p class="note">デモは独立したiframe内で実際にCSSを適用しています。大きな画面幅の場合、表示だけを縮小します。数値は縮小前の実測値です。</p>
+</section>
+<section>
+<h2>02｜親の高さと子の height: 100%</h2>
+<p>親に高さを指定しても、子の height は自動的に継承されません。</p>
+<label class="slider-label" for="ph">親の高さ <output id="ph-val">80px</output></label><input type="range" id="ph" min="50" max="160" value="80">
+<fieldset><legend>子要素の高さ</legend><div class="choices"><label><input type="radio" name="child" value="auto" checked>指定なし（auto）</label><label><input type="radio" name="child" value="100%">height: 100%</label></div></fieldset>
+<div class="legend"><span><i class="swatch parent"></i>親 header</span><span><i class="swatch child"></i>子 inner</span><span><i class="swatch content"></i>ロゴ</span></div>
+<div class="frame-shell" id="shell2"><iframe title="親子の高さの実験" id="frame2"></iframe></div>
+<div class="measure"><span>親の実際の高さ：<output id="parent-h"></output></span><span>子の実際の高さ：<output id="child-h"></output></span></div>
+<pre id="code2"></pre><p class="summary" id="desc2"></p>
+<p class="note">このデモは親にborderやpaddingを設定していません。border-boxで親に1pxの下罫線を付けると、80pxの親に対する通常フローの子の高さ100%は79pxになります。</p>
+</section>
+<section><h2>03｜覚えること</h2><p>・fixed にすると幅の決まり方が変わる。全幅にするなら width: 100% または左右を0にする。</p><p>・height は必須ではない。内容に合わせるか、数値や上下の位置で決める。</p><p>・height は継承されない。今回の子の height: 100% は親のコンテンツ領域の高さを参照する指定。</p><p class="note">通常のブロックレイアウトで、固定配置の包含ブロックがビューポートの場合を対象にしています。FlexboxやGridの伸長、transformを持つ祖先などがある場合は条件が変わります。</p></section>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const selected=name=>document.querySelector(`input[name="${name}"]:checked`).value;
+const round=n=>`${Math.round(n*10)/10}px`;
+const frame1=$('frame1'),frame2=$('frame2');
+const base=`*{box-sizing:border-box}html,body{margin:0;font:14px/1.5 system-ui,sans-serif;color:#253343}body{background:#f5f7fa}.page{padding:12px;color:#697887}.page p{margin:4px 0}.sample{height:50px;padding:0 12px;background:#cfe1f5;border-bottom:2px solid #e60012;display:flex;align-items:center;gap:12px}.sample span{white-space:nowrap}.logo{display:inline-flex;align-items:center;white-space:nowrap;font-size:15px;font-weight:800;letter-spacing:.04em;line-height:1;color:#253343}`;
+frame1.srcdoc=`<!doctype html><html lang="ja"><meta charset="utf-8"><style>${base}</style><style id="dynamic"></style><body><header class="sample" id="sample"><span class="logo" aria-label="サンプルロゴ">LOGO</span></header><div class="page"><p>ページ本体（通常フロー）</p><p>固定配置はこの上に重なります。</p></div></body></html>`;
+frame2.srcdoc=`<!doctype html><html lang="ja"><meta charset="utf-8"><style>*{box-sizing:border-box}html,body{margin:0;font:13px/1.5 system-ui,sans-serif;color:#253343;background:#f5f7fa}.header{position:fixed;top:0;left:0;width:100%;background:#e5eaf1;outline:1px solid #8aa0b9;outline-offset:-1px}.inner{display:flex;align-items:center;justify-content:space-between;background:#cfe1f5;outline:1px dashed #426c99;outline-offset:-1px;padding-inline:12px}.part{background:white;border:1px solid #8aa0b9;border-radius:3px;height:30px;padding:0 9px;display:flex;align-items:center}.logo{font-size:15px;font-weight:800;letter-spacing:.04em;line-height:1}</style><style id="dynamic"></style><body><header class="header" id="parent"><div class="inner" id="child"><span class="part logo" aria-label="サンプルロゴ">LOGO</span></div></header></body></html>`;
+function fit(shell,frame,w,h){const scale=Math.min(1,shell.clientWidth/w);frame.style.width=w+'px';frame.style.height=h+'px';frame.style.transform=`scale(${scale})`;shell.style.height=(h*scale+2)+'px';}
+const modes={normal:{css:'',desc:'通常フローでは、ブロック要素の幅は利用可能な幅に広がります。'},fixed:{css:'  position: fixed;\n  top: 0;',desc:'幅と左右の位置を指定していないので、今回は内容に応じた幅になります。'},width:{css:'  position: fixed;\n  top: 0;\n  width: 100%;',desc:'width: 100% で包含ブロック（今回は画面）の幅を使います。'},edges:{css:'  position: fixed;\n  top: 0;\n  left: 0;\n  right: 0;',desc:'width: auto のまま、左右の位置から幅が決まります。'},bottom:{css:'  position: fixed;\n  bottom: 0;\n  width: 100%;',desc:'下端に固定しても、幅や高さの考え方は同じです。'},full:{css:'  position: fixed;\n  inset: 0;',desc:'上下左右を0にすると、width・heightがautoの要素は画面全体に広がります。'}};
+function render1(){const doc=frame1.contentDocument;if(!doc?.getElementById('sample'))return;const w=+$('vw').value,mode=selected('mode'),m=modes[mode];$('vw-val').value=w+'px';fit($('shell1'),frame1,w,170);const height=mode==='full'?'  height: auto;':'  height: 50px;';doc.getElementById('dynamic').textContent=`.sample {\n${m.css}\n${height}\n}`;$('code1').textContent=`.header {\n${m.css?m.css+'\n':''}${mode==='full'?'':height+'\n'}}`;const r=doc.getElementById('sample').getBoundingClientRect();$('m-vw').value=round(w);$('m-width').value=round(r.width);$('m-height').value=round(r.height);$('desc1').textContent=m.desc;}
+function render2(){const doc=frame2.contentDocument;if(!doc?.getElementById('parent'))return;const h=+$('ph').value,v=selected('child');$('ph-val').value=h+'px';fit($('shell2'),frame2,Math.min(680,$('shell2').clientWidth),180);doc.getElementById('dynamic').textContent=`.header{height:${h}px}.inner{height:${v}}`;$('code2').textContent=`.header {\n  position: fixed;\n  top: 0;\n  width: 100%;\n  height: ${h}px;\n}\n\n.inner {\n${v==='100%'?'  height: 100%;\n':''}  display: flex;\n  align-items: center;\n}`;$('parent-h').value=round(doc.getElementById('parent').getBoundingClientRect().height);$('child-h').value=round(doc.getElementById('child').getBoundingClientRect().height);$('desc2').textContent=v==='auto'?'子の高さは中身に合わせて30px。align-items: center は子の領域内で中央寄せするだけです。':'子が親の高さを参照して広がるので、ロゴをヘッダー全体の上下中央に配置できます。';}
+frame1.addEventListener('load',render1);frame2.addEventListener('load',render2);$('vw').addEventListener('input',render1);$('ph').addEventListener('input',render2);document.querySelectorAll('input[name="mode"]').forEach(el=>el.addEventListener('change',render1));document.querySelectorAll('input[name="child"]').forEach(el=>el.addEventListener('change',render2));$('presets').addEventListener('click',e=>{if(e.target.dataset.width){$('vw').value=e.target.dataset.width;render1()}});window.addEventListener('resize',()=>{render1();render2()});
+</script>
+</body></html>

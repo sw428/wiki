@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>fixed と sticky の動きの比較</title>
+<style>
+  :root { color-scheme: light dark; --bg: #fff; --fg: #24262b; --sub: #606670; --line: #dedfe3; --panel: #f6f7f9; --accent: #3568a8; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #17191d; --fg: #e8e9ed; --sub: #aeb3bd; --line: #3b4049; --panel: #22262c; --accent: #8eb9f1; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 15px/1.8 system-ui, sans-serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 24px 16px 48px; }
+  h1 { font-size: 1.5rem; line-height: 1.4; margin: 0 0 12px; }
+  h2 { font-size: 1.12rem; margin: 28px 0 10px; }
+  p { margin: 0 0 12px; }
+  code { font-family: ui-monospace, Consolas, monospace; }
+  .card { border: 1px solid var(--line); border-radius: 16px; padding: 16px; }
+  svg { display: block; width: 100%; height: auto; max-width: 480px; margin: 0 auto 14px; }
+  .range-label { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 14px; }
+  output { color: var(--sub); font-variant-numeric: tabular-nums; }
+  input[type=range] { width: 100%; margin: 12px 0; accent-color: var(--accent); cursor: pointer; }
+  .buttons { display: flex; justify-content: space-between; gap: 6px; }
+  button { background: var(--bg); color: var(--fg); border: 1px solid var(--line); border-radius: 20px; padding: 7px 11px; font: inherit; font-size: 13px; cursor: pointer; }
+  button:hover { background: var(--panel); }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+  .status { border-top: 1px solid var(--line); margin-top: 16px; padding-top: 14px; min-height: 108px; }
+  .status p { margin: 5px 0 0; }
+  pre { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 12px; overflow-x: auto; font-size: 13px; line-height: 1.65; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td { text-align: left; padding: 8px 5px; border-bottom: 1px solid var(--line); }
+  .note { font-size: 13px; color: var(--sub); }
+</style>
+</head>
+<body>
+<main>
+  <h1>fixed と sticky の動きの比較</h1>
+  <p>下のスライダーを右に動かすと、左右のページが同時に下へスクロールします。</p>
+  <div class="card">
+    <svg viewBox="0 0 340 300" role="img" aria-label="fixed と sticky のスクロール時の比較図">
+      <defs>
+        <clipPath id="fixedview"><rect x="5" y="32" width="159" height="240" rx="4"/></clipPath>
+        <clipPath id="stickyview"><rect x="176" y="32" width="159" height="240" rx="4"/></clipPath>
+        <g id="page">
+          <rect x="6" y="33" width="157" height="60" fill="#888" fill-opacity=".09"/>
+          <text x="84.5" y="68" font-size="12" fill="currentColor" text-anchor="middle">ページ上部</text>
+          <rect x="12" y="93" width="145" height="242" rx="3" fill="#5796db" fill-opacity=".065" stroke="#5796db" stroke-dasharray="4 3"/>
+          <text x="84.5" y="145" font-size="12" fill="#5796db" text-anchor="middle">親要素の範囲</text>
+          <g fill="#888" fill-opacity=".13">
+            <rect x="22" y="164" width="125" height="29" rx="3"/>
+            <rect x="22" y="204" width="125" height="29" rx="3"/>
+            <rect x="22" y="244" width="125" height="29" rx="3"/>
+            <rect x="22" y="284" width="125" height="29" rx="3"/>
+          </g>
+          <path d="M32 174 H133 M32 183 H104 M32 214 H133 M32 223 H104 M32 254 H133 M32 263 H104 M32 294 H133 M32 303 H104" stroke="#888" stroke-opacity=".55" stroke-width="2"/>
+          <rect x="6" y="335" width="157" height="230" fill="#888" fill-opacity=".07"/>
+          <text x="84.5" y="368" font-size="12" fill="currentColor" text-anchor="middle">親要素の外</text>
+          <g fill="#888" fill-opacity=".13">
+            <rect x="17" y="389" width="135" height="32" rx="3"/>
+            <rect x="17" y="433" width="135" height="32" rx="3"/>
+            <rect x="17" y="477" width="135" height="32" rx="3"/>
+          </g>
+        </g>
+      </defs>
+      <g fill="currentColor" font-size="15" font-weight="bold" text-anchor="middle">
+        <text x="84.5" y="20">fixed</text>
+        <text x="255.5" y="20">sticky</text>
+      </g>
+      <g fill="#888" fill-opacity=".03" stroke="#999">
+        <rect x="5" y="32" width="159" height="240" rx="4"/>
+        <rect x="176" y="32" width="159" height="240" rx="4"/>
+      </g>
+      <g clip-path="url(#fixedview)">
+        <use id="fixed-page" href="#page"/>
+        <g transform="translate(0 33)">
+          <rect x="6" y="0" width="157" height="32" rx="3" fill="#3568a8"/>
+          <text x="84.5" y="20" text-anchor="middle" font-size="12" font-weight="bold" fill="white">header</text>
+        </g>
+      </g>
+      <g clip-path="url(#stickyview)">
+        <use id="sticky-page" href="#page" transform="translate(171 0)"/>
+        <g id="sticky-header" transform="translate(171 93)">
+          <rect x="12" y="0" width="145" height="32" rx="3" fill="#268577"/>
+          <text x="84.5" y="20" text-anchor="middle" font-size="12" font-weight="bold" fill="white">header</text>
+        </g>
+      </g>
+      <g font-size="11" fill="currentColor" text-anchor="middle">
+        <text x="84" y="290">画面に固定</text>
+        <text x="255" y="290">親の範囲内で追従</text>
+      </g>
+    </svg>
+    <div class="range-label"><label for="scroll">スクロール位置</label><output id="position" for="scroll">0px</output></div>
+    <input id="scroll" type="range" min="0" max="290" step="1" value="0">
+    <div class="buttons">
+      <button type="button" data-scroll="0">最初</button>
+      <button type="button" data-scroll="150">追従中</button>
+      <button type="button" data-scroll="290">親の終端</button>
+    </div>
+    <div class="status" aria-live="polite"><strong id="phase">通常の位置</strong><p id="description">stickyは元の配置位置から動き始めます。fixedは最初から画面上部に固定されています。</p></div>
+  </div>
+  <h2>コードの違い</h2>
+  <pre><code>/* 画面を基準に固定 */
+.header {
+  position: fixed;
+  top: 0;
+}</code></pre>
+  <pre><code>/* 通常フローに残りながら追従 */
+.header {
+  position: sticky;
+  top: 0;
+}</code></pre>
+  <table>
+    <thead><tr><th>比較</th><th>fixed</th><th>sticky</th></tr></thead>
+    <tbody>
+      <tr><td>通常フロー</td><td>外れる</td><td>残る</td></tr>
+      <tr><td>追従の基準</td><td>通常は画面</td><td>最寄りのスクロール領域</td></tr>
+      <tr><td>親の終端</td><td>通常は影響しない</td><td>包含ブロックの範囲に制約される</td></tr>
+      <tr><td>後続の余白調整</td><td>重なりを避けるなら必要</td><td>原則不要</td></tr>
+    </tbody>
+  </table>
+  <p><strong>fixed は固定、sticky は範囲付きの追従。</strong></p>
+  <p class="note">※ fixed も祖先の transform などによって固定の基準が変わる場合があります。sticky は祖先の overflow などの影響を受けます。</p>
+  <p class="note">※ この図は位置の変化をSVGとJavaScriptで再現した模式図です。実際のCSSによるスクロール領域ではありません。</p>
+</main>
+<script>
+  const slider = document.getElementById('scroll');
+  const position = document.getElementById('position');
+  const fixedPage = document.getElementById('fixed-page');
+  const stickyPage = document.getElementById('sticky-page');
+  const stickyHeader = document.getElementById('sticky-header');
+  const phase = document.getElementById('phase');
+  const description = document.getElementById('description');
+  function render(value) {
+    const scroll = Number(value);
+    slider.value = scroll;
+    position.value = `${scroll}px`;
+    fixedPage.setAttribute('transform', `translate(0 ${-scroll})`);
+    stickyPage.setAttribute('transform', `translate(171 ${-scroll})`);
+    const stickyY = Math.min(Math.max(33, 93 - scroll), 303 - scroll);
+    stickyHeader.setAttribute('transform', `translate(171 ${stickyY})`);
+    let title, detail;
+    if (scroll < 60) {
+      title = '通常の位置';
+      detail = 'stickyは元の配置位置から動き始めます。fixedは最初から画面上部に固定されています。';
+    } else if (scroll <= 270) {
+      title = '追従中';
+      detail = 'どちらも画面上部に留まっています。';
+    } else {
+      title = '親要素の終端';
+      detail = 'stickyは親要素とともに上へ移動します。fixedは画面上部に残ります。';
+    }
+    if (phase.textContent !== title) { phase.textContent = title; description.textContent = detail; }
+  }
+  slider.addEventListener('input', () => render(slider.value));
+  document.querySelectorAll('[data-scroll]').forEach(button => {
+    button.addEventListener('click', () => render(button.dataset.scroll));
+  });
+  render(0);
+</script>
+</body>
+</html>

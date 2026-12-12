@@ -1,0 +1,158 @@
+{
+  // ==============================
+  // BEM：Block（独立した部品）
+  // ==============================
+  "BEM Block header": {
+    "prefix": "b-header",
+    "body": "header",
+    "description": "ヘッダー"
+  },
+  "BEM Block nav": {
+    "prefix": "b-nav",
+    "body": "nav",
+    "description": "ナビゲーション"
+  },
+  "BEM Block footer": {
+    "prefix": "b-footer",
+    "body": "footer",
+    "description": "フッター"
+  },
+  "BEM Block card": {
+    "prefix": "b-card",
+    "body": "card",
+    "description": "カード"
+  },
+  "BEM Block button": {
+    "prefix": "b-button",
+    "body": "button",
+    "description": "ボタン"
+  },
+  "BEM Block section": {
+    "prefix": "b-section",
+    "body": "section",
+    "description": "セクション"
+  },
+  "BEM Block logo": {
+    "prefix": "b-logo",
+    "body": "logo",
+    "description": "ロゴ"
+  },
+  "BEM Block hamburger": {
+    "prefix": "b-hamburger",
+    "body": "hamburger",
+    "description": "ハンバーガーメニュー"
+  },
+  "BEM Block slider": {
+    "prefix": "b-slider",
+    "body": "slider",
+    "description": "スライダー"
+  },
+
+  // ==============================
+  // BEM：Element（構成要素）
+  // ==============================
+  "BEM Element inner": {
+    "prefix": "__",
+    "body": "__inner",
+    "description": "内部レイアウト"
+  },
+  "BEM Element title": {
+    "prefix": "__",
+    "body": "__title",
+    "description": "見出し"
+  },
+  "BEM Element subtitle": {
+    "prefix": "__",
+    "body": "__subtitle",
+    "description": "小見出し・補助見出し"
+  },
+  "BEM Element text": {
+    "prefix": "__",
+    "body": "__text",
+    "description": "テキスト"
+  },
+  "BEM Element lead": {
+    "prefix": "__",
+    "body": "__lead",
+    "description": "導入文"
+  },
+  "BEM Element img": {
+    "prefix": "__",
+    "body": "__img",
+    "description": "画像"
+  },
+  "BEM Element body": {
+    "prefix": "__",
+    "body": "__body",
+    "description": "本文領域"
+  },
+  "BEM Element content": {
+    "prefix": "__",
+    "body": "__content",
+    "description": "コンテンツ領域"
+  },
+  "BEM Element list": {
+    "prefix": "__",
+    "body": "__list",
+    "description": "一覧"
+  },
+  "BEM Element item": {
+    "prefix": "__",
+    "body": "__item",
+    "description": "一覧の項目"
+  },
+  "BEM Element link": {
+    "prefix": "__",
+    "body": "__link",
+    "description": "リンク"
+  },
+  "BEM Element button": {
+    "prefix": "__",
+    "body": "__button",
+    "description": "ボタン"
+  },
+  "BEM Element icon": {
+    "prefix": "__",
+    "body": "__icon",
+    "description": "アイコン"
+  },
+  "BEM Element logo": {
+    "prefix": "__",
+    "body": "__logo",
+    "description": "ロゴ"
+  },
+  "BEM Element label": {
+    "prefix": "__",
+    "body": "__label",
+    "description": "ラベル"
+  },
+  "BEM Element date": {
+    "prefix": "__",
+    "body": "__date",
+    "description": "日付"
+  },
+  "BEM Element name": {
+    "prefix": "__",
+    "body": "__name",
+    "description": "名前"
+  },
+  "BEM Element description": {
+    "prefix": "__",
+    "body": "__description",
+    "description": "説明文"
+  },
+  "BEM Element arrow": {
+    "prefix": "__",
+    "body": "__arrow",
+    "description": "矢印"
+  },
+
+  // ==============================
+  // Layout（共通レイアウト）
+  // ==============================
+  "Layout Wrapper": {
+    "prefix": "l-wrapper",
+    "body": "l-wrapper",
+    "description": "共通の横幅・中央寄せ・左右余白"
+  }
+}

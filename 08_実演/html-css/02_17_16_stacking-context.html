@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>スタッキングコンテキスト｜z-index 比較デモ</title>
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; background: #fff; color: #181818; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Meiryo", sans-serif; font-size: 16px; line-height: 1.5; }
+.demo { max-width: 800px; margin: 10px auto; padding: 20px; border: 1px solid #e7e7e7; border-radius: 22px; background: #fdfdfd; }
+.comparison { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 16px; }
+.phone { position: relative; isolation: isolate; overflow: hidden; display: grid; grid-template-rows: 17.4% 1fr; aspect-ratio: 160 / 230; border: 3px solid #aaa; border-radius: 14px; background: #eee; }
+/* fixed の代わりに absolute を使い、デモの画面内に収める。
+   header は z-index を持つ positioned 要素なので stacking context を形成する。 */
+.header { position: absolute; inset: 0 0 auto; height: 17.4%; background: white; border-bottom: 1px solid #e60012; z-index: 10; }
+.inner { height: 100%; display: flex; align-items: center; justify-content: center; }
+.logo { font-size: clamp(12px, 3vw, 24px); font-weight: 700; margin: 0; }
+/* nav と button は header のスタッキングコンテキスト内で比較される。
+   phone の高さに合わせるため、header の高さを基準に全画面分を確保。 */
+.nav { position: absolute; top: 0; left: 0; width: 100%; height: calc(100% / .174); background: rgba(0,0,0,.9); color: white; z-index: 20; }
+.list { margin: 0; padding: 25% 4% 0; list-style: none; display: grid; grid-auto-rows: 1fr; height: 81%; text-align: center; }
+.item { display: grid; place-items: center; font-size: clamp(12px, 3vw, 24px); }
+.hamburger { position: absolute; top: 17%; left: 5%; width: 15%; aspect-ratio: 1; padding: 0; border: 0; background: transparent; color: white; cursor: pointer; z-index: 30; }
+.hamburger::before, .hamburger::after { content: ""; position: absolute; width: 100%; height: 3px; background: currentColor; left: 0; top: calc(50% - 1.5px); transform: rotate(45deg); }
+.hamburger::after { transform: rotate(-45deg); }
+.phone:not(.open) .nav { opacity: 0; visibility: hidden; }
+.phone:not(.open) .hamburger { color: #e60012; background: linear-gradient(currentColor,currentColor) center / 100% 3px no-repeat; }
+.phone:not(.open) .hamburger::before { transform: translateY(-9px); }
+.phone:not(.open) .hamburger::after { transform: translateY(9px); }
+.main { grid-row: 2; min-height: 0; padding: 6%; }
+.image { height: 58%; background: #c2cfd8; display: grid; place-items: center; color: #536675; font-size: clamp(12px, 3vw, 24px); }
+.caption { color: #777; font-size: 14px; margin: 5px 0 0; }
+.stack, .content { border: 1px solid #e6e6e6; border-radius: 10px; padding: 12px 10px; }
+.heading { display: flex; justify-content: space-between; font-weight: 650; }
+.layers { display: flex; flex-direction: column; gap: 5px; margin-top: 12px; }
+.layer { background: #fafafa; border-radius: 6px; padding: 13px 9px; }
+.content { margin-top: 9px; }
+.stack .caption { margin-top: 8px; }
+.controls { margin-top: 20px; display: grid; gap: 20px; }
+.control label { display: flex; justify-content: space-between; font-weight: 500; color: #555; margin-bottom: 13px; }
+.control output { color: #181818; font-variant-numeric: tabular-nums; }
+input[type=range] { appearance: none; width: 100%; margin: 0; height: 26px; background: #f2f2f2; border-radius: 999px; cursor: pointer; vertical-align: middle; }
+input[type=range]::-webkit-slider-thumb { appearance: none; width: 23px; height: 23px; border: 1px solid #dedede; border-radius: 50%; background: #fff; box-shadow: 0 1px 3px #0002; }
+input[type=range]::-moz-range-thumb { width: 23px; height: 23px; border: 1px solid #dedede; border-radius: 50%; background: #fff; box-shadow: 0 1px 3px #0002; }
+button:focus-visible,input:focus-visible { outline: 2px solid #3574c7; outline-offset: 3px; }
+.status { font-weight: 650; color: #087443; margin: 18px 0 12px; }
+.status.bad { color: #b42318; }
+.actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.actions button { font: inherit; font-size: 14px; color: #333; background: #fff; border: 1px solid #ddd; border-radius: 999px; padding: 9px 16px; cursor: pointer; }
+.actions button:hover { background: #f2f2f2; }
+.note { margin: 14px 0 0; color: #777; font-size: 14px; }
+@media (max-width: 520px) { .demo { margin: 8px; padding: 12px; border-radius: 16px; } .comparison { gap: 9px; } .stack,.content { padding: 8px; font-size: 13px; } .layer { padding: 9px 5px; } .caption,.note { font-size: 12px; } .controls { gap: 16px; } }
+</style>
+</head>
+<body>
+<main class="demo" aria-label="スタッキングコンテキストの比較デモ">
+  <div class="comparison">
+    <div>
+      <div class="phone open" id="phone">
+        <header class="header" id="header">
+          <div class="inner">
+            <h1 class="logo"></h1>
+            <nav class="nav" id="nav" aria-label="ナビゲーション">
+              <ul class="list">
+                <li class="item">メニュー1</li><li class="item">メニュー2</li><li class="item">メニュー3</li><li class="item">メニュー4</li><li class="item">メニュー5</li>
+              </ul>
+            </nav>
+          </div>
+          <button class="hamburger" id="hamburger" type="button" aria-label="ナビを閉じる" aria-controls="nav" aria-expanded="true"></button>
+        </header>
+        <div class="main"><div class="image">main</div></div>
+      </div>
+      <p class="caption" id="phone-caption">ナビを開いた状態</p>
+    </div>
+    <div>
+      <div class="stack">
+        <div class="heading"><span>header</span><span id="stack-header">5</span></div>
+        <div class="layers" id="layers">
+          <div class="layer" id="layer-hamburger">hamburger：31</div>
+          <div class="layer" id="layer-nav">nav：31</div>
+        </div>
+        <p class="caption">ロゴ・親の背景</p>
+      </div>
+      <div class="content">main</div>
+      <p class="caption">重なり順（上が手前）</p>
+    </div>
+  </div>
+  <div class="controls">
+    <div class="control"><label for="h">header <output id="h-value">5</output></label><input id="h" type="range" min="0" max="50" step="1" value="5"></div>
+    <div class="control"><label for="n">nav <output id="n-value">31</output></label><input id="n" type="range" min="0" max="50" step="1" value="31"></div>
+    <div class="control"><label for="b">hamburger <output id="b-value">31</output></label><input id="b" type="range" min="0" max="50" step="1" value="31"></div>
+  </div>
+  <p class="status" id="status" aria-live="polite"></p>
+  <div class="actions">
+    <button type="button" id="reverse">数値を逆にする</button>
+    <button type="button" id="reset">初期状態に戻す</button>
+  </div>
+  <p class="note">今回のHTML構造を前提にしたデモ（非負のz-index）</p>
+  <p class="note">headerは独立したスタッキングコンテキスト。navとhamburgerはその内部で比較されます。同値の場合は、今回の構造ではHTMLで後にあるhamburgerが手前になります。</p>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+const h = $('h'), n = $('n'), b = $('b');
+let open = true;
+function update() {
+  const header = Number(h.value), nav = Number(n.value), hamburger = Number(b.value);
+  $('header').style.zIndex = header;
+  $('nav').style.zIndex = nav;
+  $('hamburger').style.zIndex = hamburger;
+  $('h-value').textContent = header;
+  $('n-value').textContent = nav;
+  $('b-value').textContent = hamburger;
+  $('stack-header').textContent = header;
+  $('layer-hamburger').textContent = `hamburger：${hamburger}`;
+  $('layer-nav').textContent = `nav：${nav}`;
+  $('layer-hamburger').style.order = hamburger >= nav ? 0 : 1;
+  $('layer-nav').style.order = hamburger >= nav ? 1 : 0;
+  $('layer-nav').style.opacity = open ? '1' : '.4';
+  $('phone').classList.toggle('open', open);
+  $('hamburger').setAttribute('aria-expanded', String(open));
+  $('hamburger').setAttribute('aria-label', open ? 'ナビを閉じる' : 'ナビを開く');
+  $('phone-caption').textContent = open ? 'ナビを開いた状態' : 'ナビを閉じた状態';
+  $('status').textContent = !open ? 'ナビは非表示（ハンバーガーで開く）' : hamburger >= nav ? '閉じるボタンがナビより手前にある' : 'ナビが閉じるボタンを覆っている';
+  $('status').classList.toggle('bad', open && hamburger < nav);
+}
+[h,n,b].forEach(input => input.addEventListener('input', update));
+$('hamburger').addEventListener('click', () => { open = !open; update(); });
+function preset(a,c,d) { h.value=a; n.value=c; b.value=d; open=true; update(); }
+$('reverse').addEventListener('click', () => preset(30,20,10));
+$('reset').addEventListener('click', () => preset(5,31,31));
+update();
+</script>
+</body>
+</html>

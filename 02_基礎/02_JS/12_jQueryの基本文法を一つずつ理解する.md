@@ -73,3 +73,5 @@ $('.nav').addClass('active');
 同じ構造のコードに繰り返し触れることで、文法と処理の違いを区別しやすくなる。
 
 [実行文と条件分岐の関係を実演で確認する](../../08_実演/javascript/02_02_12_jquery-panel-if.html)
+
+[ハンバーガーメニューのjQuery処理を一段階ずつ確認する](../../08_実演/javascript/02_02_12_hamburger-jquery-step.html)
