@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img"><title>文字の基準線・形状・フォントメトリクス</title><desc>線（Line）・距離（Metric）・文字の形（Glyph）を分けて理解する。</desc><style>text{font-family:"Noto Sans CJK JP","Meiryo",sans-serif;fill:#202b3b}.mono{font-family:"DejaVu Sans Mono",monospace}</style>
+<rect x="0" y="0" width="1200" height="900" rx="0" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="40" y="40" font-size="16" fill="#255eaf" style="fill:#255eaf" font-weight="700" text-anchor="start">TYPOGRAPHY  /  01</text>
+<text x="40" y="84" font-size="32" fill="#202b3b" style="fill:#202b3b" font-weight="700" text-anchor="start">文字の基準線・形状・フォントメトリクス</text>
+<text x="40" y="116" font-size="17" fill="#586577" style="fill:#586577" font-weight="400" text-anchor="start">線（Line）・距離（Metric）・文字の形（Glyph）を分けて理解する。</text>
+<path d="M40 136 L1160 136" fill="none" stroke="#d7dfe7" stroke-width="1"/>
+<rect x="115" y="236.14990234375" width="575" height="261.9140625" rx="0" fill="#edf4ff" stroke="none" stroke-width="1"/>
+<rect x="115" y="274.052734375" width="575" height="47.900390625" rx="0" fill="#e6f5ef" stroke="none" stroke-width="1"/>
+<rect x="115" y="445" width="575" height="46.8017578125" rx="0" fill="#fff3e1" stroke="none" stroke-width="1"/>
+<path d="M65 236.14990234375 H58 V445 H65" fill="none" stroke="#167b65" stroke-width="1.6"/>
+<text x="48" y="340.574951171875" font-size="22" fill="#167b65" style="fill:#167b65" font-weight="700" text-anchor="end">A</text>
+<path d="M65 445 H58 V498.06396484375 H65" fill="none" stroke="#a45c17" stroke-width="1.6"/>
+<text x="48" y="477.531982421875" font-size="22" fill="#a45c17" style="fill:#a45c17" font-weight="700" text-anchor="end">D</text>
+<path d="M201 1493H403V881H1137V1493H1339V0H1137V711H403V0H201Z" transform="translate(120 445) scale(0.10986328125 -0.10986328125)" fill="#202b3b"/>
+<path d="M997 559Q997 762 913.5 877.5Q830 993 684 993Q538 993 454.5 877.5Q371 762 371 559Q371 356 454.5 240.5Q538 125 684 125Q830 125 913.5 240.5Q997 356 997 559ZM371 950Q429 1050 517.5 1098.5Q606 1147 729 1147Q933 1147 1060.5 985.0Q1188 823 1188 559Q1188 295 1060.5 133.0Q933 -29 729 -29Q606 -29 517.5 19.5Q429 68 371 168V0H186V1556H371Z" transform="translate(280 445) scale(0.10986328125 -0.10986328125)" fill="#202b3b"/>
+<path d="M1124 1120 719 575 1145 0H928L602 440L276 0H59L494 586L96 1120H313L610 721L907 1120Z" transform="translate(425 445) scale(0.10986328125 -0.10986328125)" fill="#202b3b"/>
+<path d="M371 168V-426H186V1120H371V950Q429 1050 517.5 1098.5Q606 1147 729 1147Q933 1147 1060.5 985.0Q1188 823 1188 559Q1188 295 1060.5 133.0Q933 -29 729 -29Q606 -29 517.5 19.5Q429 68 371 168ZM997 559Q997 762 913.5 877.5Q830 993 684 993Q538 993 454.5 877.5Q371 762 371 559Q371 356 454.5 240.5Q538 125 684 125Q830 125 913.5 240.5Q997 356 997 559Z" transform="translate(555 445) scale(0.10986328125 -0.10986328125)" fill="#202b3b"/>
+<path d="M115 236.14990234375 L690 236.14990234375" fill="none" stroke="#167b65" stroke-width="1.6" stroke-dasharray="5 5"/>
+<path d="M690 236.14990234375 L720 185" fill="none" stroke="#167b65" stroke-width="1"/>
+<text x="730" y="190" font-size="17" fill="#167b65" style="fill:#167b65" font-weight="600" text-anchor="start">Ascent line｜アセントライン</text>
+<path d="M115 274.052734375 L690 274.052734375" fill="none" stroke="#167b65" stroke-width="1.6" stroke-dasharray="5 5"/>
+<path d="M690 274.052734375 L720 225" fill="none" stroke="#167b65" stroke-width="1"/>
+<text x="730" y="230" font-size="17" fill="#167b65" style="fill:#167b65" font-weight="600" text-anchor="start">Ascender line｜アセンダーライン</text>
+<path d="M115 280.97412109375 L690 280.97412109375" fill="none" stroke="#7352a1" stroke-width="1.6" stroke-dasharray="5 5"/>
+<path d="M690 280.97412109375 L720 264" fill="none" stroke="#7352a1" stroke-width="1"/>
+<text x="730" y="269" font-size="17" fill="#7352a1" style="fill:#7352a1" font-weight="600" text-anchor="start">Cap line｜キャップライン</text>
+<path d="M115 321.953125 L690 321.953125" fill="none" stroke="#586577" stroke-width="1.6" stroke-dasharray="5 5"/>
+<path d="M690 321.953125 L720 320" fill="none" stroke="#586577" stroke-width="1"/>
+<text x="730" y="325" font-size="17" fill="#586577" style="fill:#586577" font-weight="600" text-anchor="start">Mean line｜ミーンライン</text>
+<path d="M115 445 L690 445" fill="none" stroke="#255eaf" stroke-width="1.6"/>
+<path d="M690 445 L720 439" fill="none" stroke="#255eaf" stroke-width="1"/>
+<text x="730" y="444" font-size="17" fill="#255eaf" style="fill:#255eaf" font-weight="600" text-anchor="start">Baseline｜ベースライン</text>
+<path d="M115 491.8017578125 L690 491.8017578125" fill="none" stroke="#a45c17" stroke-width="1.6" stroke-dasharray="5 5"/>
+<path d="M690 491.8017578125 L720 491" fill="none" stroke="#a45c17" stroke-width="1"/>
+<text x="730" y="496" font-size="17" fill="#a45c17" style="fill:#a45c17" font-weight="600" text-anchor="start">Descender line｜ディセンダーライン</text>
+<path d="M115 498.06396484375 L690 498.06396484375" fill="none" stroke="#a45c17" stroke-width="1.6" stroke-dasharray="5 5"/>
+<path d="M690 498.06396484375 L720 535" fill="none" stroke="#a45c17" stroke-width="1"/>
+<text x="730" y="540" font-size="17" fill="#a45c17" style="fill:#a45c17" font-weight="600" text-anchor="start">Descent line｜ディセントライン</text>
+<text x="120" y="568" font-size="17" fill="#586577" style="fill:#586577" font-weight="400" text-anchor="start">A = Ascent（上側の距離）   D = Descent（下側の距離）</text>
+<text x="120" y="595" font-size="15" fill="#586577" style="fill:#586577" font-weight="400" text-anchor="start">図は DejaVu Sans の字形と hhea メトリクスを用いた例。線の位置や名称はフォント・資料によって異なる。</text>
+<rect x="40" y="625" width="350" height="204" rx="10" fill="#f2f5f8" stroke="#d7dfe7" stroke-width="1"/>
+<text x="56" y="657" font-size="20" fill="#202b3b" style="fill:#202b3b" font-weight="700" text-anchor="start">文字の形状</text>
+<text x="56" y="690" font-size="15" fill="#202b3b" style="fill:#202b3b" font-weight="400" text-anchor="start">Ascender：x-height より上の部分</text>
+<text x="56" y="721" font-size="15" fill="#202b3b" style="fill:#202b3b" font-weight="400" text-anchor="start">Descender：baseline より下の部分</text>
+<text x="56" y="752" font-size="15" fill="#202b3b" style="fill:#202b3b" font-weight="400" text-anchor="start">Glyph：文字の具体的な形</text>
+<text x="56" y="783" font-size="15" fill="#202b3b" style="fill:#202b3b" font-weight="400" text-anchor="start">Outline：グリフの輪郭線</text>
+<rect x="405" y="625" width="365" height="204" rx="10" fill="#f2f5f8" stroke="#d7dfe7" stroke-width="1"/>
+<text x="421" y="657" font-size="20" fill="#202b3b" style="fill:#202b3b" font-weight="700" text-anchor="start">高さ・距離</text>
+<text x="421" y="690" font-size="15" fill="#202b3b" style="fill:#202b3b" font-weight="400" text-anchor="start">Cap height：baseline → cap line</text>
+<text x="421" y="721" font-size="15" fill="#202b3b" style="fill:#202b3b" font-weight="400" text-anchor="start">x-height：baseline → mean line</text>
+<text x="421" y="752" font-size="15" fill="#202b3b" style="fill:#202b3b" font-weight="400" text-anchor="start">Ascent / Descent：配置用の寸法</text>
+<text x="421" y="783" font-size="15" fill="#202b3b" style="fill:#202b3b" font-weight="400" text-anchor="start">Font metrics：寸法情報の総称</text>
+<rect x="785" y="625" width="375" height="204" rx="10" fill="#f2f5f8" stroke="#d7dfe7" stroke-width="1"/>
+<text x="801" y="657" font-size="20" fill="#202b3b" style="fill:#202b3b" font-weight="700" text-anchor="start">箱の種類</text>
+<text x="801" y="690" font-size="15" fill="#202b3b" style="fill:#202b3b" font-weight="400" text-anchor="start">EM box：設計サイズの基準となる箱</text>
+<text x="801" y="721" font-size="15" fill="#202b3b" style="fill:#202b3b" font-weight="400" text-anchor="start">Glyph bounds：描画範囲を囲む箱</text>
+<text x="801" y="752" font-size="15" fill="#202b3b" style="fill:#202b3b" font-weight="400" text-anchor="start">Line box：行を配置する CSS の箱</text>
+<text x="801" y="783" font-size="15" fill="#202b3b" style="fill:#202b3b" font-weight="400" text-anchor="start">3種類の箱は同じ大きさとは限らない</text>
+<path d="M40 851 L1160 851" fill="none" stroke="#d7dfe7" stroke-width="1"/>
+<text x="40" y="877" font-size="13" fill="#586577" style="fill:#586577" font-weight="400" text-anchor="start">参考：Microsoft OpenType typography / W3C CSS Inline Layout Level 3</text>
+</svg>

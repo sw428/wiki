@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 580" width="900" height="580" role="img" aria-labelledby="title desc">
+<title id="title">装飾線の実装方法の使い分け</title><desc id="desc">端に沿う線、短い線、文字の横の線、独立した位置の線を比較</desc>
+<rect width="900" height="580" fill="#fff"/>
+<g font-family="Noto Sans JP, Meiryo, sans-serif" fill="#172b45">
+<text x="30" y="42" font-size="27" font-weight="bold">装飾線の実装方法の使い分け</text>
+<g transform="translate(30 65)">
+ <rect width="410" height="226" rx="12" fill="#f8fafc" stroke="#dae2ec"/>
+ <text x="18" y="34" font-size="19" font-weight="bold">要素の端に沿う線</text>
+ <text x="18" y="62" font-size="17" font-family="monospace" fill="#1d4ed8">border</text>
+ <g transform="translate(37 83)">
+ <rect width="336" height="64" fill="#e9eff7" stroke="#94a3b8" stroke-dasharray="5 4"/>
+ <text x="18" y="40" font-size="22" font-weight="bold">見出し</text>
+ <rect x="0" y="0" width="5" height="64" fill="#2563eb"/>
+ </g>
+ <text x="18" y="183" font-size="16">要素の高さと一致</text>
+ </g>
+<g transform="translate(460 65)">
+ <rect width="410" height="226" rx="12" fill="#f8fafc" stroke="#dae2ec"/>
+ <text x="18" y="34" font-size="19" font-weight="bold">要素の高さより短い線</text>
+ <text x="18" y="62" font-size="17" font-family="monospace" fill="#1d4ed8">::before / ::after</text>
+ <g transform="translate(37 83)">
+ <rect width="336" height="64" fill="#e9eff7" stroke="#94a3b8" stroke-dasharray="5 4"/>
+ <text x="18" y="40" font-size="22" font-weight="bold">見出し</text>
+ <rect x="0" y="16" width="5" height="32" fill="#2563eb"/>
+ </g>
+ <text x="18" y="183" font-size="16">高さを個別に指定</text>
+ </g>
+<g transform="translate(30 311)">
+ <rect width="410" height="226" rx="12" fill="#f8fafc" stroke="#dae2ec"/>
+ <text x="18" y="34" font-size="19" font-weight="bold">文字の横から伸びる線</text>
+ <text x="18" y="62" font-size="17" font-family="monospace" fill="#1d4ed8">::after</text>
+ <g transform="translate(37 83)">
+ <rect width="336" height="64" fill="#e9eff7" stroke="#94a3b8" stroke-dasharray="5 4"/>
+ <text x="18" y="40" font-size="22" font-weight="bold">見出し</text>
+ <rect x="126" y="31" width="208" height="2" fill="#2563eb"/>
+ </g>
+ <text x="18" y="183" font-size="16">残りの横幅を使う</text>
+ </g>
+<g transform="translate(460 311)">
+ <rect width="410" height="226" rx="12" fill="#f8fafc" stroke="#dae2ec"/>
+ <text x="18" y="34" font-size="19" font-weight="bold">位置や長さを独立して調整する線</text>
+ <text x="18" y="62" font-size="17" font-family="monospace" fill="#1d4ed8">::before / ::after</text>
+ <g transform="translate(37 83)">
+ <rect width="336" height="64" fill="#e9eff7" stroke="#94a3b8" stroke-dasharray="5 4"/>
+ <text x="18" y="40" font-size="22" font-weight="bold">見出し</text>
+ <rect x="254" y="53" width="80" height="4" fill="#2563eb"/>
+ </g>
+ <text x="18" y="183" font-size="16">位置・長さを個別に指定</text>
+ </g>
+<text x="30" y="570" font-size="14" fill="#475569">青：装飾線　　破線：要素の箱</text></g></svg>

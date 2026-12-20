@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>装飾線の実装比較</title>
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; font: 16px/1.7 system-ui, sans-serif; color: #172b45; background: #f8fafc; }
+main { max-width: 1000px; margin: auto; padding: 28px 20px; }
+h1 { font-size: 26px; line-height: 1.4; }
+.controls { display: flex; flex-wrap: wrap; align-items: center; gap: 20px; margin: 24px 0; }
+input { accent-color: #2563eb; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 16px; }
+.card { min-width: 0; border: 1px solid #d7e0eb; background: white; border-radius: 20px; padding: 20px; }
+h2 { font-size: 18px; margin: 0 0 8px; }
+.demo { --line: #2563eb; --h: 60px; font-weight: 700; font-size: 22px; min-height: var(--h); margin: 18px 0; display: flex; align-items: center; background: #e9eff7; }
+.outline .demo { outline: 1px dashed #94a3b8; }
+.edge { border-left: 4px solid var(--line); padding-left: 20px; }
+.short { position: relative; padding-left: 20px; }
+.short::before { content: ""; position: absolute; left: 0; top: 50%; transform: translateY(-50%); width: 4px; height: 50%; background: var(--line); }
+.extend { gap: 20px; padding-inline: 20px; }
+.extend::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+.free { position: relative; padding: 0 20px 20px; }
+.free::after { content: ""; position: absolute; bottom: 0; right: 0; width: 60px; height: 3px; background: var(--line); }
+pre { white-space: pre-wrap; overflow-wrap: anywhere; font: 13px/1.6 ui-monospace, monospace; border-radius: 8px; padding: 14px; background: #f1f5f9; }
+.method { color: #1d4ed8; }
+</style>
+</head>
+<body>
+<main class="outline">
+<h1>装飾線の実装比較</h1>
+<div class="controls">
+<label for="height">要素の高さ</label>
+<input id="height" type="range" min="48" max="144" value="60" step="4">
+<output id="value" for="height">60px</output>
+<label><input id="outline" type="checkbox" checked> 要素の境界を表示</label>
+</div>
+<div class="grid">
+<section class="card"><h2>要素の端に沿う線</h2><code class="method">border</code><div class="demo edge">見出し</div><p>線は要素全体の高さに沿う。</p><pre>border-left: 4px solid #2563eb;
+padding-left: 20px;</pre></section>
+<section class="card"><h2>要素の高さより短い線</h2><code class="method">::before / ::after</code><div class="demo short">見出し</div><p>線の高さだけを変更できる。</p><pre>position: relative;
+
+&amp;::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 4px;
+  height: 50%;
+  background: #2563eb;
+}</pre></section>
+<section class="card"><h2>文字の横から伸びる線</h2><code class="method">::after</code><div class="demo extend">見出し</div><p>文字の横に残った幅を使う。</p><pre>display: flex;
+align-items: center;
+gap: 20px;
+
+&amp;::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: #2563eb;
+}</pre></section>
+<section class="card"><h2>位置・長さを独立して調整する線</h2><code class="method">::before / ::after</code><div class="demo free">見出し</div><p>線を右下に置き、幅を60pxに固定する。</p><pre>position: relative;
+
+&amp;::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 60px;
+  height: 3px;
+  background: #2563eb;
+}</pre></section>
+</div>
+</main>
+<script>
+const height = document.querySelector("#height");
+const value = document.querySelector("#value");
+const main = document.querySelector("main");
+height.addEventListener("input", () => {
+  value.value = height.value + "px";
+  document.querySelectorAll(".demo").forEach(el => el.style.setProperty("--h", value.value));
+});
+document.querySelector("#outline").addEventListener("change", e => main.classList.toggle("outline", e.target.checked));
+</script>
+</body>
+</html>

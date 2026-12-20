@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="950" viewBox="0 0 1200 950" role="img"><title>実装時の余白：行の高さ・padding・Vertical trim</title><desc>Figma の見た目の空きと、CSS の箱の空きは区別して測る。</desc><style>text{font-family:"Noto Sans CJK JP","Meiryo",sans-serif;fill:#202b3b}.mono{font-family:"DejaVu Sans Mono",monospace}</style>
+<rect x="0" y="0" width="1200" height="950" rx="0" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="40" y="40" font-size="16" fill="#255eaf" style="fill:#255eaf" font-weight="700" text-anchor="start">TYPOGRAPHY  /  04</text>
+<text x="40" y="84" font-size="32" fill="#202b3b" style="fill:#202b3b" font-weight="700" text-anchor="start">実装時の余白：行の高さ・padding・Vertical trim</text>
+<text x="40" y="116" font-size="17" fill="#586577" style="fill:#586577" font-weight="400" text-anchor="start">Figma の見た目の空きと、CSS の箱の空きは区別して測る。</text>
+<path d="M40 136 L1160 136" fill="none" stroke="#d7dfe7" stroke-width="1"/>
+<text x="40" y="180" font-size="23" fill="#202b3b" style="fill:#202b3b" font-weight="700" text-anchor="start">01  CSS の高さを計算する（テキストの例）</text>
+<rect x="85" y="207" width="425" height="271.2" rx="0" fill="#e6f5ef" stroke="#167b65" stroke-width="1"/>
+<rect x="85" y="303.857142857" width="425" height="174.342857143" rx="0" fill="#edf4ff" stroke="#255eaf" stroke-width="1"/>
+<text x="297" y="261.428571429" font-size="20" fill="#167b65" style="fill:#167b65" font-weight="600" text-anchor="middle">padding-top: 20px</text>
+<text x="297" y="398.028571429" font-size="28" fill="#202b3b" style="fill:#202b3b" font-weight="500" text-anchor="middle">テキスト</text>
+<path d="M68 207 H61 V478.2 H68" fill="none" stroke="#167b65" stroke-width="1.6"/>
+<text x="50" y="342.6" font-size="21" fill="#167b65" style="fill:#167b65" font-weight="700" text-anchor="end">H</text>
+<text x="530" y="391.028571429" font-size="20" fill="#255eaf" style="fill:#255eaf" font-weight="700" text-anchor="start">36px</text>
+<rect x="660" y="207" width="500" height="272" rx="10" fill="#f2f5f8" stroke="#d7dfe7" stroke-width="1"/>
+<text x="685" y="245" font-size="20" fill="#255eaf" style="fill:#255eaf" font-weight="400" text-anchor="start">font-size: 20px;</text>
+<text x="685" y="280" font-size="20" fill="#255eaf" style="fill:#255eaf" font-weight="400" text-anchor="start">line-height: 1.8;</text>
+<text x="685" y="315" font-size="20" fill="#255eaf" style="fill:#255eaf" font-weight="400" text-anchor="start">padding-top: 20px;</text>
+<path d="M685 345 L1135 345" fill="none" stroke="#d7dfe7" stroke-width="1"/>
+<text x="685" y="389" font-size="26" fill="#202b3b" style="fill:#202b3b" font-weight="700" text-anchor="start">H = 20 + 36 = 56px</text>
+<text x="685" y="424" font-size="16" fill="#586577" style="fill:#586577" font-weight="400" text-anchor="start">1行・borderなし・下paddingなしの場合。</text>
+<text x="685" y="452" font-size="16" fill="#586577" style="fill:#586577" font-weight="400" text-anchor="start">DevTools の表示値は丸め等で差が出る。</text>
+<text x="40" y="525" font-size="23" fill="#202b3b" style="fill:#202b3b" font-weight="700" text-anchor="start">02  Figma の Vertical trim と CSS の text-box</text>
+<rect x="40" y="546" width="545" height="247" rx="10" fill="#fff" stroke="#d7dfe7" stroke-width="1"/>
+<text x="62" y="579" font-size="20" fill="#255eaf" style="fill:#255eaf" font-weight="700" text-anchor="start">通常の箱</text>
+<rect x="70" y="605" width="480" height="126" rx="0" fill="#edf4ff" stroke="#255eaf" stroke-width="1.5"/>
+<path d="M201 1493H403V881H1137V1493H1339V0H1137V711H403V0H201Z" transform="translate(180 698) scale(0.048828125 -0.048828125)" fill="#202b3b"/>
+<path d="M997 559Q997 762 913.5 877.5Q830 993 684 993Q538 993 454.5 877.5Q371 762 371 559Q371 356 454.5 240.5Q538 125 684 125Q830 125 913.5 240.5Q997 356 997 559ZM371 950Q429 1050 517.5 1098.5Q606 1147 729 1147Q933 1147 1060.5 985.0Q1188 823 1188 559Q1188 295 1060.5 133.0Q933 -29 729 -29Q606 -29 517.5 19.5Q429 68 371 168V0H186V1556H371Z" transform="translate(255.1953125 698) scale(0.048828125 -0.048828125)" fill="#202b3b"/>
+<path d="M371 168V-426H186V1120H371V950Q429 1050 517.5 1098.5Q606 1147 729 1147Q933 1147 1060.5 985.0Q1188 823 1188 559Q1188 295 1060.5 133.0Q933 -29 729 -29Q606 -29 517.5 19.5Q429 68 371 168ZM997 559Q997 762 913.5 877.5Q830 993 684 993Q538 993 454.5 877.5Q371 762 371 559Q371 356 454.5 240.5Q538 125 684 125Q830 125 913.5 240.5Q997 356 997 559Z" transform="translate(318.671875 698) scale(0.048828125 -0.048828125)" fill="#202b3b"/>
+<path d="M70 625.099609375 L550 625.099609375" fill="none" stroke="#7352a1" stroke-width="1.3" stroke-dasharray="5 4"/>
+<path d="M70 698 L550 698" fill="none" stroke="#255eaf" stroke-width="1.3" stroke-dasharray="5 4"/>
+<text x="80" y="760" font-size="16" fill="#586577" style="fill:#586577" font-weight="400" text-anchor="start">上下にフォント由来の余白がある</text>
+<rect x="615" y="546" width="545" height="247" rx="10" fill="#fff" stroke="#d7dfe7" stroke-width="1"/>
+<text x="637" y="579" font-size="20" fill="#7352a1" style="fill:#7352a1" font-weight="700" text-anchor="start">基準線に合わせてトリム</text>
+<rect x="645" y="625.099609375" width="480" height="72.900390625" rx="0" fill="#edf4ff" stroke="#7352a1" stroke-width="1.5"/>
+<path d="M201 1493H403V881H1137V1493H1339V0H1137V711H403V0H201Z" transform="translate(755 698) scale(0.048828125 -0.048828125)" fill="#202b3b"/>
+<path d="M997 559Q997 762 913.5 877.5Q830 993 684 993Q538 993 454.5 877.5Q371 762 371 559Q371 356 454.5 240.5Q538 125 684 125Q830 125 913.5 240.5Q997 356 997 559ZM371 950Q429 1050 517.5 1098.5Q606 1147 729 1147Q933 1147 1060.5 985.0Q1188 823 1188 559Q1188 295 1060.5 133.0Q933 -29 729 -29Q606 -29 517.5 19.5Q429 68 371 168V0H186V1556H371Z" transform="translate(830.1953125 698) scale(0.048828125 -0.048828125)" fill="#202b3b"/>
+<path d="M371 168V-426H186V1120H371V950Q429 1050 517.5 1098.5Q606 1147 729 1147Q933 1147 1060.5 985.0Q1188 823 1188 559Q1188 295 1060.5 133.0Q933 -29 729 -29Q606 -29 517.5 19.5Q429 68 371 168ZM997 559Q997 762 913.5 877.5Q830 993 684 993Q538 993 454.5 877.5Q371 762 371 559Q371 356 454.5 240.5Q538 125 684 125Q830 125 913.5 240.5Q997 356 997 559Z" transform="translate(893.671875 698) scale(0.048828125 -0.048828125)" fill="#202b3b"/>
+<path d="M645 625.099609375 L1125 625.099609375" fill="none" stroke="#7352a1" stroke-width="1.3" stroke-dasharray="5 4"/>
+<path d="M645 698 L1125 698" fill="none" stroke="#255eaf" stroke-width="1.3" stroke-dasharray="5 4"/>
+<text x="655" y="760" font-size="16" fill="#586577" style="fill:#586577" font-weight="400" text-anchor="start">cap / baseline に揃える例（p は下に出る）</text>
+<text x="40" y="828" font-size="21" fill="#255eaf" style="fill:#255eaf" font-weight="600" text-anchor="start">CSS：text-box: trim-both cap alphabetic;</text>
+<text x="40" y="858" font-size="16" fill="#586577" style="fill:#586577" font-weight="400" text-anchor="start">Figma の Dev Mode では旧案 leading-trim / text-edge が出る場合がある。現行の CSS 名称とは異なる。</text>
+<text x="40" y="884" font-size="16" fill="#586577" style="fill:#586577" font-weight="400" text-anchor="start">ブラウザの対応状況を確認する。トリムは文字の切り抜きではなく、外側のレイアウト境界の調整。</text>
+<path d="M40 901 L1160 901" fill="none" stroke="#d7dfe7" stroke-width="1"/>
+<text x="40" y="927" font-size="13" fill="#586577" style="fill:#586577" font-weight="400" text-anchor="start">参考：Figma Help Center — Vertical trim / MDN — text-box / W3C CSS Inline Layout</text>
+</svg>

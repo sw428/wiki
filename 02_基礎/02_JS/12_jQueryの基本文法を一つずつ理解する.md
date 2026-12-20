@@ -10,7 +10,7 @@ $('#nav').addClass('active');
 
 このコードは、IDが `nav` の要素に `active` クラスを追加する。
 
-![jQueryの基本構造](../../07_画像/02_img/javascript/02_02_12_jQueryの基本構造.svg)
+![jQueryの基本構造](../../06_画像/02_img/javascript/02_02_12_jQueryの基本構造.svg)
 
 | 記述 | 意味 |
 | --- | --- |
@@ -41,7 +41,7 @@ $('#nav').toggleClass('active');
 | `removeClass` | クラスを削除する |
 | `toggleClass` | クラスがなければ追加し、あれば削除する |
 
-![メソッドによるクラスの変化](../../07_画像/02_img/javascript/02_02_12_メソッドによるクラスの変化.svg)
+![メソッドによるクラスの変化](../../06_画像/02_img/javascript/02_02_12_メソッドによるクラスの変化.svg)
 
 上の3行は、それぞれのメソッドを比較するための例。まとめて実行する必要はない。
 
@@ -59,7 +59,7 @@ $('.nav').addClass('active');
 | `#nav` | IDが `nav` の要素（通常1つ） |
 | `.nav` | クラスが `nav` のすべての要素 |
 
-![IDとclassによる取得対象の違い](../../07_画像/02_img/javascript/02_02_12_IDとclassの違い.svg)
+![IDとclassによる取得対象の違い](../../06_画像/02_img/javascript/02_02_12_IDとclassの違い.svg)
 
 `#nav` や `.nav` は要素を探すためのセレクタ。一方、`addClass('active')` の `active` は追加するクラス名なので、先頭に `.` を付けない。
 
@@ -72,6 +72,6 @@ $('.nav').addClass('active');
 
 同じ構造のコードに繰り返し触れることで、文法と処理の違いを区別しやすくなる。
 
-[実行文と条件分岐の関係を実演で確認する](../../08_実演/javascript/02_02_12_jquery-panel-if.html)
+[実行文と条件分岐の関係を実演で確認する](../../07_実演/javascript/02_02_12_jquery-panel-if.html)
 
-[ハンバーガーメニューのjQuery処理を一段階ずつ確認する](../../08_実演/javascript/02_02_12_hamburger-jquery-step.html)
+[ハンバーガーメニューのjQuery処理を一段階ずつ確認する](../../07_実演/javascript/02_02_12_hamburger-jquery-step.html)

@@ -14,7 +14,7 @@ HTMLでBEMのクラス名を入力するとき、Block名は自分で決め、El
 
 Blockは独立した部品、Elementはその部品の構成要素を表す。`header__inner` は `header` と `__inner` の組み合わせである。
 
-![BEMの入力方法](../../07_画像/02_img/vscode/02_09_01_BEMの入力方法.svg)
+![BEMの入力方法](../../06_画像/02_img/vscode/02_09_01_BEMの入力方法.svg)
 
 ## 2. なぜCtrl + Spaceでは候補が出ないことがあるのか
 
@@ -24,7 +24,7 @@ Blockは独立した部品、Elementはその部品の構成要素を表す。`h
 
 スニペットの登録が失敗しているとは限らない。
 
-![Ctrl + SpaceとTab補完の違い](../../07_画像/02_img/vscode/02_09_01_補完の違い.svg)
+![Ctrl + SpaceとTab補完の違い](../../06_画像/02_img/vscode/02_09_01_補完の違い.svg)
 
 ## 3. Ctrl + SpaceとTabは何が違うのか
 
@@ -67,7 +67,7 @@ Elementごとにスニペットを登録し、すべての `prefix` を `__` に
 
 `header__` と入力してTabを押し、一致する候補が複数ある場合は目的のElementを選ぶ。`header` を残し、末尾の `__` を `__inner` などに置き換えることが目的である。
 
-![Element候補を選ぶ流れ](../../07_画像/02_img/vscode/02_09_01_Elementの選択.svg)
+![Element候補を選ぶ流れ](../../06_画像/02_img/vscode/02_09_01_Elementの選択.svg)
 
 候補の表示形式や説明の見え方はVS Codeのバージョン・設定によって異なる。今回の環境でこの操作が成功するかは未確認である。
 

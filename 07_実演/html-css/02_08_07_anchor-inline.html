@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ja">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>aタグのインラインボックス｜検証デモ</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f7f9;color:#243041;font:15px/1.7 system-ui,sans-serif}main{max-width:850px;margin:auto;padding:24px 16px 50px}h1{font-size:25px;margin:0 0 6px}h2{font-size:19px;margin:28px 0 12px}p{margin:0 0 12px}.panel{background:white;border:1px solid #dce1e7;border-radius:12px;padding:20px}.controls{display:grid;gap:15px}.control label,.label{display:block;font-weight:600;margin-bottom:6px}.buttons{display:flex;flex-wrap:wrap;gap:6px}button{font:inherit;border:1px solid #dce1e7;border-radius:7px;background:white;color:inherit;padding:5px 14px;cursor:pointer}button[aria-pressed=true]{background:#34455c;color:white;border-color:#34455c}button:focus-visible,input:focus-visible{outline:2px solid #2563eb;outline-offset:3px}input[type=range]{width:100%;accent-color:#34455c}.stage{position:relative;border:1px dashed #aab5c1;margin:20px 0 10px;padding:18px 12px;line-height:1.2;min-height:100px;background:#fafbfc;overflow:visible}.sample{position:relative;display:inline;color:#263445;text-decoration:none;background:#f59e0b22;outline:1px solid #d97706}.sample img{width:210px;max-width:100%;height:120px;object-fit:fill;vertical-align:baseline}.sample .overlay{position:absolute;top:50%;left:0;right:0;transform:translateY(-50%);text-align:center;white-space:nowrap;font-size:15px;line-height:1.5;font-weight:700;color:#fff;text-shadow:0 1px 3px #172335,0 0 3px #172335;background:#3b82f655;outline:1px solid #60a5fa}.sample .overlay[hidden]{display:none}.rects{position:absolute;inset:0;pointer-events:none}.rect{position:absolute;border:1px dashed #d97706;min-width:1px;min-height:1px}.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:12px}.orange{color:#a65c0b}.blue{color:#2563eb}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f1f4f7;border-radius:7px;padding:12px;font:13px/1.7 ui-monospace,monospace}small{color:#5f6c7b}.comparison{width:100%;display:block;height:auto}.note{font-size:13px;color:#546375}output{font-variant-numeric:tabular-nums}footer{font-size:12px;color:#607080;margin-top:20px}
+</style></head><body><main>
+<h1 style="margin-bottom:18px">aタグのボックス</h1><div class="panel"><div class="controls">
+<div class="control"><span class="label">a の display</span><div class="buttons" data-key="ad"><button aria-pressed="true">inline</button><button aria-pressed="false">inline-block</button><button aria-pressed="false">block</button></div></div>
+<div class="control"><span class="label">a の中身</span><div class="buttons" data-key="content"><button aria-pressed="false" data-value="text">文字</button><button aria-pressed="true" data-value="img">画像</button></div></div>
+<div class="control"><span class="label">img の display</span><div class="buttons" data-key="im"><button aria-pressed="false">inline</button><button aria-pressed="true">block</button></div></div>
+
+<label><input id="showAbs" type="checkbox" checked> absolute の文字を表示する</label></div>
+<div id="stage" class="stage"><a id="sample" class="sample" href="#"><span id="word" hidden>SAMPLE</span><img id="img" alt="検証用の画像" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='210' height='120'%3E%3Crect width='210' height='120' fill='%23334155'/%3E%3Ctext x='105' y='60' text-anchor='middle' dominant-baseline='middle' font-family='sans-serif' font-size='15' fill='%2394a3b8'%3Eimg%3C/text%3E%3C/svg%3E"><span id="abs" class="overlay">SAMPLE</span></a></div>
+<div class="legend"><span class="orange">■ a の輪郭</span><span class="blue">■ absolute の輪郭</span></div></div></main>
+<script>
+const $=id=>document.getElementById(id), a=$('sample'), img=$('img'), stage=$('stage'), abs=$('abs');
+let state={ad:'inline',im:'block',content:'img'};
+a.addEventListener('click',e=>e.preventDefault());
+function update(){
+ a.style.display=state.ad;a.style.fontSize='30px';
+ img.style.display=state.content==='img'?state.im:'none'; $('word').hidden=state.content!=='text';
+ abs.hidden=!$('showAbs').checked;
+ document.querySelectorAll('[data-key] button').forEach(b=>{let k=b.parentElement.dataset.key;b.setAttribute('aria-pressed',String(state[k]===(b.dataset.value||b.textContent))); if(k==='im')b.disabled=state.content!=='img';});
+
+}
+document.querySelectorAll('[data-key] button').forEach(b=>b.addEventListener('click',()=>{state[b.parentElement.dataset.key]=b.dataset.value||b.textContent;update();}));$('showAbs').addEventListener('change',update);img.addEventListener('load',update);update();
+</script></body></html>

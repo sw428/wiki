@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="925" viewBox="0 0 1200 925" role="img"><title>Figma と CSS：同じ数値、異なる箱</title><desc>デザインのテキストレイヤーと、ブラウザのレイアウトを対応付ける。</desc><style>text{font-family:"Noto Sans CJK JP","Meiryo",sans-serif;fill:#202b3b}.mono{font-family:"DejaVu Sans Mono",monospace}</style>
+<rect x="0" y="0" width="1200" height="925" rx="0" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="40" y="40" font-size="16" fill="#255eaf" style="fill:#255eaf" font-weight="700" text-anchor="start">TYPOGRAPHY  /  03</text>
+<text x="40" y="84" font-size="32" fill="#202b3b" style="fill:#202b3b" font-weight="700" text-anchor="start">Figma と CSS：同じ数値、異なる箱</text>
+<text x="40" y="116" font-size="17" fill="#586577" style="fill:#586577" font-weight="400" text-anchor="start">デザインのテキストレイヤーと、ブラウザのレイアウトを対応付ける。</text>
+<path d="M40 136 L1160 136" fill="none" stroke="#d7dfe7" stroke-width="1"/>
+<rect x="40" y="160" width="545" height="390" rx="12" fill="#fff" stroke="#d7dfe7" stroke-width="1"/>
+<text x="64" y="198" font-size="23" fill="#7352a1" style="fill:#7352a1" font-weight="700" text-anchor="start">Figma｜テキストレイヤー</text>
+<rect x="65" y="220" width="495" height="160" rx="0" fill="#f2f5f8" stroke="none" stroke-width="1"/>
+<rect x="88" y="243" width="449" height="112" rx="0" fill="#fff" stroke="#7352a1" stroke-width="2"/>
+<text x="108" y="309" font-size="38" fill="#202b3b" style="fill:#202b3b" font-weight="400" text-anchor="start">テキスト</text>
+<path d="M88 309 L537 309" fill="none" stroke="#7352a1" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="65" y="407" font-size="17" fill="#586577" style="fill:#586577" font-weight="400" text-anchor="start">Font size 20px  /  Line height 36px</text>
+<rect x="615" y="160" width="545" height="390" rx="12" fill="#fff" stroke="#d7dfe7" stroke-width="1"/>
+<text x="639" y="198" font-size="23" fill="#255eaf" style="fill:#255eaf" font-weight="700" text-anchor="start">CSS｜ブロックと行ボックス</text>
+<rect x="640" y="220" width="495" height="160" rx="0" fill="#f2f5f8" stroke="none" stroke-width="1"/>
+<rect x="663" y="243" width="449" height="112" rx="0" fill="#fff" stroke="#255eaf" stroke-width="2"/>
+<text x="683" y="309" font-size="38" fill="#202b3b" style="fill:#202b3b" font-weight="400" text-anchor="start">テキスト</text>
+<path d="M663 309 L1112 309" fill="none" stroke="#255eaf" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="640" y="407" font-size="17" fill="#586577" style="fill:#586577" font-weight="400" text-anchor="start">Font size 20px  /  Line height 36px</text>
+<text x="65" y="445" font-size="17" fill="#202b3b" style="fill:#202b3b" font-weight="400" text-anchor="start">Auto height / Auto width：内容に応じて調整</text>
+<text x="65" y="476" font-size="17" fill="#202b3b" style="fill:#202b3b" font-weight="400" text-anchor="start">Fixed size：レイヤーの W・H を固定</text>
+<text x="65" y="507" font-size="17" fill="#202b3b" style="fill:#202b3b" font-weight="400" text-anchor="start">Vertical trim：上下の余分な領域を調整</text>
+<text x="640" y="445" font-size="17" fill="#202b3b" style="fill:#202b3b" font-weight="400" text-anchor="start">font-size: 20px;  line-height: 1.8;</text>
+<text x="640" y="476" font-size="17" fill="#202b3b" style="fill:#202b3b" font-weight="400" text-anchor="start">height: auto;  padding: 0;  （例）</text>
+<text x="640" y="507" font-size="17" fill="#202b3b" style="fill:#202b3b" font-weight="400" text-anchor="start">行ボックスと要素の外形は別々に決まる</text>
+<text x="40" y="591" font-size="23" fill="#202b3b" style="fill:#202b3b" font-weight="700" text-anchor="start">プロパティの対応表</text>
+<rect x="40" y="610" width="1120" height="38" rx="0" fill="#f2f5f8" stroke="none" stroke-width="1"/>
+<text x="54" y="635" font-size="16" fill="#202b3b" style="fill:#202b3b" font-weight="400" text-anchor="start">Font size: 20</text>
+<text x="410" y="635" font-size="16" fill="#255eaf" style="fill:#255eaf" font-weight="400" text-anchor="start">font-size: 20px;</text>
+<text x="790" y="635" font-size="15" fill="#586577" style="fill:#586577" font-weight="400" text-anchor="start">文字の設計上の基準サイズ</text>
+<rect x="40" y="648" width="1120" height="38" rx="0" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="54" y="673" font-size="16" fill="#202b3b" style="fill:#202b3b" font-weight="400" text-anchor="start">Line height: 180% / 36</text>
+<text x="410" y="673" font-size="16" fill="#255eaf" style="fill:#255eaf" font-weight="400" text-anchor="start">line-height: 1.8 / 36px;</text>
+<text x="790" y="673" font-size="15" fill="#586577" style="fill:#586577" font-weight="400" text-anchor="start">同じ文字サイズで数値が一致</text>
+<rect x="40" y="686" width="1120" height="38" rx="0" fill="#f2f5f8" stroke="none" stroke-width="1"/>
+<text x="54" y="711" font-size="16" fill="#202b3b" style="fill:#202b3b" font-weight="400" text-anchor="start">Line height: Auto</text>
+<text x="410" y="711" font-size="16" fill="#255eaf" style="fill:#255eaf" font-weight="400" text-anchor="start">line-height: normal;</text>
+<text x="790" y="711" font-size="15" fill="#586577" style="fill:#586577" font-weight="400" text-anchor="start">自動計算。同じ結果とは限らない</text>
+<rect x="40" y="724" width="1120" height="38" rx="0" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="54" y="749" font-size="16" fill="#202b3b" style="fill:#202b3b" font-weight="400" text-anchor="start">Letter spacing: 5%</text>
+<text x="410" y="749" font-size="16" fill="#255eaf" style="fill:#255eaf" font-weight="400" text-anchor="start">letter-spacing: 0.05em;</text>
+<text x="790" y="749" font-size="15" fill="#586577" style="fill:#586577" font-weight="400" text-anchor="start">文字間隔の相対指定</text>
+<rect x="40" y="762" width="1120" height="38" rx="0" fill="#f2f5f8" stroke="none" stroke-width="1"/>
+<text x="54" y="787" font-size="16" fill="#202b3b" style="fill:#202b3b" font-weight="400" text-anchor="start">Paragraph spacing: 20</text>
+<text x="410" y="787" font-size="16" fill="#255eaf" style="fill:#255eaf" font-weight="400" text-anchor="start">p + p { margin-top: 20px; }</text>
+<text x="790" y="787" font-size="15" fill="#586577" style="fill:#586577" font-weight="400" text-anchor="start">段落間隔。行間とは別</text>
+<rect x="40" y="800" width="1120" height="38" rx="0" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="54" y="825" font-size="16" fill="#202b3b" style="fill:#202b3b" font-weight="400" text-anchor="start">Fixed size / Auto height</text>
+<text x="410" y="825" font-size="16" fill="#255eaf" style="fill:#255eaf" font-weight="400" text-anchor="start">width / height / auto など</text>
+<text x="790" y="825" font-size="15" fill="#586577" style="fill:#586577" font-weight="400" text-anchor="start">対応はレイアウト条件による</text>
+<text x="40" y="862" font-size="16" fill="#586577" style="fill:#586577" font-weight="400" text-anchor="start">注意：フォントファイル・ウェイト・折り返し・フォントメトリクス・レンダリングが違うと見た目もずれる。</text>
+<path d="M40 876 L1160 876" fill="none" stroke="#d7dfe7" stroke-width="1"/>
+<text x="40" y="902" font-size="13" fill="#586577" style="fill:#586577" font-weight="400" text-anchor="start">参考：Figma Help Center — Explore text properties / Adjust text dimensions and resizing</text>
+</svg>

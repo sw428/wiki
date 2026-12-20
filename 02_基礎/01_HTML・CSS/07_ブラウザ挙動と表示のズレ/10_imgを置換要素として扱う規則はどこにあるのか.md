@@ -12,7 +12,7 @@
 
 [HTML Standard：img要素](https://html.spec.whatwg.org/multipage/embedded-content.html#the-img-element)／[CSS 2.2：置換要素の定義](https://www.w3.org/TR/CSS22/conform.html#replaced-element)
 
-[![HTMLのimgタグをブラウザエンジンが画像要素として認識し、画像の固有寸法・CSS・親要素の制約を使って通常は置換要素としてレイアウトする関係](../../../07_画像/02_img/html-css/02_07_10_imgタグ_ブラウザエンジン_置換要素_関係図.svg)](../../../07_画像/02_img/html-css/02_07_10_imgタグ_ブラウザエンジン_置換要素_関係図.svg)
+[![HTMLのimgタグをブラウザエンジンが画像要素として認識し、画像の固有寸法・CSS・親要素の制約を使って通常は置換要素としてレイアウトする関係](../../../06_画像/02_img/html-css/02_07_10_imgタグ_ブラウザエンジン_置換要素_関係図.svg)](../../../06_画像/02_img/html-css/02_07_10_imgタグ_ブラウザエンジン_置換要素_関係図.svg)
 
 **HTMLタグ：**`<img>`
 
@@ -42,7 +42,7 @@ DOMではHTMLImageElementなどを使用
 
 [HTML Standard：imgのカテゴリーとDOMインターフェース](https://html.spec.whatwg.org/multipage/embedded-content.html#the-img-element)／[CSS 2.2：置換要素の定義](https://www.w3.org/TR/CSS22/conform.html#replaced-element)／[Chromium：LayoutImageの実装](https://github.com/chromium/chromium/blob/main/third_party/blink/renderer/core/layout/layout_image.h)
 
-置換要素の定義や状態による条件は、[置換要素（img・input・video）](../../../05_参照/置換要素（img・input・video）.md)で確認する。
+置換要素の定義や状態による条件は、[置換要素（img・input・video）](../../../04_参照/置換要素（img・input・video）.md)で確認する。
 
 ## 3. widthにどう影響する？
 

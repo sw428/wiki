@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="800" viewBox="0 0 860 800" role="img" aria-labelledby="title desc">
+<title id="title">aがinlineのとき、中身によって箱はどう変わるか</title>
+<desc id="desc">文字、インライン画像、ブロック画像の比較。ブロック画像では前後のインラインボックスが分割され、文字がなければ空になることを示す模式図。</desc>
+<defs><style>text{font-family:'Noto Sans CJK JP','Yu Gothic',Meiryo,sans-serif;fill:#253449} .head{font-size:19px;font-weight:700} .body{font-size:15px} .small{font-size:13px;fill:#64748b} .code{font-family:monospace;font-size:14px} .blue{fill:#2563eb} .box{fill:#dbeafe;fill-opacity:.7;stroke:#3b82f6;stroke-width:1.7} .image{fill:#334155} .imageText{fill:#e2e8f0;font-size:14px} .guide{stroke:#94a3b8;stroke-dasharray:4 4;fill:none}</style></defs>
+<rect width="860" height="800" rx="12" fill="#fff"/>
+<text x="28" y="39" font-size="24" font-weight="700">a の中身によって箱はどう変わる？</text>
+<text x="28" y="66" class="small">すべて a { display: inline; } の場合</text>
+<rect x="600" y="52" width="17" height="13" class="box"/><text x="624" y="63" class="small">a のインラインボックス</text>
+<path d="M28 83H832" stroke="#e2e8f0"/>
+<!-- text -->
+<text x="28" y="113" class="head">① 中身が文字</text><text x="28" y="137" class="code">&lt;a&gt;COMPANY&lt;/a&gt;</text>
+<rect x="50" y="160" width="158" height="30" rx="1" class="box"/><text x="129" y="181" font-size="19" text-anchor="middle">COMPANY</text>
+<text x="288" y="169" class="body">文字の幅に合わせて横に広がる。</text><text x="288" y="193" class="body">高さはフォントの情報が基準。</text>
+<path d="M28 218H832" stroke="#e2e8f0"/>
+<!-- inline img -->
+<text x="28" y="249" class="head">② 中身がインライン画像</text><text x="28" y="274" class="code">&lt;a&gt;&lt;img&gt;&lt;/a&gt;   img { display: inline; }</text>
+<rect x="50" y="294" width="158" height="100" rx="3" class="image"/><text x="129" y="338" text-anchor="middle" class="imageText">img</text>
+<rect x="50" y="371" width="158" height="28" class="box" style="fill-opacity:.35"/>
+<path d="M208 385H263" stroke="#3b82f6"/><text x="274" y="389" class="body blue">a の箱</text>
+<text x="288" y="313" class="body">横幅は画像の幅に合わせて広がる。</text><text x="288" y="339" class="body">ただし a 自身の内容領域の高さは</text><text x="288" y="362" class="body">画像の高さと同じになるわけではない。</text>
+<path d="M28 419H832" stroke="#e2e8f0"/>
+<!-- block img -->
+<text x="28" y="450" class="head">③ 中身がブロック画像</text><text x="28" y="475" class="code">img { display: block; }</text>
+<rect x="28" y="490" width="390" height="230" rx="7" fill="#f8fafc" stroke="#dbe2ea"/>
+<rect x="442" y="490" width="390" height="230" rx="7" fill="#f8fafc" stroke="#dbe2ea"/>
+<text x="44" y="515" font-size="15" font-weight="700">まず文字を入れて考える</text>
+<text x="44" y="537" class="code">&lt;a&gt;前&lt;img&gt;後&lt;/a&gt;</text>
+<rect x="58" y="550" width="33" height="24" class="box"/><text x="74.5" y="567" font-size="15" text-anchor="middle">前</text>
+<path d="M91 562H205" stroke="#3b82f6"/><text x="213" y="567" class="small blue">a の前半</text>
+<rect x="58" y="580" width="158" height="80" rx="3" class="image"/><text x="137" y="625" text-anchor="middle" class="imageText">img (block)</text>
+<rect x="58" y="666" width="33" height="24" class="box"/><text x="74.5" y="683" font-size="15" text-anchor="middle">後</text><path d="M91 678H205" stroke="#3b82f6"/><text x="213" y="683" class="small blue">a の後半</text>
+<text x="44" y="709" class="small">画像の前後で a の箱が分割される。</text>
+<text x="458" y="515" font-size="15" font-weight="700">文字がないとどうなる？（今回）</text>
+<text x="458" y="537" class="code">&lt;a&gt;&lt;img&gt;&lt;/a&gt;</text>
+<circle cx="472" cy="570" r="4" fill="#fff" stroke="#3b82f6" stroke-width="2"/><path d="M478 570H607" stroke="#3b82f6"/><text x="615" y="575" class="small blue">空の前半</text>
+<rect x="472" y="580" width="158" height="80" rx="3" class="image"/><text x="551" y="625" text-anchor="middle" class="imageText">img (block)</text>
+<circle cx="472" cy="670" r="4" fill="#fff" stroke="#3b82f6" stroke-width="2"/><path d="M478 670H607" stroke="#3b82f6"/><text x="615" y="675" class="small blue">空の後半</text>
+<text x="458" y="709" class="small">画像全体を囲む a の箱はできない。</text>
+<rect x="28" y="736" width="804" height="45" rx="5" fill="#eff6ff"/><text x="43" y="754" font-size="14" font-weight="700" class="blue">HTMLの親子関係は変わらない。変わるのはCSSが作る箱の構造。</text><text x="43" y="773" class="small">模式図：空の断片の位置・大きさは周囲のCSSやブラウザによって異なる。</text>
+</svg>

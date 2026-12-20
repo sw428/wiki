@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="890" viewBox="0 0 1200 890" role="img"><title>CSS：font-size と line-height</title><desc>20px × 1.8 = 36px。文字サイズ、フォント寸法、行の高さは別物。</desc><style>text{font-family:"Noto Sans CJK JP","Meiryo",sans-serif;fill:#202b3b}.mono{font-family:"DejaVu Sans Mono",monospace}</style>
+<rect x="0" y="0" width="1200" height="890" rx="0" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="40" y="40" font-size="16" fill="#255eaf" style="fill:#255eaf" font-weight="700" text-anchor="start">TYPOGRAPHY  /  02</text>
+<text x="40" y="84" font-size="32" fill="#202b3b" style="fill:#202b3b" font-weight="700" text-anchor="start">CSS：font-size と line-height</text>
+<text x="40" y="116" font-size="17" fill="#586577" style="fill:#586577" font-weight="400" text-anchor="start">20px × 1.8 = 36px。文字サイズ、フォント寸法、行の高さは別物。</text>
+<path d="M40 136 L1160 136" fill="none" stroke="#d7dfe7" stroke-width="1"/>
+<rect x="85" y="193" width="480" height="302.4" rx="0" fill="#edf4ff" stroke="#255eaf" stroke-width="1.4"/>
+<rect x="85" y="193" width="480" height="67.19999999999999" rx="0" fill="#f2f5f8" stroke="none" stroke-width="1"/>
+<rect x="85" y="428.2" width="480" height="67.19999999999999" rx="0" fill="#f2f5f8" stroke="none" stroke-width="1"/>
+<rect x="85" y="260.2" width="480" height="168" rx="0" fill="#e6f5ef" stroke="none" stroke-width="1"/>
+<path d="M85 394.6 L565 394.6" fill="none" stroke="#255eaf" stroke-width="2" stroke-dasharray="5 4"/>
+<path d="M201 1493H403V881H1137V1493H1339V0H1137V711H403V0H201Z" transform="translate(105 394.6) scale(0.08203125 -0.08203125)" fill="#202b3b"/>
+<path d="M997 559Q997 762 913.5 877.5Q830 993 684 993Q538 993 454.5 877.5Q371 762 371 559Q371 356 454.5 240.5Q538 125 684 125Q830 125 913.5 240.5Q997 356 997 559ZM371 950Q429 1050 517.5 1098.5Q606 1147 729 1147Q933 1147 1060.5 985.0Q1188 823 1188 559Q1188 295 1060.5 133.0Q933 -29 729 -29Q606 -29 517.5 19.5Q429 68 371 168V0H186V1556H371Z" transform="translate(231.328125 394.6) scale(0.08203125 -0.08203125)" fill="#202b3b"/>
+<path d="M1124 1120 719 575 1145 0H928L602 440L276 0H59L494 586L96 1120H313L610 721L907 1120Z" transform="translate(337.96875 394.6) scale(0.08203125 -0.08203125)" fill="#202b3b"/>
+<path d="M371 168V-426H186V1120H371V950Q429 1050 517.5 1098.5Q606 1147 729 1147Q933 1147 1060.5 985.0Q1188 823 1188 559Q1188 295 1060.5 133.0Q933 -29 729 -29Q606 -29 517.5 19.5Q429 68 371 168ZM997 559Q997 762 913.5 877.5Q830 993 684 993Q538 993 454.5 877.5Q371 762 371 559Q371 356 454.5 240.5Q538 125 684 125Q830 125 913.5 240.5Q997 356 997 559Z" transform="translate(437.390625 394.6) scale(0.08203125 -0.08203125)" fill="#202b3b"/>
+<text x="325" y="232" font-size="18" fill="#586577" style="fill:#586577" font-weight="500" text-anchor="middle">half-leading  8px</text>
+<text x="325" y="470.4" font-size="18" fill="#586577" style="fill:#586577" font-weight="500" text-anchor="middle">half-leading  8px</text>
+<path d="M69 193 H62 V495.4 H69" fill="none" stroke="#255eaf" stroke-width="1.6"/>
+<text x="55" y="344.2" font-size="18" fill="#255eaf" style="fill:#255eaf" font-weight="700" text-anchor="end">LH</text>
+<path d="M592 260.2 H585 V428.2 H592" fill="none" stroke="#167b65" stroke-width="1.6"/>
+<text x="602" y="344.2" font-size="19" fill="#167b65" style="fill:#167b65" font-weight="700" text-anchor="start">A + D</text>
+<rect x="680" y="180" width="480" height="335" rx="10" fill="#f2f5f8" stroke="#d7dfe7" stroke-width="1"/>
+<text x="705" y="219" font-size="22" fill="#202b3b" style="fill:#202b3b" font-weight="700" text-anchor="start">CSS</text>
+<text x="705" y="253" font-size="21" fill="#255eaf" style="fill:#255eaf" font-weight="400" text-anchor="start">font-size: 20px;</text>
+<text x="705" y="288" font-size="21" fill="#255eaf" style="fill:#255eaf" font-weight="400" text-anchor="start">line-height: 1.8;</text>
+<path d="M705 310 L1135 310" fill="none" stroke="#d7dfe7" stroke-width="1"/>
+<text x="705" y="347" font-size="19" fill="#202b3b" style="fill:#202b3b" font-weight="400" text-anchor="start">L = 36 − (A + D)</text>
+<text x="705" y="384" font-size="19" fill="#202b3b" style="fill:#202b3b" font-weight="400" text-anchor="start">half-leading = L / 2</text>
+<text x="705" y="421" font-size="19" fill="#202b3b" style="fill:#202b3b" font-weight="400" text-anchor="start">A=16px、D=4px と仮定した場合：</text>
+<text x="705" y="458" font-size="19" fill="#202b3b" style="fill:#202b3b" font-weight="400" text-anchor="start">L = 16px → 上下 8px ずつ</text>
+<text x="85" y="540" font-size="16" fill="#586577" style="fill:#586577" font-weight="400" text-anchor="start">図は A+D=20px と仮定した説明用モデル。実際のフォントでは A+D が font-size と一致するとは限らない。</text>
+<rect x="40" y="574" width="1120" height="239" rx="10" fill="#fff" stroke="#d7dfe7" stroke-width="1"/>
+<text x="64" y="609" font-size="21" fill="#202b3b" style="fill:#202b3b" font-weight="700" text-anchor="start">複数行の line-height と line box</text>
+<rect x="65" y="632" width="452" height="69" rx="0" fill="#edf4ff" stroke="#255eaf" stroke-width="1"/>
+<text x="83" y="677" font-size="25" fill="#202b3b" style="fill:#202b3b" font-weight="400" text-anchor="start">テキスト</text>
+<path d="M65 680 L517 680" fill="none" stroke="#255eaf" stroke-width="1.2" stroke-dasharray="5 4"/>
+<rect x="65" y="701" width="452" height="69" rx="0" fill="#edf4ff" stroke="#255eaf" stroke-width="1"/>
+<text x="83" y="746" font-size="25" fill="#202b3b" style="fill:#202b3b" font-weight="400" text-anchor="start">テキスト</text>
+<path d="M65 749 L517 749" fill="none" stroke="#255eaf" stroke-width="1.2" stroke-dasharray="5 4"/>
+<path d="M537 632 H530 V701 H537" fill="none" stroke="#255eaf" stroke-width="1.6"/>
+<text x="548" y="670" font-size="18" fill="#255eaf" style="fill:#255eaf" font-weight="700" text-anchor="start">36px</text>
+<text x="680" y="642" font-size="17" fill="#202b3b" style="fill:#202b3b" font-weight="400" text-anchor="start">同じ文字設定の2行なら、基準線の間隔は</text>
+<text x="680" y="676" font-size="17" fill="#202b3b" style="fill:#202b3b" font-weight="400" text-anchor="start">通常 36px。2行の高さは 72px。</text>
+<text x="680" y="710" font-size="17" fill="#202b3b" style="fill:#202b3b" font-weight="400" text-anchor="start">大きな inline 要素・画像・vertical-align 等で</text>
+<text x="680" y="744" font-size="17" fill="#202b3b" style="fill:#202b3b" font-weight="400" text-anchor="start">実際の行ボックスは広がることがある。</text>
+<path d="M40 841 L1160 841" fill="none" stroke="#d7dfe7" stroke-width="1"/>
+<text x="40" y="867" font-size="13" fill="#586577" style="fill:#586577" font-weight="400" text-anchor="start">参考：W3C CSS Inline Layout Level 3｜L は leading、LH は line-height</text>
+</svg>
