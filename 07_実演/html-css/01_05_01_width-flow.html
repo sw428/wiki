@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>widthが箱ごとに決まる流れ</title>
+<style>
+  :root { color-scheme: light; font-family: system-ui, "Noto Sans JP", sans-serif; color: #172c42; background: #f4f7fa; }
+  * { box-sizing: border-box; }
+  body { margin: 0; }
+  main { max-width: 900px; margin: auto; padding: 24px 16px 52px; }
+  h1 { font-size: clamp(24px, 4vw, 34px); line-height: 1.35; margin: 0 0 8px; letter-spacing: -.03em; }
+  h2 { font-size: 20px; margin: 0 0 8px; }
+  p { margin: 8px 0; line-height: 1.7; }
+  .lead { color: #52667b; margin-bottom: 22px; }
+  .panel { padding: clamp(16px, 3vw, 24px); background: #fff; border: 1px solid #dce5ee; border-radius: 14px; margin-top: 16px; }
+  .controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 16px 0; }
+  button { font: inherit; font-size: 14px; padding: 9px 14px; border: 1px solid #b9c8d8; border-radius: 8px; background: #fff; color: #23415e; cursor: pointer; }
+  button[aria-pressed="true"] { background: #174d82; border-color: #174d82; color: white; }
+  button:focus-visible, input:focus-visible { outline: 3px solid #d39b25; outline-offset: 2px; }
+  .range { display: flex; align-items: center; gap: 12px; margin: 12px 0; flex-wrap: wrap; }
+  #outer-range { width: min(100%, 300px); accent-color: #174d82; }
+  output { font-weight: 700; font-variant-numeric: tabular-nums; }
+  .preview { overflow-x: auto; padding: 12px 4px; border-block: 1px solid #e4ebf2; }
+  /* 実演の主役：幅に関わるプロパティだけを用いる。 */
+  .outer {
+    width: 300px;
+    background: #e6edf5;
+    outline: 1px solid #8096ad;
+  }
+  .parent {
+    max-width: 380px;
+    background: #cfe4fa;
+    outline: 1px solid #3182ce;
+  }
+  .child {
+    width: 100%;
+    min-height: 54px;
+    background: #b8efd7;
+    outline: 1px solid #26845c;
+  }
+  .box-label { display: block; font-size: 14px; font-weight: 650; padding: 7px 8px; }
+  .child .box-label { padding-block: 14px; }
+  .hint { color: #52667b; font-size: 13px; }
+  .result { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin: 16px 0; }
+  .result > div { padding: 10px; border-radius: 8px; }
+  .result span { display: block; font-size: 13px; }
+  .result strong { display: block; font-size: clamp(17px,4vw,24px); font-variant-numeric: tabular-nums; }
+  .result .outer-result { background: #e6edf5; }
+  .result .parent-result { background: #cfe4fa; }
+  .result .child-result { background: #b8efd7; }
+  .summary { background: #f1f6fc; border-left: 4px solid #3182ce; padding: 9px 12px; margin: 14px 0; }
+  pre { overflow: auto; margin: 14px 0 0; padding: 14px; background: #162637; border-radius: 8px; color: #ecf4fc; font-size: 14px; line-height: 1.55; }
+  code { font-family: ui-monospace, Consolas, monospace; }
+  .cases { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr)); gap: 12px; margin-top: 16px; }
+  .case { border: 1px solid #dce5ee; border-radius: 10px; padding: 12px; min-width: 0; }
+  .case h3 { margin: 0 0 6px; font-size: 15px; }
+  .case p { font-size: 13px; margin: 6px 0 0; min-height: 2.8em; }
+  .case-scroll { overflow-x: auto; padding: 4px 4px 6px; }
+  .case-area { width: 260px; background: #e6edf5; outline: 1px solid #8096ad; line-height: 2; min-height: 42px; font-size: 16px; }
+  .sample { width: auto; background: #b8efd7; outline: 1px solid #26845c; white-space: nowrap; }
+  .sample-inline { display: inline; }
+  .sample-block { display: block; }
+  .sample-inline-block { display: inline-block; }
+  .sample-img { display: block; height: auto; }
+  .cases[data-width="fixed"] .sample { width: 180px; }
+  .measure-result { font-size: 14px; font-weight: 700; margin-top: 5px; display: block; }
+  @media (max-width: 370px) { main { padding-inline: 10px; } .panel { padding-inline: 12px; } .result > div { padding: 8px 5px; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>widthが箱ごとに決まる流れ</h1>
+  <p class="lead">外側の幅を変えて、親と子の幅が何を基準に決まるか確認する。</p>
+
+  <section class="panel" aria-labelledby="flow-title">
+    <h2 id="flow-title">親と子の幅を比べる</h2>
+    <p>外側を300pxと500pxに切り替える。親の <code>max-width: 380px</code> と、子の <code>width: 100%</code> は変えない。</p>
+    <div class="controls">
+      <button type="button" class="preset" data-width="300" aria-pressed="true">外側 300px</button>
+      <button type="button" class="preset" data-width="500" aria-pressed="false">外側 500px</button>
+    </div>
+    <div class="range">
+      <label for="outer-range">外側の幅</label>
+      <input id="outer-range" type="range" min="240" max="600" step="10" value="300">
+      <output id="range-value" for="outer-range">300px</output>
+    </div>
+    <p class="hint">箱は実際のCSSピクセル幅で表示します。画面に収まらない場合は横にスクロールできます。枠線は説明用の outline です。</p>
+    <div class="preview" tabindex="0" aria-label="入れ子の箱を横スクロールして確認">
+      <div class="outer" id="outer">
+        <span class="box-label" id="outer-label">外側 300px</span>
+        <div class="parent" id="parent">
+          <span class="box-label" id="parent-label">親 300px</span>
+          <div class="child" id="child"><span class="box-label" id="child-label">子 300px</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="result" aria-live="polite">
+      <div class="outer-result"><span>外側</span><strong id="outer-width">300px</strong></div>
+      <div class="parent-result"><span>親</span><strong id="parent-width">300px</strong></div>
+      <div class="child-result"><span>子</span><strong id="child-width">300px</strong></div>
+    </div>
+    <div class="summary" id="summary" aria-live="polite">親は外側に合わせて300px。子は親を基準に300px。</div>
+    <pre><code id="example-code">.outer {
+  width: 300px;
+}
+
+.parent {
+  max-width: 380px;
+}
+
+.child {
+  width: 100%;
+}</code></pre>
+    <p class="hint">通常フローのブロック要素を使い、margin・padding・borderによる幅の違いを除いている。</p>
+  </section>
+
+  <section class="panel" aria-labelledby="type-title">
+    <h2 id="type-title">箱の種類によって auto はどう変わる？</h2>
+    <p>外側の幅はすべて260px。<code>width: auto</code> と <code>width: 180px</code> を切り替えて、幅が効く箱と効かない箱を比較する。</p>
+    <div class="controls" role="group" aria-label="箱に指定するwidth">
+      <button type="button" class="type-mode" data-mode="auto" aria-pressed="true">width: auto</button>
+      <button type="button" class="type-mode" data-mode="fixed" aria-pressed="false">width: 180px</button>
+    </div>
+    <div class="cases" id="cases" data-width="auto">
+      <article class="case">
+        <h3>block</h3>
+        <div class="case-scroll"><div class="case-area"><div class="sample sample-block">同じ内容</div></div></div>
+        <output class="measure-result"></output><p>通常は利用可能な横幅に合わせる。</p>
+      </article>
+      <article class="case">
+        <h3>inline（非置換要素）</h3>
+        <div class="case-scroll"><div class="case-area"><span class="sample sample-inline">同じ内容</span></div></div>
+        <output class="measure-result"></output><p>widthを指定しても基本的に適用されない。</p>
+      </article>
+      <article class="case">
+        <h3>inline-block</h3>
+        <div class="case-scroll"><div class="case-area"><span class="sample sample-inline-block">同じ内容</span></div></div>
+        <output class="measure-result"></output><p>autoでは内容に応じた幅になりやすい。</p>
+      </article>
+      <article class="case">
+        <h3>img（置換要素）</h3>
+        <div class="case-scroll"><div class="case-area"><img class="sample sample-img" alt="固有幅120pxの例" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='40' viewBox='0 0 120 40'%3E%3Crect width='120' height='40' fill='%23b8efd7'/%3E%3Cpath d='M10 32L36 8 62 32 86 17 110 32Z' fill='%2326845c'/%3E%3C/svg%3E"></div></div>
+        <output class="measure-result"></output><p>この画像の固有幅は120px。指定で変更できる。</p>
+      </article>
+    </div>
+  </section>
+</main>
+<script>
+const range = document.querySelector('#outer-range');
+const outer = document.querySelector('#outer');
+const parent = document.querySelector('#parent');
+const child = document.querySelector('#child');
+const presets = [...document.querySelectorAll('.preset')];
+
+function widthOf(element) {
+  return Math.round(element.getBoundingClientRect().width * 10) / 10;
+}
+
+function setOuterWidth(value) {
+  const width = Number(value);
+  range.value = width;
+  outer.style.width = width + 'px';
+  const outerWidth = widthOf(outer);
+  const parentWidth = widthOf(parent);
+  const childWidth = widthOf(child);
+  document.querySelector('#range-value').textContent = width + 'px';
+  const widths = [
+    ['outer', '外側', outerWidth],
+    ['parent', '親', parentWidth],
+    ['child', '子', childWidth]
+  ];
+  widths.forEach(([id, label, size]) => {
+    document.querySelector('#' + id + '-label').textContent = label + ' ' + size + 'px';
+    document.querySelector('#' + id + '-width').textContent = size + 'px';
+  });
+  presets.forEach(button => button.setAttribute('aria-pressed', Number(button.dataset.width) === width));
+  document.querySelector('#summary').textContent =
+    (outerWidth > 380
+      ? '親はmax-widthによって' + parentWidth + 'pxで止まる。'
+      : '親は外側に合わせて' + parentWidth + 'px。') +
+    '子は親を基準に' + childWidth + 'px。';
+  document.querySelector('#example-code').textContent =
+    '.outer {\n  width: ' + width + 'px;\n}\n\n.parent {\n  max-width: 380px;\n}\n\n.child {\n  width: 100%;\n}';
+}
+
+presets.forEach(button => button.addEventListener('click', () => setOuterWidth(button.dataset.width)));
+range.addEventListener('input', () => setOuterWidth(range.value));
+setOuterWidth(range.value);
+
+const cases = document.querySelector('#cases');
+const modeButtons = [...document.querySelectorAll('.type-mode')];
+
+function measureCases() {
+  document.querySelectorAll('.case').forEach(card => {
+    card.querySelector('.measure-result').textContent = '実際の幅：' + widthOf(card.querySelector('.sample')) + 'px';
+  });
+}
+
+function setCaseMode(mode) {
+  cases.dataset.width = mode;
+  modeButtons.forEach(button => button.setAttribute('aria-pressed', button.dataset.mode === mode));
+  measureCases();
+}
+
+modeButtons.forEach(button => button.addEventListener('click', () => setCaseMode(button.dataset.mode)));
+window.addEventListener('load', measureCases);
+window.addEventListener('resize', measureCases);
+setCaseMode('auto');
+</script>
+</body>
+</html>

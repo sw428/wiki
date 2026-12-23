@@ -4,9 +4,6 @@
 
 | 担当・目的 | 入口 |
 | --- | --- |
-| Codexによる確認・配置・反映・管理・Git作業 | ルートの[AGENTS](../AGENTS.md)と[Codexのルーティング](./Codex/01_SUBAGENT_Codex.md) |
-| GPTの知識選別・学習設計・再評価 | [GPT共通規約](../AGENTS_GPT.md) |
-| GPTの記事制作・理解・図解 | GPT共通規約と[記事制作用の指示](./gpt/01_SUBAGENT_gpt.md) |
-| GPTの暗記・反復・予測問題の設計 | GPT共通規約と[反復練習用の指示](./gpt/02_SUBAGENT_gpt2.md) |
+| Codexによる確認・配置・反映・管理・Git作業 | ルートの[AGENTS](../AGENTS.md)と[Codexのルーティング](./01_SUBAGENT_Codex.md) |
 
-Codexは、ここにGPTの参照先があることだけを理由に読み込みません。GPT専用規約の参照条件と変更権限はルートのAGENTSに従います。担当名やこの案内自体に、エージェントを自動起動する機能はありません。
+担当名やこの案内自体に、エージェントを自動起動する機能はありません。

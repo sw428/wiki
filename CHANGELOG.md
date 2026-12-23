@@ -11,6 +11,16 @@
 
 ## 2026-12
 
+### 2026-12-23：Codex規約をSUBAGENT直下へ移動
+
+- ユーザーの指示で、`SUBAGENT/Codex/`内の規約4件を`SUBAGENT/`直下へ移動し、空になった`Codex/`を削除した。
+- AGENTS・CURRENT・整理マップと、移動した規約内の相対リンクだけを新しい配置へ合わせた。規約本文、ファイル名、優先順位と読み込み条件は保持した。
+
+### 2026-12-23：GPT専用規約の削除
+
+- ユーザーの指示で、`AGENTS_GPT.md`と`SUBAGENT/gpt/`内の担当別規約2件を削除した。
+- 承認を受けて、AGENTS・CURRENT・README・整理マップ・運用思想・画像と暗記の規約から、削除対象への現行の案内を取り除いた。Codexの規約、学習記事・図・問題、過去の変更記録は保持した。
+
 ### 2026-12-22 — 担当別指示のフォルダとファイル名をSUBAGENTへ統一
 
 - `Agent/`を`SUBAGENT/`へ改名し、整理マップを`00_SUBAGENT整理マップ.md`、Codexの4件を`01_SUBAGENT_Codex.md`・`02_SUBAGENT_Codex2.md`以降、GPTの2件を`01_SUBAGENT_gpt.md`・`02_SUBAGENT_gpt2.md`へ改名した。`Codex/`・`gpt/`の構成とルートの上位規約名は保持した。
