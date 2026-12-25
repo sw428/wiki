@@ -26,13 +26,13 @@ WordPressの基本理解と、実際にテーマ制作で行う作業を分け�
 ## 制作
 
 - [テーマ作成手順](./制作/01_テーマ作成手順.md)
-- [style.cssにTheme Nameを書く](./制作/02_style.cssにTheme Nameを書く.md)
+- [style.cssにTheme Nameを書く](./制作/02_style.cssにTheme%20Nameを書く.md)
 - [header.php・footer.phpに分割](./制作/03_header.php・footer.phpに分割.md)
 - [functions.phpでCSSを読み込む](./制作/04_functions.phpでCSSを読み込む.md)
 - [管理画面からテーマを有効化](./制作/05_管理画面からテーマを有効化.md)
 - [静的HTMLからWordPress化する流れ](./制作/06_静的HTMLからWordPress化する流れ.md)
 - [バックアップとGit管理](./制作/07_バックアップとGit管理.md)
-- [PHP Intelephense](./制作/開発環境/01_PHP Intelephense.md)
+- [PHP Intelephense](./制作/開発環境/01_PHP%20Intelephense.md)
 - [WordPressスニペット運用](./制作/開発環境/02_WordPressスニペット運用.md)
 
 ## 判断基準
